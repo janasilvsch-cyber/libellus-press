@@ -1,0 +1,22 @@
+code = "LIB-T00"
+test_title = true
+
+[meta]
+short_title = "The Little Book of Testing"
+author = "Libellus pipeline fixture"
+
+[source]
+scan = "scan.pdf"
+# Scan page 2 is page 1 of the book.
+page_offset = 1
+
+[ocr]
+lang = "eng"
+extra_words = []
+
+[clean]
+running_heads = ['^THE LITTLE BOOK OF TESTING']
+
+[structure]
+first_scan_page = 2
+chapter_re = '^CHAPTER [IVXLC]+\.?$'

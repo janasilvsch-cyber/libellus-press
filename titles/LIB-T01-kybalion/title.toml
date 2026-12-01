@@ -1,0 +1,29 @@
+# LIB-T01: The Kybalion, test title (T = test, never sold).
+code = "LIB-T01"
+test_title = true
+
+[meta]
+short_title = "The Kybalion"
+author = "Three Initiates"
+
+[source]
+# The scan is not committed (size). Put it in the scans folder on Jack's
+# computer and point to it here, or pass --scan to ocr.py.
+scan = "~/Libellus Publishing/scans/LIB-T01/kybalion-1908.pdf"
+# Scan page number minus this = page number of the 1908 edition. Set after
+# looking at the scan.
+page_offset = 0
+
+[ocr]
+lang = "eng"
+# Terms of art the dictionary doesn't know, so collation doesn't treat them as errors.
+extra_words = ["Kybalion", "Hermes", "Trismegistus", "Hermetic", "Hermeticism", "Hermetists",
+  "Hermetist", "mentalism", "polarity", "rhythm", "vibration", "causation", "gender", "THE ALL",
+  "Initiates", "Masters", "Neophyte", "Yogi", "Akashic"]
+
+[clean]
+running_heads = ['^THE KYBALION$']
+
+[structure]
+first_scan_page = 1
+chapter_re = '^CHAPTER [IVXLC]+\.?$'

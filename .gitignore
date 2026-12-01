@@ -1,0 +1,13 @@
+__pycache__/
+*/work/
+titles/*/work/
+titles/*/review/
+titles/*/build/
+tests/fixture/work/
+tests/fixture/review/
+tests/fixture/build/
+tests/fixture/master.md
+tests/fixture/changes.log
+tests/fixture/disputes.md
+tests/fixture/chapters.toml
+*.scan.pdf
