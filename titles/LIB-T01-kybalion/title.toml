@@ -12,7 +12,7 @@ author = "Three Initiates"
 scan = "~/Libellus Publishing/scans/LIB-T01/kybalion-1908.pdf"
 # Scan page number minus this = page number of the 1908 edition. Set after
 # looking at the scan.
-page_offset = 0
+page_offset = 4
 
 [ocr]
 lang = "eng"
@@ -22,8 +22,12 @@ extra_words = ["Kybalion", "Hermes", "Trismegistus", "Hermetic", "Hermeticism", 
   "Initiates", "Masters", "Neophyte", "Yogi", "Akashic"]
 
 [clean]
-running_heads = ['^THE KYBALION$']
+# Running heads carry the folio on the same line: "16 The Kybalion", "The Hermetic Philosophy 17".
+running_heads = ['^\d{1,3}\s+\S.{0,40}$', '^\S.{0,40}\s+\d{1,3}$', '^The Ky[bh]alion$']
 
 [structure]
-first_scan_page = 1
-chapter_re = '^CHAPTER [IVXLC]+\.?$'
+# Scan page 11 is page 7 of the 1908 edition (Introduction).
+first_scan_page = 11
+# OCR garbles chapter numbers ("CHAPTER L", "CHAPTEE n."), so match loosely and renumber.
+chapter_re = '^(CHAP\w{3,4}\s+\S{1,6}|INT\w{3,6}TION)\.?$'
+renumber = true

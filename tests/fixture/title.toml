@@ -13,6 +13,8 @@ page_offset = 1
 [ocr]
 lang = "eng"
 extra_words = []
+# The fixture uses the long s, so OCR reading it as f is corrected.
+long_s = true
 
 [clean]
 running_heads = ['^THE LITTLE BOOK OF TESTING']

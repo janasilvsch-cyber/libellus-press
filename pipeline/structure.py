@@ -26,14 +26,29 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from collate import load_words  # noqa: E402
-from common import PAGE_RE, ChangeLog, load_title  # noqa: E402
+from common import DISPUTE_RE, PAGE_RE, ChangeLog, load_title, read_disputes, write_disputes  # noqa: E402
 
 SMALL = set("a an and as at but by for in nor of on or the to with".split())
 
 
+def roman(n: int) -> str:
+    vals = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+            (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+    out = ""
+    for v, r in vals:
+        while n >= v:
+            out += r
+            n -= v
+    return out
+
+
 def title_case(s: str) -> str:
     out = []
-    for k, w in enumerate(s.lower().split()):
+    for k, w in enumerate(s.split()):
+        if DISPUTE_RE.fullmatch(w):
+            out.append(w)
+            continue
+        w = w.lower()
         out.append(w if k and w in SMALL else w[:1].upper() + w[1:])
     return " ".join(out)
 
@@ -55,6 +70,8 @@ def main() -> None:
     first_page = scfg.get("first_scan_page", 1)
     words = load_words(t.cfg.get("ocr", {}).get("extra_words", []))
     log = ChangeLog(t)
+    disputes = read_disputes(t)
+    dmap = {d["id"]: d for d in disputes}
 
     paras: list[str] = []  # each item is a paragraph; markers live inline
     for p in sorted((t.work / "clean").glob("p*.txt")):
@@ -71,14 +88,14 @@ def main() -> None:
             prev = paras[-1]
             m = re.search(r"(\w+)-$", prev)
             if m:
-                first = re.match(r"([\w’']+)(.*)$", head, re.S)
+                first = re.match(r"([\w’']+)(\S*)(.*)$", head, re.S)
                 if first:
                     joined = m.group(1) + first.group(1)
                     keep = joined.lower() not in words and f"{m.group(1)}-{first.group(1)}".lower() in words
                     merged = f"{m.group(1)}-{first.group(1)}" if keep else joined
                     log.add("structure", page, "clean:hyphen-page", f"{m.group(1)}-|{first.group(1)}", merged)
                     # The page marker goes after the rejoined word.
-                    paras[-1] = prev[: m.start(1)] + merged + " " + marker + first.group(2)
+                    paras[-1] = prev[: m.start(1)] + merged + first.group(2) + " " + marker + first.group(3)
                     paras += page_paras[1:]
                     continue
             if not END_PUNCT.search(prev) or head[:1].islower():
@@ -98,13 +115,26 @@ def main() -> None:
         para = paras[i]
         pages_here = PAGE_RE.findall(para)
         bare = PAGE_RE.sub("", para).strip()
-        if chap_re.match(bare):
+        head_ids = DISPUTE_RE.findall(bare)
+        if chap_re.match(DISPUTE_RE.sub("X", bare)):
             num = re.sub(r"(?i)^chapter\s+", "", bare).rstrip(".")
             title_txt = ""
+            if scfg.get("renumber"):
+                if re.match(r"(?i)^chap", bare):
+                    n_chap = sum(1 for c in chapters if c["number"] not in ("", "Introduction")) + 1
+                    num = roman(n_chap)
+                else:
+                    num = bare.rstrip(".").title()  # e.g. Introduction
+                for did in head_ids:  # a garbled chapter number no longer matters
+                    if did in dmap:
+                        dmap[did].update(status="resolved", resolution=f"(chapter renumbered {num})")
+                if num != re.sub(r"(?i)^chapter\s+", "", bare).rstrip("."):
+                    log.add("structure", pages_here[0] if pages_here else current_page, "structure:renumber", bare, num)
             if i + 1 < len(paras):
                 nxt = PAGE_RE.sub("", paras[i + 1]).strip()
-                if len(nxt) < 80 and not nxt.endswith("."):
-                    title_txt = title_case(nxt) if nxt.isupper() else nxt
+                plain = DISPUTE_RE.sub("", nxt)
+                if len(plain) < 80 and not plain.lstrip().startswith(("‘", "“", '"', "'")):
+                    title_txt = title_case(nxt.rstrip("."))
                     i += 1
             start = pages_here[0] if pages_here else current_page
             out.append(f"# {num} · {title_txt}".rstrip(" ·"))
@@ -124,6 +154,7 @@ def main() -> None:
 
     t.master.write_text("\n\n".join(out) + "\n", encoding="utf-8")
     write_chapters(t, chapters)
+    write_disputes(t, disputes)
     print(f"master.md: {len(out)} blocks, {len(chapters)} chapters")
 
 

@@ -29,7 +29,7 @@ from common import ChangeLog, load_title  # noqa: E402
 
 LIGATURES = {"ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl", "ﬅ": "st", "ﬆ": "st", "ſ": "s"}
 FOLIO_RE = re.compile(r"^\s*[\[(]?\s*(\d{1,4}|[ivxlcdm]{1,7})\s*[\])]?\s*$", re.I)
-SPACING_RE = re.compile(r"(\S) +([;:!?])|([(\[]) +| +([)\]])")
+SPACING_RE = re.compile(r"(\w) +([;:!?.,])(?=\s|$)|([(\[]) +| +([)\]])")
 
 
 def strip_heads(lines: list[str], head_res: list[re.Pattern], page, log: ChangeLog) -> list[str]:
@@ -88,9 +88,9 @@ def rejoin(lines: list[str], words: set[str], page, log: ChangeLog) -> list[str]
         nxt = lines[i + 1] if i + 1 < len(lines) else None
         m = re.search(r"(\w+)-$", line)
         if m and nxt and nxt.strip() and not line.endswith("--"):
-            first = re.match(r"\s*([\w’']+)(.*)$", nxt)
+            first = re.match(r"\s*([\w’']+)(\S*)(.*)$", nxt)
             if first:
-                left, right = m.group(1), first.group(1)
+                left, right, trail = m.group(1), first.group(1), first.group(2)
                 joined = left + right
                 compound = f"{left}-{right}"
                 core = re.sub(r"[’']s$", "", joined.lower())
@@ -99,8 +99,8 @@ def rejoin(lines: list[str], words: set[str], page, log: ChangeLog) -> list[str]
                 else:
                     merged, rule = compound, "clean:hyphen-keep"
                 log.add("clean", page, rule, f"{left}-|{right}", merged)
-                line = line[: m.start(1)] + merged
-                lines[i + 1] = first.group(2).lstrip()
+                line = line[: m.start(1)] + merged + trail
+                lines[i + 1] = first.group(3).lstrip()
                 if not lines[i + 1].strip():
                     lines[i + 1] = None  # consumed whole line; not a paragraph break
         if line is not None:

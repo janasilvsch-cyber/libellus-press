@@ -71,7 +71,7 @@ def is_word(tok: str, words: set[str]) -> bool:
     return bool(parts) and all(p in words for p in parts)
 
 
-def collate_page(a: str, b: str, words: set[str]):
+def collate_page(a: str, b: str, words: set[str], long_s: bool = False):
     """Return (output tokens, auto-fixes, disputes) for one page."""
     ta, tb = tokens(a), tokens(b)
     sm = difflib.SequenceMatcher(a=ta, b=tb, autojunk=False)
@@ -126,8 +126,11 @@ def collate_page(a: str, b: str, words: set[str]):
             out.append("\n")
     # Long s read as f: "cuftom" is not a word but "custom" is. Only when
     # the f-spelling is not a word, so real f-words are never touched.
-    for k, tok in enumerate(out):
+    # Off unless the title's config says the copy-text uses the long s.
+    for k, tok in enumerate(out if long_s else []):
         c = core(tok)
+        if tok.endswith("-"):
+            continue  # a line-end fragment is not a word yet
         if "f" in c and not is_word(c, words):
             for pos in [m.start() for m in re.finditer("f", c)]:
                 cand = c[:pos] + "s" + c[pos + 1:]
@@ -172,7 +175,8 @@ def main() -> None:
             continue  # front matter left out of the edition
         page = t.source_page(idx)
         pb = b_dir / pa.name
-        toks, fixes, disps = collate_page(pa.read_text(encoding="utf-8"), pb.read_text(encoding="utf-8"), words)
+        toks, fixes, disps = collate_page(pa.read_text(encoding="utf-8"), pb.read_text(encoding="utf-8"), words,
+                                              long_s=t.cfg.get("ocr", {}).get("long_s", False))
         for rule, before, after in fixes:
             log.add("collate", page, rule, before, after, who="collate")
             n_fix += 1

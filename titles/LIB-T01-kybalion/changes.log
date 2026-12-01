@@ -1,0 +1,1196 @@
+id	when	stage	page	rule	before	after	who
+C00001	2026-12-01T04:25:11Z	collate	7	collate:dictionary	ead	not	collate
+C00002	2026-12-01T04:25:11Z	collate	11	collate:dictionary	Li	11	collate
+C00003	2026-12-01T04:25:11Z	collate	13	collate:dictionary	I ntroduction	Introduction	collate
+C00004	2026-12-01T04:25:11Z	collate	14	collate:dictionary	K ybalion	Kybalion	collate
+C00005	2026-12-01T04:25:11Z	collate	16	collate:dictionary	K ybalion	Kybalion	collate
+C00006	2026-12-01T04:25:11Z	collate	18	collate:dictionary	‘The K ybalion	The Kybalion .	collate
+C00007	2026-12-01T04:25:11Z	collate	20	collate:dictionary	K ybalion	Kybalion	collate
+C00008	2026-12-01T04:25:11Z	collate	23	collate:dictionary	fo fii	to nil	collate
+C00009	2026-12-01T04:25:11Z	collate	26	collate:dictionary	YHE	THE	collate
+C00010	2026-12-01T04:25:11Z	collate	28	collate:speck	.		collate
+C00011	2026-12-01T04:25:11Z	collate	30	collate:dictionary	AULL,	ALL,	collate
+C00012	2026-12-01T04:25:11Z	collate	32	collate:dictionary	ete.,	etc.,	collate
+C00013	2026-12-01T04:25:11Z	collate	33	collate:dictionary	tween	'	collate
+C00014	2026-12-01T04:25:11Z	collate	35	collate:dictionary	Vv.	V.	collate
+C00015	2026-12-01T04:25:11Z	collate	38	collate:dictionary	Kybalon	Kybalion	collate
+C00016	2026-12-01T04:25:11Z	collate	53	collate:dictionary	Tue	THe	collate
+C00017	2026-12-01T04:25:11Z	collate	55	collate:dictionary	}3)	55	collate
+C00018	2026-12-01T04:25:11Z	collate	55	collate:dictionary	ealled	called	collate
+C00019	2026-12-01T04:25:11Z	collate	57	collate:dictionary	o7	57	collate
+C00020	2026-12-01T04:25:11Z	collate	58	collate:dictionary	Ilumined	Illumined	collate
+C00021	2026-12-01T04:25:11Z	collate	65	collate:speck	~		collate
+C00022	2026-12-01T04:25:11Z	collate	66	collate:dictionary	imevitable	inevitable	collate
+C00023	2026-12-01T04:25:11Z	collate	68	collate:dictionary	J.)	I.)	collate
+C00024	2026-12-01T04:25:11Z	collate	70	collate:speck	~		collate
+C00025	2026-12-01T04:25:11Z	collate	71	collate:dictionary	Fi	71	collate
+C00026	2026-12-01T04:25:11Z	collate	72	collate:dictionary	| ‘Phe	The	collate
+C00027	2026-12-01T04:25:11Z	collate	72	collate:speck	©		collate
+C00028	2026-12-01T04:25:11Z	collate	85	collate:dictionary	ir.	in	collate
+C00029	2026-12-01T04:25:11Z	collate	86	collate:dictionary	Theyare	They are	collate
+C00030	2026-12-01T04:25:11Z	collate	97	collate:dictionary	All’? m	All’ in	collate
+C00031	2026-12-01T04:25:11Z	collate	97	collate:dictionary	SY	97	collate
+C00032	2026-12-01T04:25:11Z	collate	98	collate:dictionary	Iam	I am	collate
+C00033	2026-12-01T04:25:11Z	collate	102	collate:speck	|		collate
+C00034	2026-12-01T04:25:11Z	collate	104	collate:dictionary	I]lumined	Illumined	collate
+C00035	2026-12-01T04:25:11Z	collate	105	collate:dictionary	All’? m	All’’ in	collate
+C00036	2026-12-01T04:25:11Z	collate	105	collate:speck	.		collate
+C00037	2026-12-01T04:25:11Z	collate	106	collate:speck	—		collate
+C00038	2026-12-01T04:25:11Z	collate	106	collate:dictionary	power;—all ~	power ;—all	collate
+C00039	2026-12-01T04:25:11Z	collate	109	collate:dictionary	All’? im	All’’ in	collate
+C00040	2026-12-01T04:25:11Z	collate	110	collate:dictionary	All.’’ Th	All’? The	collate
+C00041	2026-12-01T04:25:11Z	collate	113	collate:dictionary	Tuer	THe	collate
+C00042	2026-12-01T04:25:11Z	collate	113	collate:dictionary	that\\the	that (he	collate
+C00043	2026-12-01T04:25:11Z	collate	116	collate:speck	~		collate
+C00044	2026-12-01T04:25:11Z	collate	117	collate:speck	©		collate
+C00045	2026-12-01T04:25:11Z	collate	119	collate:speck	\\		collate
+C00046	2026-12-01T04:25:11Z	collate	120	collate:dictionary	Kybalon	Kybalion	collate
+C00047	2026-12-01T04:25:11Z	collate	122	collate:speck	_		collate
+C00048	2026-12-01T04:25:11Z	collate	125	collate:dictionary	Anima]	Animal	collate
+C00049	2026-12-01T04:25:11Z	collate	127	collate:dictionary	Hlementary	Elementary	collate
+C00050	2026-12-01T04:25:11Z	collate	128	collate:speck	—		collate
+C00051	2026-12-01T04:25:11Z	collate	132	collate:dictionary	ete.	etc.	collate
+C00052	2026-12-01T04:25:11Z	collate	135	collate:dictionary	und	and	collate
+C00053	2026-12-01T04:25:11Z	collate	141	collate:dictionary	|	i	collate
+C00054	2026-12-01T04:25:11Z	collate	146	collate:speck	_		collate
+C00055	2026-12-01T04:25:11Z	collate	154	collate:dictionary	‘'ake	Take	collate
+C00056	2026-12-01T04:25:11Z	collate	156	collate:dictionary	ete.	etc.	collate
+C00057	2026-12-01T04:25:11Z	collate	161	collate:dictionary	zons	eons	collate
+C00058	2026-12-01T04:25:11Z	collate	166	collate:dictionary	ried	( tied	collate
+C00059	2026-12-01T04:25:11Z	collate	166	collate:speck	-		collate
+C00060	2026-12-01T04:25:11Z	collate	180	collate:speck	“		collate
+C00061	2026-12-01T04:25:11Z	collate	181	collate:speck	_		collate
+C00062	2026-12-01T04:25:11Z	collate	181	collate:speck	(		collate
+C00063	2026-12-01T04:25:11Z	collate	181	collate:speck	\\		collate
+C00064	2026-12-01T04:25:11Z	collate	185	collate:speck	©		collate
+C00065	2026-12-01T04:25:11Z	collate	185	collate:dictionary	‘‘ereate’’	‘‘create’’	collate
+C00066	2026-12-01T04:25:11Z	collate	189	collate:speck	,		collate
+C00067	2026-12-01T04:25:11Z	collate	192	collate:speck	\\		collate
+C00068	2026-12-01T04:25:11Z	collate	192	collate:dictionary	-eannot	cannot	collate
+C00069	2026-12-01T04:25:11Z	collate	194	collate:dictionary	/ The	"	collate
+C00070	2026-12-01T04:25:11Z	collate	195	collate:dictionary	ete.	etc.	collate
+C00071	2026-12-01T04:25:11Z	collate	195	collate:speck	,		collate
+C00072	2026-12-01T04:25:11Z	collate	195	collate:speck	|		collate
+C00073	2026-12-01T04:25:11Z	collate	196	collate:dictionary	Hach	Each	collate
+C00074	2026-12-01T04:25:11Z	collate	197	collate:speck	|		collate
+C00075	2026-12-01T04:25:11Z	collate	197	collate:speck	|		collate
+C00076	2026-12-01T04:25:11Z	collate	197	collate:speck	|		collate
+C00077	2026-12-01T04:25:11Z	collate	197	collate:speck	|		collate
+C00078	2026-12-01T04:25:11Z	collate	197	collate:dictionary	ete.,	etc.,	collate
+C00079	2026-12-01T04:25:11Z	collate	197	collate:speck	/		collate
+C00080	2026-12-01T04:25:11Z	collate	198	collate:dictionary	‘‘elothes conscious’’	‘‘clothes conscious’?	collate
+C00081	2026-12-01T04:25:11Z	collate	198	collate:dictionary	thé	the	collate
+C00082	2026-12-01T04:25:11Z	collate	200	collate:dictionary	Kybalon	Kybalion	collate
+C00083	2026-12-01T04:25:11Z	collate	203	collate:speck	_		collate
+C00084	2026-12-01T04:25:11Z	collate	204	collate:speck	\\		collate
+C00085	2026-12-01T04:25:11Z	collate	205	collate:speck	,		collate
+C00086	2026-12-01T04:25:11Z	collate	205	collate:speck	|		collate
+C00087	2026-12-01T04:25:11Z	collate	205	collate:speck	/		collate
+C00088	2026-12-01T04:25:11Z	collate	206	collate:dictionary	Kybalton	Kybalion	collate
+C00089	2026-12-01T04:25:11Z	collate	206	collate:speck	‘		collate
+C00090	2026-12-01T04:25:11Z	collate	215	collate:speck	—		collate
+C00091	2026-12-01T04:25:11Z	collate	215	collate:speck	/		collate
+C00092	2026-12-01T04:25:11Z	collate	216	collate:speck	,		collate
+C00093	2026-12-01T04:25:11Z	collate	218	collate:speck	/		collate
+C00094	2026-12-01T04:25:11Z	collate	218	collate:speck	'		collate
+C00095	2026-12-01T04:25:11Z	collate	218	collate:speck	\\		collate
+C00096	2026-12-01T04:25:11Z	collate	219	collate:speck	\\		collate
+C00097	2026-12-01T04:25:11Z	collate	219	collate:speck	©		collate
+C00098	2026-12-01T04:25:11Z	collate	220	collate:speck	/		collate
+C00099	2026-12-01T04:25:11Z	collate	220	collate:speck	/		collate
+C00100	2026-12-01T04:25:11Z	collate	220	collate:speck	|		collate
+C00101	2026-12-01T04:25:11Z	collate	220	collate:speck	{		collate
+C00102	2026-12-01T04:25:11Z	collate	222	collate:dictionary	Kytalion	Kybalion	collate
+C00103	2026-12-01T04:25:11Z	collate	222	collate:speck	|		collate
+C00104	2026-12-01T04:25:11Z	collate	222	collate:speck	|		collate
+C00105	2026-12-01T04:25:11Z	collate	222	collate:speck	|		collate
+C00106	2026-12-01T04:25:11Z	collate	222	collate:speck	\\		collate
+C00107	2026-12-01T04:25:11Z	collate	222	collate:speck	|		collate
+C00108	2026-12-01T04:25:11Z	collate	222	collate:speck	{		collate
+C00109	2026-12-01T04:25:11Z	clean	7	clean:folio	7		pipeline
+C00110	2026-12-01T04:25:11Z	clean	7	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00111	2026-12-01T04:25:11Z	clean	7	clean:hyphen-join	appear-|ance	appearance	pipeline
+C00112	2026-12-01T04:25:11Z	clean	7	clean:hyphen-join	stu-|dents	students	pipeline
+C00113	2026-12-01T04:25:11Z	clean	8	clean:running-head	8 Introduction		pipeline
+C00114	2026-12-01T04:25:11Z	clean	8	clean:hyphen-join	teach-|ings	teachings	pipeline
+C00115	2026-12-01T04:25:11Z	clean	8	clean:hyphen-join	em-|bedded	embedded	pipeline
+C00116	2026-12-01T04:25:11Z	clean	9	clean:running-head	Introduction 9		pipeline
+C00117	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	un-|doubtedly	undoubtedly	pipeline
+C00118	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	ad-|vanced	advanced	pipeline
+C00119	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	diver-|gent	divergent	pipeline
+C00120	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	Mas-|ters	Masters	pipeline
+C00121	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	teach-|ers	teachers	pipeline
+C00122	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	enter-|tained	entertained	pipeline
+C00123	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	per-|ceive	perceive	pipeline
+C00124	2026-12-01T04:25:11Z	clean	9	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00125	2026-12-01T04:25:11Z	clean	10	clean:running-head	10 Introduction		pipeline
+C00126	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	corre-|spondence	correspondence	pipeline
+C00127	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	blos-|somed	blossomed	pipeline
+C00128	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	philos-|ophy	philosophy	pipeline
+C00129	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	origi-|nal	original	pipeline
+C00130	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	re-|fusing	refusing	pipeline
+C00131	2026-12-01T04:25:11Z	clean	10	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00132	2026-12-01T04:25:11Z	clean	11	clean:running-head	Introduction 11		pipeline
+C00133	2026-12-01T04:25:11Z	clean	11	clean:hyphen-join	min-|isters	ministers	pipeline
+C00134	2026-12-01T04:25:11Z	clean	12	clean:running-head	12 Introduction		pipeline
+C00135	2026-12-01T04:25:11Z	clean	12	clean:hyphen-join	in-|stead	instead	pipeline
+C00136	2026-12-01T04:25:11Z	clean	12	clean:hyphen-join	material-|istic	materialistic	pipeline
+C00137	2026-12-01T04:25:11Z	clean	12	clean:hyphen-join	disgust-|ing	disgusting	pipeline
+C00138	2026-12-01T04:25:11Z	clean	12	clean:hyphen-join	pass-|ing	passing	pipeline
+C00139	2026-12-01T04:25:11Z	clean	12	clean:hyphen-join	stu-|dent	student	pipeline
+C00140	2026-12-01T04:25:11Z	clean	13	clean:running-head	Introduction 13		pipeline
+C00141	2026-12-01T04:25:11Z	clean	13	clean:hyphen-join	ad-|vanced	advanced	pipeline
+C00142	2026-12-01T04:25:11Z	clean	13	clean:hyphen-join	cer-|tain	certain	pipeline
+C00143	2026-12-01T04:25:11Z	clean	13	clean:hyphen-join	pub-|licly	publicly	pipeline
+C00144	2026-12-01T04:25:11Z	clean	14	clean:running-head	14 The Kybalion		pipeline
+C00145	2026-12-01T04:25:11Z	clean	14	clean:hyphen-join	de-|tail	detail	pipeline
+C00146	2026-12-01T04:25:11Z	clean	14	clean:hyphen-join	Prin-|ciples	Principles	pipeline
+C00147	2026-12-01T04:25:11Z	clean	14	clean:hyphen-join	your-|self	yourself	pipeline
+C00148	2026-12-01T04:25:11Z	clean	15	clean:folio	15		pipeline
+C00149	2026-12-01T04:25:11Z	clean	15	clean:hyphen-join	funda-|mental	fundamental	pipeline
+C00150	2026-12-01T04:25:11Z	clean	15	clean:hyphen-join	sev-|eral	several	pipeline
+C00151	2026-12-01T04:25:11Z	clean	15	clean:hyphen-join	Doc-|trine	Doctrine	pipeline
+C00152	2026-12-01T04:25:11Z	clean	15	clean:hyphen-join	Hiero-|phants	Hierophants	pipeline
+C00153	2026-12-01T04:25:11Z	clean	16	clean:running-head	16 The Kybalion		pipeline
+C00154	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	master-|minds	masterminds	pipeline
+C00155	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	sur-|passed	surpassed	pipeline
+C00156	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	Neo-|phytes	Neophytes	pipeline
+C00157	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	Mas-|ters	Masters	pipeline
+C00158	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	An-|cient	Ancient	pipeline
+C00159	2026-12-01T04:25:11Z	clean	16	clean:hyphen-join	Mas-|ters	Masters	pipeline
+C00160	2026-12-01T04:25:11Z	clean	17	clean:running-head	The Hermetic Philosophy 17		pipeline
+C00161	2026-12-01T04:25:11Z	clean	17	clean:hyphen-join	coun-|tries	countries	pipeline
+C00162	2026-12-01T04:25:11Z	clean	17	clean:hyphen-join	tradi-|tions	traditions	pipeline
+C00163	2026-12-01T04:25:11Z	clean	18	clean:running-head	18 The Kybalion .		pipeline
+C00164	2026-12-01T04:25:11Z	clean	18	clean:hyphen-join	dis-|tinctively	distinctively	pipeline
+C00165	2026-12-01T04:25:11Z	clean	18	clean:hyphen-join	Trismegis-|tus	Trismegistus	pipeline
+C00166	2026-12-01T04:25:11Z	clean	18	clean:hyphen-join	her-|metic’’	hermetic’’	pipeline
+C00167	2026-12-01T04:25:11Z	clean	19	clean:running-head	The Hermetic Philosophy 19		pipeline
+C00168	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	cen-|turies	centuries	pipeline
+C00169	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	iden-|tified	identified	pipeline
+C00170	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	be-|cause	because	pipeline
+C00171	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	teach-|ers	teachers	pipeline
+C00172	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	wis-|dom	wisdom	pipeline
+C00173	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	stu-|dents	students	pipeline
+C00174	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	Per-|sia	Persia	pipeline
+C00175	2026-12-01T04:25:11Z	clean	19	clean:hyphen-join	Chris-|tians	Christians	pipeline
+C00176	2026-12-01T04:25:11Z	clean	20	clean:running-head	20 The Kybalion		pipeline
+C00177	2026-12-01T04:25:11Z	clean	20	clean:hyphen-join	phi-|losophy	philosophy	pipeline
+C00178	2026-12-01T04:25:11Z	clean	20	clean:hyphen-join	ob-|servers	observers	pipeline
+C00179	2026-12-01T04:25:11Z	clean	20	clean:hyphen-join	be-|come	become	pipeline
+C00180	2026-12-01T04:25:11Z	clean	20	clean:hyphen-join	possess-|ing	possessing	pipeline
+C00181	2026-12-01T04:25:11Z	clean	20	clean:hyphen-join	perse-|cutions	persecutions	pipeline
+C00182	2026-12-01T04:25:11Z	clean	21	clean:running-head	The Hermetic Philosophy 21		pipeline
+C00183	2026-12-01T04:25:11Z	clean	21	clean:hyphen-join	compila-|tion	compilation	pipeline
+C00184	2026-12-01T04:25:11Z	clean	21	clean:hyphen-join	pre-|cepts	precepts	pipeline
+C00185	2026-12-01T04:25:11Z	clean	21	clean:hyphen-join	under-|stood	understood	pipeline
+C00186	2026-12-01T04:25:11Z	clean	22	clean:running-head	22 The Kybalion		pipeline
+C00187	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	con-|trary	contrary	pipeline
+C00188	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	Ma-|terial	Material	pipeline
+C00189	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	in-|stead	instead	pipeline
+C00190	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	Philoso-|pher’s	Philosopher’s	pipeline
+C00191	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00192	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	ex-|amine	examine	pipeline
+C00193	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	ex-|plained	explained	pipeline
+C00194	2026-12-01T04:25:11Z	clean	22	clean:hyphen-join	pre-|cepts	precepts	pipeline
+C00195	2026-12-01T04:25:11Z	clean	23	clean:running-head	The Hermetic Philosophy 23		pipeline
+C00196	2026-12-01T04:25:11Z	clean	23	clean:hyphen-join	stu-|dent	student	pipeline
+C00197	2026-12-01T04:25:11Z	clean	23	clean:hyphen-join	pre-|cepts	precepts	pipeline
+C00198	2026-12-01T04:25:11Z	clean	23	clean:hyphen-join	stu-|dents	students	pipeline
+C00199	2026-12-01T04:25:11Z	clean	23	clean:hyphen-join	TRIS-|MEGISTUS	TRISMEGISTUS	pipeline
+C00200	2026-12-01T04:25:11Z	clean	23	clean:hyphen-join	KY-|BALION	KYBALION	pipeline
+C00201	2026-12-01T04:25:11Z	clean	24	clean:running-head	24 The Kybalion		pipeline
+C00202	2026-12-01T04:25:11Z	clean	24	clean:hyphen-join	Teach-|ing	Teaching	pipeline
+C00203	2026-12-01T04:25:11Z	clean	24	clean:hyphen-join	At-|traction	Attraction	pipeline
+C00204	2026-12-01T04:25:11Z	clean	25	clean:hyphen-join	MENTAL-|ISM	MENTALISM	pipeline
+C00205	2026-12-01T04:25:11Z	clean	25	clean:hyphen-join	CORRE-|SPONDENCE	CORRESPONDENCE	pipeline
+C00206	2026-12-01T04:25:11Z	clean	25	clean:hyphen-join	VIBRA-|TION	VIBRATION	pipeline
+C00207	2026-12-01T04:25:11Z	clean	25	clean:hyphen-join	POLAR-|ITY	POLARITY	pipeline
+C00208	2026-12-01T04:25:11Z	clean	26	clean:running-head	26 The Kybalion		pipeline
+C00209	2026-12-01T04:25:11Z	clean	26	clean:hyphen-join	les-|sons	lessons	pipeline
+C00210	2026-12-01T04:25:11Z	clean	26	clean:hyphen-join	how-|ever	however	pipeline
+C00211	2026-12-01T04:25:11Z	clean	26	clean:hyphen-join	UNDE-|FINABLE	UNDEFINABLE	pipeline
+C00212	2026-12-01T04:25:11Z	clean	27	clean:running-head	Seven Hermetic Principles 27		pipeline
+C00213	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	Princi-|ple	Principle	pipeline
+C00214	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	va-|ried	varied	pipeline
+C00215	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	explana-|tion	explanation	pipeline
+C00216	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	Mental-|ism	Mentalism	pipeline
+C00217	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	ad-|vancement	advancement	pipeline
+C00218	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	en-|abled	enabled	pipeline
+C00219	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	Men-|tal	Mental	pipeline
+C00220	2026-12-01T04:25:11Z	clean	27	clean:hyphen-join	hap-|hazard	haphazard	pipeline
+C00221	2026-12-01T04:25:11Z	clean	28	clean:running-head	28 The Kybalion		pipeline
+C00222	2026-12-01T04:25:11Z	clean	28	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00223	2026-12-01T04:25:11Z	clean	29	clean:running-head	Seven Hermetic Principles 29		pipeline
+C00224	2026-12-01T04:25:11Z	clean	29	clean:hyphen-join	Her-|metists	Hermetists	pipeline
+C00225	2026-12-01T04:25:11Z	clean	29	clean:hyphen-join	knowl-|edge	knowledge	pipeline
+C00226	2026-12-01T04:25:11Z	clean	29	clean:hyphen-join	observa-|tory	observatory	pipeline
+C00227	2026-12-01T04:25:11Z	clean	29	clean:hyphen-join	in-|telligently	intelligently	pipeline
+C00228	2026-12-01T04:25:11Z	clean	30	clean:running-head	30 The Kybalion		pipeline
+C00229	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	under-|stands	understands	pipeline
+C00230	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	vi-|brates	vibrates	pipeline
+C00231	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	ver-|ify	verify	pipeline
+C00232	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	Princi-|ple	Principle	pipeline
+C00233	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	En-|ergy	Energy	pipeline
+C00234	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	vibra-|tion	vibration	pipeline
+C00235	2026-12-01T04:25:11Z	clean	30	clean:hyphen-join	inten-|sity	intensity	pipeline
+C00236	2026-12-01T04:25:11Z	clean	31	clean:running-head	Seven Hermetic Principles 31		pipeline
+C00237	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	mil-|lions	millions	pipeline
+C00238	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	uni-|verses	universes	pipeline
+C00239	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	vibra-|tions	vibrations	pipeline
+C00240	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00241	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	vari-|ous	various	pipeline
+C00242	2026-12-01T04:25:11Z	clean	31	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00243	2026-12-01T04:25:11Z	clean	32	clean:hyphen-join	anti-|thesis	antithesis	pipeline
+C00244	2026-12-01T04:25:11Z	clean	32	clean:hyphen-join	dif-|fering	differing	pipeline
+C00245	2026-12-01T04:25:11Z	clean	32	clean:hyphen-join	op-|posites	opposites	pipeline
+C00246	2026-12-01T04:25:11Z	clean	32	clean:hyphen-join	half-|truths’’	halftruths’’	pipeline
+C00247	2026-12-01T04:25:11Z	clean	33	clean:running-head	Seven Hermetic Principles 33		pipeline
+C00248	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	illus-|trate	illustrate	pipeline
+C00249	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	oppo-|sites	opposites	pipeline
+C00250	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	dif-|ferences	differences	pipeline
+C00251	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	thermome-|ter	thermometer	pipeline
+C00252	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	de-|grees	degrees	pipeline
+C00253	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	attend-|ant	attendant	pipeline
+C00254	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	Dark-|ness	Darkness	pipeline
+C00255	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	dif-|ference	difference	pipeline
+C00256	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	be-|tween	between	pipeline
+C00257	2026-12-01T04:25:11Z	clean	33	clean:hyphen-join	be-|'	be'	pipeline
+C00258	2026-12-01T04:25:11Z	clean	34	clean:running-head	34 ‘The Kybalion		pipeline
+C00259	2026-12-01T04:25:11Z	clean	34	clean:hyphen-join	Polar-|ity	Polarity	pipeline
+C00260	2026-12-01T04:25:11Z	clean	34	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00261	2026-12-01T04:25:11Z	clean	34	clean:hyphen-join	some-|times	sometimes	pipeline
+C00262	2026-12-01T04:25:11Z	clean	35	clean:running-head	Seven Hermetic Principles 35		pipeline
+C00263	2026-12-01T04:25:11Z	clean	35	clean:hyphen-join	re-|verse	reverse	pipeline
+C00264	2026-12-01T04:25:11Z	clean	35	clean:hyphen-join	possi-|bility	possibility	pipeline
+C00265	2026-12-01T04:25:11Z	clean	35	clean:hyphen-join	Mas-|ters	Masters	pipeline
+C00266	2026-12-01T04:25:11Z	clean	36	clean:running-head	36 The Kybalion		pipeline
+C00267	2026-12-01T04:25:11Z	clean	36	clean:spacing	destruction of worlds; in the rise and fall .	destruction of worlds; in the rise and fall.	pipeline
+C00268	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	meas-|ured	measured	pipeline
+C00269	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	in-|flow	inflow	pipeline
+C00270	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	be-|tween	between	pipeline
+C00271	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	accord-|ance	accordance	pipeline
+C00272	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	de-|scribed	described	pipeline
+C00273	2026-12-01T04:25:11Z	clean	36	clean:hyphen-join	applica-|tion	application	pipeline
+C00274	2026-12-01T04:25:11Z	clean	37	clean:running-head	Seven Hermetic Principles 37		pipeline
+C00275	2026-12-01T04:25:11Z	clean	37	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00276	2026-12-01T04:25:11Z	clean	37	clean:hyphen-join	po-|larizes	polarizes	pipeline
+C00277	2026-12-01T04:25:11Z	clean	37	clean:hyphen-join	de-|gree	degree	pipeline
+C00278	2026-12-01T04:25:11Z	clean	37	clean:hyphen-join	impos-|sible	impossible	pipeline
+C00279	2026-12-01T04:25:11Z	clean	37	clean:hyphen-join	counter-|acting	counteracting	pipeline
+C00280	2026-12-01T04:25:11Z	clean	38	clean:running-head	38 The Kybalion		pipeline
+C00281	2026-12-01T04:25:11Z	clean	38	clean:hyphen-join	under-|stand	understand	pipeline
+C00282	2026-12-01T04:25:11Z	clean	38	clean:hyphen-join	in-|stead	instead	pipeline
+C00283	2026-12-01T04:25:11Z	clean	39	clean:running-head	Seven Hermetic Principles 39		pipeline
+C00284	2026-12-01T04:25:11Z	clean	39	clean:hyphen-join	sug-|gestion	suggestion	pipeline
+C00285	2026-12-01T04:25:11Z	clean	39	clean:hyphen-join	char-|acters	characters	pipeline
+C00286	2026-12-01T04:25:11Z	clean	39	clean:hyphen-join	be-|come	become	pipeline
+C00287	2026-12-01T04:25:11Z	clean	39	clean:hyphen-join	con-|densed	condensed	pipeline
+C00288	2026-12-01T04:25:11Z	clean	39	clean:hyphen-join	Mascu-|line	Masculine	pipeline
+C00289	2026-12-01T04:25:11Z	clean	40	clean:running-head	40 The Kybalion		pipeline
+C00290	2026-12-01T04:25:11Z	clean	40	clean:hyphen-join	every-|thing	everything	pipeline
+C00291	2026-12-01T04:25:11Z	clean	40	clean:hyphen-join	Prin-|ciples	Principles	pipeline
+C00292	2026-12-01T04:25:11Z	clean	40	clean:hyphen-join	un-|derstanding	understanding	pipeline
+C00293	2026-12-01T04:25:11Z	clean	40	clean:hyphen-join	Ele-|ments	Elements	pipeline
+C00294	2026-12-01T04:25:11Z	clean	40	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00295	2026-12-01T04:25:11Z	clean	41	clean:running-head	Seven Hermetic Principles 41		pipeline
+C00296	2026-12-01T04:25:11Z	clean	41	clean:hyphen-join	per-|nicious	pernicious	pipeline
+C00297	2026-12-01T04:25:11Z	clean	41	clean:hyphen-join	an-|cient	ancient	pipeline
+C00298	2026-12-01T04:25:11Z	clean	43	clean:folio	43		pipeline
+C00299	2026-12-01T04:25:11Z	clean	43	clean:hyphen-join	con-|dition	condition	pipeline
+C00300	2026-12-01T04:25:11Z	clean	43	clean:hyphen-join	rec-|ords	records	pipeline
+C00301	2026-12-01T04:25:11Z	clean	44	clean:hyphen-join	Pyra-|mids	Pyramids	pipeline
+C00302	2026-12-01T04:25:11Z	clean	44	clean:hyphen-join	Chem-|istry	Chemistry	pipeline
+C00303	2026-12-01T04:25:11Z	clean	44	clean:hyphen-join	phys-|ics	physics	pipeline
+C00304	2026-12-01T04:25:11Z	clean	44	clean:hyphen-join	discov-|eries	discoveries	pipeline
+C00305	2026-12-01T04:25:11Z	clean	44	clean:hyphen-join	uncov-|ered	uncovered	pipeline
+C00306	2026-12-01T04:25:11Z	clean	45	clean:running-head	Mental Transmutation 45		pipeline
+C00307	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	brain-|action’’	brainaction’’	pipeline
+C00308	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	knowl-|eage	knowleage	pipeline
+C00309	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	psychol-|ogy	psychology	pipeline
+C00310	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	pos-|sessed	possessed	pipeline
+C00311	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	em-|ployed	employed	pipeline
+C00312	2026-12-01T04:25:11Z	clean	45	clean:hyphen-join	accord-|ingly	accordingly	pipeline
+C00313	2026-12-01T04:25:11Z	clean	46	clean:running-head	46 The Kybalion		pipeline
+C00314	2026-12-01T04:25:11Z	clean	46	clean:hyphen-join	im-|portant	important	pipeline
+C00315	2026-12-01T04:25:11Z	clean	46	clean:hyphen-join	Prin-|ciples	Principles	pipeline
+C00316	2026-12-01T04:25:11Z	clean	47	clean:running-head	Mental Transmutation 47		pipeline
+C00317	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	Mat-|ter	Matter	pipeline
+C00318	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	there-|fore	therefore	pipeline
+C00319	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	at-|tain	attain	pipeline
+C00320	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	con-|trol	control	pipeline
+C00321	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	earth-|quakes	earthquakes	pipeline
+C00322	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	phenom-|ena	phenomena	pipeline
+C00323	2026-12-01T04:25:11Z	clean	47	clean:hyphen-join	be-|lief	belief	pipeline
+C00324	2026-12-01T04:25:11Z	clean	48	clean:running-head	48 The Kybalion		pipeline
+C00325	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	exhibi-|tions	exhibitions	pipeline
+C00326	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	Attain-|ment	Attainment	pipeline
+C00327	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00328	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00329	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	Transmuta-|tion	Transmutation	pipeline
+C00330	2026-12-01T04:25:11Z	clean	48	clean:hyphen-join	men-|tal	mental	pipeline
+C00331	2026-12-01T04:25:11Z	clean	49	clean:running-head	Mental Transmutation 49		pipeline
+C00332	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	vari-|ous	various	pipeline
+C00333	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	im-|perfect	imperfect	pipeline
+C00334	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	practition-|ers	practitioners	pipeline
+C00335	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	funda-|mental	fundamental	pipeline
+C00336	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	trans-|muted	transmuted	pipeline
+C00337	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	uncon-|sciously	unconsciously	pipeline
+C00338	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	un-|derstanding	understanding	pipeline
+C00339	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	protec-|tion	protection	pipeline
+C00340	2026-12-01T04:25:11Z	clean	49	clean:hyphen-join	stu-|dents	students	pipeline
+C00341	2026-12-01T04:25:11Z	clean	50	clean:running-head	50 The Kybalion		pipeline
+C00342	2026-12-01T04:25:11Z	clean	50	clean:hyphen-join	accord-|ance	accordance	pipeline
+C00343	2026-12-01T04:25:11Z	clean	50	clean:hyphen-join	gen-|erally	generally	pipeline
+C00344	2026-12-01T04:25:11Z	clean	50	clean:hyphen-join	oppo-|site	opposite	pipeline
+C00345	2026-12-01T04:25:11Z	clean	50	clean:hyphen-join	Under-|lying	Underlying	pipeline
+C00346	2026-12-01T04:25:11Z	clean	50	clean:hyphen-join	Prin-|ciples	Principles	pipeline
+C00347	2026-12-01T04:25:11Z	clean	51	clean:running-head	Mental Transmutation 51		pipeline
+C00348	2026-12-01T04:25:11Z	clean	51	clean:hyphen-join	stu-|dents	students	pipeline
+C00349	2026-12-01T04:25:11Z	clean	51	clean:hyphen-join	Transmuta-|tion	Transmutation	pipeline
+C00350	2026-12-01T04:25:11Z	clean	53	clean:hyphen-join	es-|sence	essence	pipeline
+C00351	2026-12-01T04:25:11Z	clean	53	clean:hyphen-join	actu-|ally	actually	pipeline
+C00352	2026-12-01T04:25:11Z	clean	53	clean:hyphen-join	appear-|ances	appearances	pipeline
+C00353	2026-12-01T04:25:11Z	clean	54	clean:running-head	54 The Kybalion		pipeline
+C00354	2026-12-01T04:25:11Z	clean	54	clean:hyphen-join	fix-|ity	fixity	pipeline
+C00355	2026-12-01T04:25:11Z	clean	54	clean:hyphen-join	re-|solving	resolving	pipeline
+C00356	2026-12-01T04:25:11Z	clean	54	clean:hyphen-join	ac-|tion	action	pipeline
+C00357	2026-12-01T04:25:11Z	clean	54	clean:hyphen-join	Re-|ality	Reality	pipeline
+C00358	2026-12-01T04:25:11Z	clean	55	clean:running-head	The All 55		pipeline
+C00359	2026-12-01T04:25:11Z	clean	55	clean:hyphen-join	En-|ergy’’	Energy’’	pipeline
+C00360	2026-12-01T04:25:11Z	clean	55	clean:hyphen-join	Mat-|ter’’	Matter’’	pipeline
+C00361	2026-12-01T04:25:11Z	clean	55	clean:hyphen-join	exist-|ence	existence	pipeline
+C00362	2026-12-01T04:25:11Z	clean	55	clean:hyphen-join	Real-|ity	Reality	pipeline
+C00363	2026-12-01T04:25:11Z	clean	56	clean:running-head	56 The Kybalion		pipeline
+C00364	2026-12-01T04:25:11Z	clean	56	clean:hyphen-join	pur-|suing	pursuing	pipeline
+C00365	2026-12-01T04:25:11Z	clean	56	clean:hyphen-join	travel-|ing	traveling	pipeline
+C00366	2026-12-01T04:25:11Z	clean	56	clean:hyphen-join	charac-|teristics	characteristics	pipeline
+C00367	2026-12-01T04:25:11Z	clean	57	clean:running-head	[[D0018]] All 57		pipeline
+C00368	2026-12-01T04:25:11Z	clean	57	clean:hyphen-join	wor-|ship	worship	pipeline
+C00369	2026-12-01T04:25:11Z	clean	57	clean:hyphen-join	Philoso-|phy	Philosophy	pipeline
+C00370	2026-12-01T04:25:11Z	clean	57	clean:hyphen-join	relation-|ship	relationship	pipeline
+C00371	2026-12-01T04:25:11Z	clean	57	clean:hyphen-join	at-|tempts	attempts	pipeline
+C00372	2026-12-01T04:25:11Z	clean	57	clean:hyphen-join	quali-|ties	qualities	pipeline
+C00373	2026-12-01T04:25:11Z	clean	58	clean:running-head	58 The Kybalion		pipeline
+C00374	2026-12-01T04:25:11Z	clean	58	clean:spacing	physics in these lessons. )	physics in these lessons.)	pipeline
+C00375	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	Theol-|ogy	Theology	pipeline
+C00376	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	Meta-|physics	Metaphysics	pipeline
+C00377	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	defini-|tions	definitions	pipeline
+C00378	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	Meta-|physics	Metaphysics	pipeline
+C00379	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	re-|ports	reports	pipeline
+C00380	2026-12-01T04:25:11Z	clean	58	clean:hyphen-join	Sub-|stantial	Substantial	pipeline
+C00381	2026-12-01T04:25:11Z	clean	59	clean:running-head	The All 59		pipeline
+C00382	2026-12-01T04:25:11Z	clean	59	clean:hyphen-join	re-|ceived	received	pipeline
+C00383	2026-12-01T04:25:11Z	clean	59	clean:hyphen-join	in-|forms	informs	pipeline
+C00384	2026-12-01T04:25:11Z	clean	59	clean:hyphen-join	RE-|ALLY	REALLY	pipeline
+C00385	2026-12-01T04:25:11Z	clean	59	clean:hyphen-join	cre-|ated	created	pipeline
+C00386	2026-12-01T04:25:11Z	clean	59	clean:hyphen-join	for-|ever	forever	pipeline
+C00387	2026-12-01T04:25:11Z	clean	60	clean:running-head	60 The Kybalion		pipeline
+C00388	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	out-|side	outside	pipeline
+C00389	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	in-|terrupt	interrupt	pipeline
+C00390	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	con-|fine	confine	pipeline
+C00391	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	can-|not	cannot	pipeline
+C00392	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	in-|creased	increased	pipeline
+C00393	2026-12-01T04:25:11Z	clean	60	clean:hyphen-join	whatso-|ever	whatsoever	pipeline
+C00394	2026-12-01T04:25:11Z	clean	61	clean:running-head	The All 61		pipeline
+C00395	2026-12-01T04:25:11Z	clean	61	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00396	2026-12-01T04:25:11Z	clean	61	clean:hyphen-join	Reconcilia-|tion	Reconciliation	pipeline
+C00397	2026-12-01T04:25:11Z	clean	61	clean:hyphen-join	can-|not	cannot	pipeline
+C00398	2026-12-01T04:25:11Z	clean	62	clean:running-head	62 | The Kybalion		pipeline
+C00399	2026-12-01T04:25:11Z	clean	62	clean:hyphen-join	conse-|quent	consequent	pipeline
+C00400	2026-12-01T04:25:11Z	clean	62	clean:hyphen-join	inter-|rupted	interrupted	pipeline
+C00401	2026-12-01T04:25:11Z	clean	62	clean:hyphen-join	mate-|rialists	materialists	pipeline
+C00402	2026-12-01T04:25:11Z	clean	63	clean:running-head	The All 63		pipeline
+C00403	2026-12-01T04:25:11Z	clean	63	clean:spacing	The answer is ‘‘LIVING MIND, as far .	The answer is ‘‘LIVING MIND, as far.	pipeline
+C00404	2026-12-01T04:25:11Z	clean	63	clean:hyphen-join	con-|sider	consider	pipeline
+C00405	2026-12-01T04:25:11Z	clean	63	clean:hyphen-join	Every-|thing	Everything	pipeline
+C00406	2026-12-01T04:25:11Z	clean	63	clean:hyphen-join	an-|swer	answer	pipeline
+C00407	2026-12-01T04:25:11Z	clean	65	clean:folio	65		pipeline
+C00408	2026-12-01T04:25:11Z	clean	65	clean:spacing	to mechanical Energy and Matter. ) Spirit	to mechanical Energy and Matter.) Spirit	pipeline
+C00409	2026-12-01T04:25:11Z	clean	65	clean:hyphen-join	prac-|tically	practically	pipeline
+C00410	2026-12-01T04:25:11Z	clean	65	clean:hyphen-join	concep-|tion	conception	pipeline
+C00411	2026-12-01T04:25:11Z	clean	66	clean:running-head	66 The Kybalion		pipeline
+C00412	2026-12-01T04:25:11Z	clean	66	clean:hyphen-join	mat-|ter	matter	pipeline
+C00413	2026-12-01T04:25:11Z	clean	66	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00414	2026-12-01T04:25:11Z	clean	66	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00415	2026-12-01T04:25:11Z	clean	67	clean:running-head	The Mental Universe 67		pipeline
+C00416	2026-12-01T04:25:11Z	clean	67	clean:hyphen-join	di-|vided	divided	pipeline
+C00417	2026-12-01T04:25:11Z	clean	68	clean:running-head	68 The Kybalion		pipeline
+C00418	2026-12-01T04:25:11Z	clean	68	clean:hyphen-join	frag-|ments	fragments	pipeline
+C00419	2026-12-01T04:25:11Z	clean	68	clean:hyphen-join	Correspond-|ence’’	Correspondence’’	pipeline
+C00420	2026-12-01T04:25:11Z	clean	68	clean:hyphen-join	self-|multiplication	selfmultiplication	pipeline
+C00421	2026-12-01T04:25:11Z	clean	68	clean:hyphen-join	transfer-|ring	transferring	pipeline
+C00422	2026-12-01T04:25:11Z	clean	69	clean:running-head	The Mental Universe 69		pipeline
+C00423	2026-12-01T04:25:11Z	clean	69	clean:hyphen-join	repro-|duce	reproduce	pipeline
+C00424	2026-12-01T04:25:11Z	clean	69	clean:hyphen-join	Correspond-|ence	Correspondence	pipeline
+C00425	2026-12-01T04:25:11Z	clean	69	clean:hyphen-join	MEN-|TALLY	MENTALLY	pipeline
+C00426	2026-12-01T04:25:11Z	clean	70	clean:running-head	70 The Kybalion		pipeline
+C00427	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	impos-|sible	impossible	pipeline
+C00428	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	con-|clusion	conclusion	pipeline
+C00429	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	Uni-|verses	Universes	pipeline
+C00430	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	simi-|lar	similar	pipeline
+C00431	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	de-|gree	degree	pipeline
+C00432	2026-12-01T04:25:11Z	clean	70	clean:hyphen-join	UNI-|VERSE	UNIVERSE	pipeline
+C00433	2026-12-01T04:25:11Z	clean	71	clean:running-head	The Mental Universe 71		pipeline
+C00434	2026-12-01T04:25:11Z	clean	71	clean:hyphen-join	teach-|ings	teachings	pipeline
+C00435	2026-12-01T04:25:11Z	clean	72	clean:running-head	72 The Kybalion		pipeline
+C00436	2026-12-01T04:25:11Z	clean	72	clean:hyphen-join	Mother-|hood	Motherhood	pipeline
+C00437	2026-12-01T04:25:11Z	clean	72	clean:hyphen-join	im-|ply	imply	pipeline
+C00438	2026-12-01T04:25:11Z	clean	73	clean:running-head	The Mental Universe 73		pipeline
+C00439	2026-12-01T04:25:11Z	clean	73	clean:hyphen-join	accord-|ing	according	pipeline
+C00440	2026-12-01T04:25:11Z	clean	73	clean:hyphen-join	NA-|TURE	NATURE	pipeline
+C00441	2026-12-01T04:25:11Z	clean	73	clean:hyphen-join	re-|member	remember	pipeline
+C00442	2026-12-01T04:25:11Z	clean	73	clean:hyphen-join	Correspond-|ence	Correspondence	pipeline
+C00443	2026-12-01T04:25:11Z	clean	74	clean:running-head	74 The Kybalion		pipeline
+C00444	2026-12-01T04:25:11Z	clean	74	clean:hyphen-join	remem-|ber	remember	pipeline
+C00445	2026-12-01T04:25:11Z	clean	74	clean:hyphen-join	re-|spect	respect	pipeline
+C00446	2026-12-01T04:25:11Z	clean	74	clean:hyphen-join	feel-|ing	feeling	pipeline
+C00447	2026-12-01T04:25:11Z	clean	75	clean:running-head	The Mental Universe 75		pipeline
+C00448	2026-12-01T04:25:11Z	clean	75	clean:hyphen-join	be-|ings	beings	pipeline
+C00449	2026-12-01T04:25:11Z	clean	75	clean:hyphen-join	Rela-|tive	Relative	pipeline
+C00450	2026-12-01T04:25:11Z	clean	75	clean:hyphen-join	op-|portunities	opportunities	pipeline
+C00451	2026-12-01T04:25:11Z	clean	76	clean:running-head	76 The Kybalion		pipeline
+C00452	2026-12-01T04:25:11Z	clean	77	clean:hyphen-join	know-|ing	knowing	pipeline
+C00453	2026-12-01T04:25:11Z	clean	77	clean:hyphen-join	ab-|normal	abnormal	pipeline
+C00454	2026-12-01T04:25:11Z	clean	77	clean:hyphen-join	liv-|ing	living	pipeline
+C00455	2026-12-01T04:25:11Z	clean	78	clean:running-head	78 The Kybalion		pipeline
+C00456	2026-12-01T04:25:11Z	clean	78	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00457	2026-12-01T04:25:11Z	clean	78	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00458	2026-12-01T04:25:11Z	clean	78	clean:hyphen-join	es-|cape	escape	pipeline
+C00459	2026-12-01T04:25:11Z	clean	79	clean:running-head	The Divine Paradox 79		pipeline
+C00460	2026-12-01T04:25:11Z	clean	79	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00461	2026-12-01T04:25:11Z	clean	79	clean:hyphen-join	prob-|lems	problems	pipeline
+C00462	2026-12-01T04:25:11Z	clean	79	clean:hyphen-join	per-|plex	perplex	pipeline
+C00463	2026-12-01T04:25:11Z	clean	79	clean:hyphen-join	en-|tangled	entangled	pipeline
+C00464	2026-12-01T04:25:11Z	clean	80	clean:running-head	80 The Kybalion		pipeline
+C00465	2026-12-01T04:25:11Z	clean	80	clean:hyphen-join	think-|ing	thinking	pipeline
+C00466	2026-12-01T04:25:11Z	clean	80	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00467	2026-12-01T04:25:11Z	clean	80	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00468	2026-12-01T04:25:11Z	clean	81	clean:running-head	The Divine Paradox 81		pipeline
+C00469	2026-12-01T04:25:11Z	clean	81	clean:spacing	you to realize this fact thoroughly, before .	you to realize this fact thoroughly, before.	pipeline
+C00470	2026-12-01T04:25:11Z	clean	81	clean:hyphen-join	presenta-|tion	presentation	pipeline
+C00471	2026-12-01T04:25:11Z	clean	81	clean:hyphen-join	be-|ginning	beginning	pipeline
+C00472	2026-12-01T04:25:11Z	clean	81	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00473	2026-12-01T04:25:11Z	clean	81	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00474	2026-12-01T04:25:11Z	clean	82	clean:running-head	82 The Kybalion		pipeline
+C00475	2026-12-01T04:25:11Z	clean	82	clean:hyphen-join	Ab-|solute	Absolute	pipeline
+C00476	2026-12-01T04:25:11Z	clean	82	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C00477	2026-12-01T04:25:11Z	clean	83	clean:running-head	The Divine Paradox - 83		pipeline
+C00478	2026-12-01T04:25:11Z	clean	83	clean:hyphen-join	cir-|cular	circular	pipeline
+C00479	2026-12-01T04:25:11Z	clean	83	clean:hyphen-join	notwith-|standing	notwithstanding	pipeline
+C00480	2026-12-01T04:25:11Z	clean	83	clean:hyphen-join	con-|stituted	constituted	pipeline
+C00481	2026-12-01T04:25:11Z	clean	83	clean:hyphen-join	re-|produce	reproduce	pipeline
+C00482	2026-12-01T04:25:11Z	clean	83	clean:hyphen-join	rec-|ognize	recognize	pipeline
+C00483	2026-12-01T04:25:11Z	clean	84	clean:running-head	84 The Kybalion		pipeline
+C00484	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	Men-|tality	Mentality	pipeline
+C00485	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	il-|lusory	illusory	pipeline
+C00486	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	under-|stand	understand	pipeline
+C00487	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	prog-|ress	progress	pipeline
+C00488	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00489	2026-12-01T04:25:11Z	clean	84	clean:hyphen-join	be-|cause	because	pipeline
+C00490	2026-12-01T04:25:11Z	clean	85	clean:running-head	The Divine Paradox 85		pipeline
+C00491	2026-12-01T04:25:11Z	clean	85	clean:hyphen-join	INFIN-|ITE	INFINITE	pipeline
+C00492	2026-12-01T04:25:11Z	clean	85	clean:hyphen-join	rest-|ing	resting	pipeline
+C00493	2026-12-01T04:25:11Z	clean	85	clean:hyphen-join	al-|though	although	pipeline
+C00494	2026-12-01T04:25:11Z	clean	86	clean:running-head	86 The Kybalion		pipeline
+C00495	2026-12-01T04:25:11Z	clean	86	clean:hyphen-join	rela-|tive	relative	pipeline
+C00496	2026-12-01T04:25:11Z	clean	87	clean:running-head	The Divine Paradox 87		pipeline
+C00497	2026-12-01T04:25:11Z	clean	87	clean:hyphen-join	es-|cape	escape	pipeline
+C00498	2026-12-01T04:25:11Z	clean	87	clean:hyphen-join	de-|gree	degree	pipeline
+C00499	2026-12-01T04:25:11Z	clean	87	clean:hyphen-join	sub-|servient	subservient	pipeline
+C00500	2026-12-01T04:25:11Z	clean	87	clean:hyphen-join	pre-|sumption	presumption	pipeline
+C00501	2026-12-01T04:25:11Z	clean	88	clean:running-head	88 [[D0036]]		pipeline
+C00502	2026-12-01T04:25:11Z	clean	88	clean:hyphen-join	con-|ceptions	conceptions	pipeline
+C00503	2026-12-01T04:25:11Z	clean	88	clean:hyphen-join	Evolu-|tion	Evolution	pipeline
+C00504	2026-12-01T04:25:11Z	clean	88	clean:hyphen-join	In-|finite	Infinite	pipeline
+C00505	2026-12-01T04:25:11Z	clean	88	clean:hyphen-join	high-|est	highest	pipeline
+C00506	2026-12-01T04:25:11Z	clean	89	clean:running-head	The Divine Paradox 89		pipeline
+C00507	2026-12-01T04:25:11Z	clean	89	clean:hyphen-join	philoso-|pher	philosopher	pipeline
+C00508	2026-12-01T04:25:11Z	clean	89	clean:hyphen-join	state-|ment	statement	pipeline
+C00509	2026-12-01T04:25:11Z	clean	89	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00510	2026-12-01T04:25:11Z	clean	90	clean:running-head	90 The Kybalion		pipeline
+C00511	2026-12-01T04:25:11Z	clean	90	clean:hyphen-join	philoso-|phers	philosophers	pipeline
+C00512	2026-12-01T04:25:11Z	clean	90	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00513	2026-12-01T04:25:11Z	clean	91	clean:running-head	The Divine Paradox 91		pipeline
+C00514	2026-12-01T04:25:11Z	clean	91	clean:hyphen-join	sub-|stantial	substantial	pipeline
+C00515	2026-12-01T04:25:11Z	clean	91	clean:hyphen-join	be-|tween	between	pipeline
+C00516	2026-12-01T04:25:11Z	clean	91	clean:hyphen-join	ad-|vantage	advantage	pipeline
+C00517	2026-12-01T04:25:11Z	clean	91	clean:hyphen-join	there-|from	therefrom	pipeline
+C00518	2026-12-01T04:25:11Z	clean	92	clean:running-head	92 The Kybahon		pipeline
+C00519	2026-12-01T04:25:11Z	clean	92	clean:hyphen-join	prac-|tical	practical	pipeline
+C00520	2026-12-01T04:25:11Z	clean	92	clean:hyphen-join	unde-|sirable	undesirable	pipeline
+C00521	2026-12-01T04:25:11Z	clean	92	clean:hyphen-join	al-|ways	always	pipeline
+C00522	2026-12-01T04:25:11Z	clean	93	clean:running-head	The Divine Paradox 93		pipeline
+C00523	2026-12-01T04:25:11Z	clean	93	clean:hyphen-join	Mean-|ing	Meaning	pipeline
+C00524	2026-12-01T04:25:11Z	clean	93	clean:hyphen-join	ten-|dency	tendency	pipeline
+C00525	2026-12-01T04:25:11Z	clean	95	clean:folio	95		pipeline
+C00526	2026-12-01T04:25:11Z	clean	95	clean:hyphen-join	under-|stands	understands	pipeline
+C00527	2026-12-01T04:25:11Z	clean	95	clean:hyphen-join	knowl-|edge	knowledge	pipeline
+C00528	2026-12-01T04:25:11Z	clean	96	clean:running-head	96 The Kybalion		pipeline
+C00529	2026-12-01T04:25:11Z	clean	96	clean:hyphen-join	re-|ligious	religious	pipeline
+C00530	2026-12-01T04:25:11Z	clean	96	clean:hyphen-join	Teach-|ing	Teaching	pipeline
+C00531	2026-12-01T04:25:11Z	clean	96	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00532	2026-12-01T04:25:11Z	clean	96	clean:hyphen-join	Uni-|verse	Universe	pipeline
+C00533	2026-12-01T04:25:11Z	clean	96	clean:hyphen-join	remain-|ing	remaining	pipeline
+C00534	2026-12-01T04:25:11Z	clean	97	clean:running-head	“The All’ in All 97		pipeline
+C00535	2026-12-01T04:25:11Z	clean	97	clean:hyphen-join	form-|ing	forming	pipeline
+C00536	2026-12-01T04:25:11Z	clean	97	clean:hyphen-join	re-|maining	remaining	pipeline
+C00537	2026-12-01T04:25:11Z	clean	97	clean:hyphen-join	Shakes-|peare	Shakespeare	pipeline
+C00538	2026-12-01T04:25:11Z	clean	98	clean:running-head	98 The Kybalion		pipeline
+C00539	2026-12-01T04:25:11Z	clean	98	clean:hyphen-join	char-|acters	characters	pipeline
+C00540	2026-12-01T04:25:11Z	clean	98	clean:hyphen-join	spir-|itual	spiritual	pipeline
+C00541	2026-12-01T04:25:11Z	clean	98	clean:hyphen-join	vocif-|erously	vociferously	pipeline
+C00542	2026-12-01T04:25:11Z	clean	98	clean:hyphen-join	half-|wise	halfwise	pipeline
+C00543	2026-12-01T04:25:11Z	clean	98	clean:hyphen-join	cry-|ing	crying	pipeline
+C00544	2026-12-01T04:25:11Z	clean	99	clean:running-head	“The All’’ in All 99		pipeline
+C00545	2026-12-01T04:25:11Z	clean	99	clean:hyphen-join	earth-|worm	earthworm	pipeline
+C00546	2026-12-01T04:25:11Z	clean	99	clean:hyphen-join	earth-|worm	earthworm	pipeline
+C00547	2026-12-01T04:25:11Z	clean	99	clean:hyphen-join	neces-|sarily	necessarily	pipeline
+C00548	2026-12-01T04:25:11Z	clean	99	clean:hyphen-join	crea-|tion	creation	pipeline
+C00549	2026-12-01T04:25:11Z	clean	100	clean:running-head	100 The Kybalion		pipeline
+C00550	2026-12-01T04:25:11Z	clean	100	clean:hyphen-join	imma-|nent	immanent	pipeline
+C00551	2026-12-01T04:25:11Z	clean	100	clean:hyphen-join	spir-|itual	spiritual	pipeline
+C00552	2026-12-01T04:25:11Z	clean	100	clean:hyphen-join	exist-|ence	existence	pipeline
+C00553	2026-12-01T04:25:11Z	clean	101	clean:running-head	‘The All’’ in All 101		pipeline
+C00554	2026-12-01T04:25:11Z	clean	101	clean:hyphen-join	Vibra-|tion	Vibration	pipeline
+C00555	2026-12-01T04:25:11Z	clean	101	clean:hyphen-join	mani-|fested	manifested	pipeline
+C00556	2026-12-01T04:25:11Z	clean	101	clean:hyphen-join	crea-|tion	creation	pipeline
+C00557	2026-12-01T04:25:11Z	clean	101	clean:hyphen-join	Her-|metists	Hermetists	pipeline
+C00558	2026-12-01T04:25:11Z	clean	102	clean:running-head	102 The Kybalion		pipeline
+C00559	2026-12-01T04:25:11Z	clean	102	clean:hyphen-join	pen-|dulum	pendulum	pipeline
+C00560	2026-12-01T04:25:11Z	clean	102	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00561	2026-12-01T04:25:11Z	clean	102	clean:hyphen-join	Out-|pouring	Outpouring	pipeline
+C00562	2026-12-01T04:25:11Z	clean	102	clean:hyphen-join	dif-|ference	difference	pipeline
+C00563	2026-12-01T04:25:11Z	clean	103	clean:running-head	“The All’’ [[D0052]] All 103		pipeline
+C00564	2026-12-01T04:25:11Z	clean	103	clean:hyphen-join	Evolu-|tion	Evolution	pipeline
+C00565	2026-12-01T04:25:11Z	clean	103	clean:hyphen-join	Con-|templation’’	Contemplation’’	pipeline
+C00566	2026-12-01T04:25:11Z	clean	103	clean:hyphen-join	em-|ployed	employed	pipeline
+C00567	2026-12-01T04:25:11Z	clean	104	clean:running-head	104 The Kybalion		pipeline
+C00568	2026-12-01T04:25:11Z	clean	104	clean:hyphen-join	up-|ward	upward	pipeline
+C00569	2026-12-01T04:25:11Z	clean	104	clean:hyphen-join	evi-|dence	evidence	pipeline
+C00570	2026-12-01T04:25:11Z	clean	105	clean:running-head	“The All’’ in All 105		pipeline
+C00571	2026-12-01T04:25:11Z	clean	105	clean:hyphen-join	medita-|tion	meditation	pipeline
+C00572	2026-12-01T04:25:11Z	clean	105	clean:hyphen-join	medi-|tation	meditation	pipeline
+C00573	2026-12-01T04:25:11Z	clean	106	clean:running-head	106 The Kybalion		pipeline
+C00574	2026-12-01T04:25:11Z	clean	107	clean:running-head	“The All’’ in All 107		pipeline
+C00575	2026-12-01T04:25:11Z	clean	107	clean:hyphen-join	ad-|vance	advance	pipeline
+C00576	2026-12-01T04:25:11Z	clean	107	clean:hyphen-join	com-|pelled’’	compelled’’	pipeline
+C00577	2026-12-01T04:25:11Z	clean	107	clean:hyphen-join	in-|stinct	instinct	pipeline
+C00578	2026-12-01T04:25:11Z	clean	107	clean:hyphen-join	in-|stinct’’	instinct’’	pipeline
+C00579	2026-12-01T04:25:11Z	clean	108	clean:running-head	108 The Kybalion		pipeline
+C00580	2026-12-01T04:25:11Z	clean	108	clean:hyphen-join	in-|ternal	internal	pipeline
+C00581	2026-12-01T04:25:11Z	clean	108	clean:hyphen-join	Un-|knowable	Unknowable	pipeline
+C00582	2026-12-01T04:25:11Z	clean	108	clean:hyphen-join	truth-|fully	truthfully	pipeline
+C00583	2026-12-01T04:25:11Z	clean	109	clean:running-head	“The All’’ in All 109		pipeline
+C00584	2026-12-01T04:25:11Z	clean	109	clean:hyphen-join	opin-|ion	opinion	pipeline
+C00585	2026-12-01T04:25:11Z	clean	109	clean:hyphen-join	Prin-|ciples	Principles	pipeline
+C00586	2026-12-01T04:25:11Z	clean	109	clean:hyphen-join	Teach-|ers	Teachers	pipeline
+C00587	2026-12-01T04:25:11Z	clean	110	clean:running-head	110 The Kybalion		pipeline
+C00588	2026-12-01T04:25:11Z	clean	110	clean:hyphen-join	Under-|standing	Understanding	pipeline
+C00589	2026-12-01T04:25:11Z	clean	110	clean:hyphen-join	ad-|vanced	advanced	pipeline
+C00590	2026-12-01T04:25:11Z	clean	110	clean:hyphen-join	Under-|standing	Understanding	pipeline
+C00591	2026-12-01T04:25:11Z	clean	110	clean:hyphen-join	Teach-|ing	Teaching	pipeline
+C00592	2026-12-01T04:25:11Z	clean	111	clean:running-head	“The All’’ in All 111		pipeline
+C00593	2026-12-01T04:25:11Z	clean	111	clean:hyphen-join	knowl-|edge	knowledge	pipeline
+C00594	2026-12-01T04:25:11Z	clean	113	clean:folio	113		pipeline
+C00595	2026-12-01T04:25:11Z	clean	113	clean:hyphen-join	har-|mony	harmony	pipeline
+C00596	2026-12-01T04:25:11Z	clean	113	clean:hyphen-join	be-|tween	between	pipeline
+C00597	2026-12-01T04:25:11Z	clean	113	clean:hyphen-join	be-|cause	because	pipeline
+C00598	2026-12-01T04:25:11Z	clean	113	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C00599	2026-12-01T04:25:11Z	clean	113	clean:hyphen-join	Philoso-|phy	Philosophy	pipeline
+C00600	2026-12-01T04:25:11Z	clean	114	clean:running-head	114 The Kybalion		pipeline
+C00601	2026-12-01T04:25:11Z	clean	114	clean:hyphen-join	arti-|ficial	artificial	pipeline
+C00602	2026-12-01T04:25:11Z	clean	114	clean:hyphen-join	ascend-|ing	ascending	pipeline
+C00603	2026-12-01T04:25:11Z	clean	114	clean:hyphen-join	be-|tween	between	pipeline
+C00604	2026-12-01T04:25:11Z	clean	114	clean:hyphen-join	Physi-|eal	Physieal	pipeline
+C00605	2026-12-01T04:25:11Z	clean	114	clean:hyphen-join	be-|tween	between	pipeline
+C00606	2026-12-01T04:25:11Z	clean	115	clean:running-head	Planes of Correspondence 115		pipeline
+C00607	2026-12-01T04:25:11Z	clean	115	clean:hyphen-join	gen-|eral	general	pipeline
+C00608	2026-12-01T04:25:11Z	clean	115	clean:hyphen-join	con-|sider	consider	pipeline
+C00609	2026-12-01T04:25:11Z	clean	115	clean:hyphen-join	re-|garding	regarding	pipeline
+C00610	2026-12-01T04:25:11Z	clean	115	clean:hyphen-join	Some-|what	Somewhat	pipeline
+C00611	2026-12-01T04:25:11Z	clean	115	clean:hyphen-join	re-|lating	relating	pipeline
+C00612	2026-12-01T04:25:11Z	clean	116	clean:running-head	116 The Kybalion		pipeline
+C00613	2026-12-01T04:25:11Z	clean	116	clean:hyphen-join	Di-|mension	Dimension	pipeline
+C00614	2026-12-01T04:25:11Z	clean	116	clean:hyphen-join	deter-|mining	determining	pipeline
+C00615	2026-12-01T04:25:11Z	clean	116	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00616	2026-12-01T04:25:11Z	clean	117	clean:running-head	Planes of Correspondence 117		pipeline
+C00617	2026-12-01T04:25:11Z	clean	117	clean:hyphen-join	mani-|festation	manifestation	pipeline
+C00618	2026-12-01T04:25:11Z	clean	117	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00619	2026-12-01T04:25:11Z	clean	117	clean:hyphen-join	di-|visions	divisions	pipeline
+C00620	2026-12-01T04:25:11Z	clean	117	clean:hyphen-join	funda-|mentally	fundamentally	pipeline
+C00621	2026-12-01T04:25:11Z	clean	118	clean:running-head	118 The Kybalion		pipeline
+C00622	2026-12-01T04:25:11Z	clean	118	clean:hyphen-join	shad-|ing	shading	pipeline
+C00623	2026-12-01T04:25:11Z	clean	118	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C00624	2026-12-01T04:25:11Z	clean	118	clean:hyphen-join	Mat-|ter	Matter	pipeline
+C00625	2026-12-01T04:25:11Z	clean	118	clean:hyphen-join	En-|ergy	Energy	pipeline
+C00626	2026-12-01T04:25:11Z	clean	118	clean:hyphen-join	cer-|tain	certain	pipeline
+C00627	2026-12-01T04:25:11Z	clean	119	clean:running-head	Planes of Correspondence 119		pipeline
+C00628	2026-12-01T04:25:11Z	clean	119	clean:hyphen-join	Radi-|ant	Radiant	pipeline
+C00629	2026-12-01T04:25:11Z	clean	120	clean:running-head	120 The Kybalion		pipeline
+C00630	2026-12-01T04:25:11Z	clean	120	clean:hyphen-join	elastic-|ity	elasticity	pipeline
+C00631	2026-12-01T04:25:11Z	clean	120	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00632	2026-12-01T04:25:11Z	clean	120	clean:hyphen-join	Sub-|stance	Substance	pipeline
+C00633	2026-12-01T04:25:11Z	clean	120	clean:hyphen-join	sub-|planes	subplanes	pipeline
+C00634	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	sub-|planes	subplanes	pipeline
+C00635	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	manifes-|tations	manifestations	pipeline
+C00636	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	phenom-|ena	phenomena	pipeline
+C00637	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	com-|prises	comprises	pipeline
+C00638	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	char-|acteristics	characteristics	pipeline
+C00639	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	rec-|ognized	recognized	pipeline
+C00640	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	ordi-|nary	ordinary	pipeline
+C00641	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	ordi-|nary	ordinary	pipeline
+C00642	2026-12-01T04:25:11Z	clean	121	clean:hyphen-join	employ-|ing	employing	pipeline
+C00643	2026-12-01T04:25:11Z	clean	122	clean:running-head	122 The Kybalion		pipeline
+C00644	2026-12-01T04:25:11Z	clean	122	clean:hyphen-join	elab-|orate	elaborate	pipeline
+C00645	2026-12-01T04:25:11Z	clean	122	clean:hyphen-join	them-|selves	themselves	pipeline
+C00646	2026-12-01T04:25:11Z	clean	123	clean:running-head	Planes of Correspondence 123		pipeline
+C00647	2026-12-01T04:25:11Z	clean	123	clean:spacing	a fact, and others are referred to some of ,	a fact, and others are referred to some of,	pipeline
+C00648	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	Phys-|ical	Physical	pipeline
+C00649	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	mov-|ing	moving	pipeline
+C00650	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	attrac-|tions	attractions	pipeline
+C00651	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	non-|affinities	nonaffinities	pipeline
+C00652	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	dar-|ing	daring	pipeline
+C00653	2026-12-01T04:25:11Z	clean	123	clean:hyphen-join	ex-|pressed	expressed	pipeline
+C00654	2026-12-01T04:25:11Z	clean	124	clean:running-head	124 The Kybalion		pipeline
+C00655	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	com-|prises	comprises	pipeline
+C00656	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	invis-|ible	invisible	pipeline
+C00657	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	min-|eral	mineral	pipeline
+C00658	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	con-|ditions	conditions	pipeline
+C00659	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	king-|doms	kingdoms	pipeline
+C00660	2026-12-01T04:25:11Z	clean	124	clean:hyphen-join	per-|son	person	pipeline
+C00661	2026-12-01T04:25:11Z	clean	125	clean:running-head	Planes of Correspondence 125		pipeline
+C00662	2026-12-01T04:25:11Z	clean	125	clean:hyphen-join	ele-|mental’’	elemental’’	pipeline
+C00663	2026-12-01T04:25:11Z	clean	125	clean:hyphen-join	con-|ditions	conditions	pipeline
+C00664	2026-12-01T04:25:11Z	clean	125	clean:hyphen-join	ani-|mating	animating	pipeline
+C00665	2026-12-01T04:25:11Z	clean	125	clean:hyphen-join	enti-|ties	entities	pipeline
+C00666	2026-12-01T04:25:11Z	clean	125	clean:hyphen-join	ele-|mental	elemental	pipeline
+C00667	2026-12-01T04:25:11Z	clean	126	clean:running-head	126 The Kybalion		pipeline
+C00668	2026-12-01T04:25:11Z	clean	126	clean:hyphen-join	manifesta-|tions	manifestations	pipeline
+C00669	2026-12-01T04:25:11Z	clean	126	clean:hyphen-join	com-|mon	common	pipeline
+C00670	2026-12-01T04:25:11Z	clean	126	clean:hyphen-join	divi-|sion	division	pipeline
+C00671	2026-12-01T04:25:11Z	clean	126	clean:hyphen-join	bor-|ders	borders	pipeline
+C00672	2026-12-01T04:25:11Z	clean	126	clean:hyphen-join	be-|fore	before	pipeline
+C00673	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	Super-|Man’’	SuperMan’’	pipeline
+C00674	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	sub-|ject	subject	pipeline
+C00675	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	philos-|ophy	philosophy	pipeline
+C00676	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	har-|monies	harmonies	pipeline
+C00677	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	neces-|sary	necessary	pipeline
+C00678	2026-12-01T04:25:11Z	clean	127	clean:hyphen-join	con-|necting	connecting	pipeline
+C00679	2026-12-01T04:25:11Z	clean	128	clean:running-head	128 The Kybalion		pipeline
+C00680	2026-12-01T04:25:11Z	clean	128	clean:hyphen-join	Ele-|mentals	Elementals	pipeline
+C00681	2026-12-01T04:25:11Z	clean	128	clean:hyphen-join	occult-|ists	occultists	pipeline
+C00682	2026-12-01T04:25:11Z	clean	129	clean:running-head	Planes of Correspondence 129		pipeline
+C00683	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	sub-|divisions	subdivisions	pipeline
+C00684	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	earth-|worm	earthworm	pipeline
+C00685	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	can-|not	cannot	pipeline
+C00686	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	ma-|terial	material	pipeline
+C00687	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	Demi-|Gods	DemiGods	pipeline
+C00688	2026-12-01T04:25:11Z	clean	129	clean:hyphen-join	unthink-|able	unthinkable	pipeline
+C00689	2026-12-01T04:25:11Z	clean	130	clean:running-head	130 The Kybalion		pipeline
+C00690	2026-12-01T04:25:11Z	clean	130	clean:hyphen-join	ap-|plicable	applicable	pipeline
+C00691	2026-12-01T04:25:11Z	clean	130	clean:hyphen-join	ex-|tend	extend	pipeline
+C00692	2026-12-01T04:25:11Z	clean	130	clean:hyphen-join	ad-|vanced	advanced	pipeline
+C00693	2026-12-01T04:25:11Z	clean	131	clean:running-head	Planes of Correspondence 131		pipeline
+C00694	2026-12-01T04:25:11Z	clean	131	clean:hyphen-join	Uni-|versal	Universal	pipeline
+C00695	2026-12-01T04:25:11Z	clean	131	clean:hyphen-join	out-|stripped	outstripped	pipeline
+C00696	2026-12-01T04:25:11Z	clean	131	clean:hyphen-join	fore-|gone	foregone	pipeline
+C00697	2026-12-01T04:25:11Z	clean	131	clean:hyphen-join	up-|ward	upward	pipeline
+C00698	2026-12-01T04:25:11Z	clean	131	clean:hyphen-join	regard-|ing	regarding	pipeline
+C00699	2026-12-01T04:25:11Z	clean	132	clean:running-head	132 The Kybalion		pipeline
+C00700	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	dan-|gerous	dangerous	pipeline
+C00701	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	Her-|metists	Hermetists	pipeline
+C00702	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	Ani-|mated	Animated	pipeline
+C00703	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	Es-|sence	Essence	pipeline
+C00704	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	spirit-|uelle	spirituelle	pipeline
+C00705	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	occult-|ists	occultists	pipeline
+C00706	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	Spir-|itual	Spiritual	pipeline
+C00707	2026-12-01T04:25:11Z	clean	132	clean:hyphen-join	reli-|gions	religions	pipeline
+C00708	2026-12-01T04:25:11Z	clean	133	clean:running-head	Planes of Correspondence 133		pipeline
+C00709	2026-12-01T04:25:11Z	clean	133	clean:hyphen-join	Oc-|ult	Ocult	pipeline
+C00710	2026-12-01T04:25:11Z	clean	133	clean:hyphen-join	pow-|rs	powrs	pipeline
+C00711	2026-12-01T04:25:11Z	clean	133	clean:hyphen-join	Ma-|erial	Maerial	pipeline
+C00712	2026-12-01T04:25:11Z	clean	133	clean:hyphen-join	An-|rels	Anrels	pipeline
+C00713	2026-12-01T04:25:11Z	clean	133	clean:hyphen-join	inevi-|ably	ineviably	pipeline
+C00714	2026-12-01T04:25:11Z	clean	134	clean:running-head	134 The Kybalion		pipeline
+C00715	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	Corre-|spondence	Correspondence	pipeline
+C00716	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00717	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	Cor-|respondence	Correspondence	pipeline
+C00718	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	man-|ifests	manifests	pipeline
+C00719	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	con-|tradictory	contradictory	pipeline
+C00720	2026-12-01T04:25:11Z	clean	134	clean:hyphen-join	man-|ifests	manifests	pipeline
+C00721	2026-12-01T04:25:11Z	clean	135	clean:running-head	Planes of Correspondence 135		pipeline
+C00722	2026-12-01T04:25:11Z	clean	137	clean:folio	137		pipeline
+C00723	2026-12-01T04:25:11Z	clean	137	clean:hyphen-join	sci-|ence	science	pipeline
+C00724	2026-12-01T04:25:11Z	clean	137	clean:hyphen-join	Twen-|tieth	Twentieth	pipeline
+C00725	2026-12-01T04:25:11Z	clean	138	clean:running-head	138 The Kybalion		pipeline
+C00726	2026-12-01T04:25:11Z	clean	138	clean:hyphen-join	mo-|tion	motion	pipeline
+C00727	2026-12-01T04:25:11Z	clean	138	clean:hyphen-join	atten-|tion	attention	pipeline
+C00728	2026-12-01T04:25:11Z	clean	138	clean:hyphen-join	ex-|tremely	extremely	pipeline
+C00729	2026-12-01T04:25:11Z	clean	138	clean:hyphen-join	mov-|ing	moving	pipeline
+C00730	2026-12-01T04:25:11Z	clean	139	clean:running-head	Vibration 139		pipeline
+C00731	2026-12-01T04:25:11Z	clean	139	clean:hyphen-join	mani-|fests	manifests	pipeline
+C00732	2026-12-01T04:25:11Z	clean	139	clean:hyphen-join	move-|ment	movement	pipeline
+C00733	2026-12-01T04:25:11Z	clean	139	clean:hyphen-join	be-|lieved	believed	pipeline
+C00734	2026-12-01T04:25:11Z	clean	139	clean:hyphen-join	com-|posed	composed	pipeline
+C00735	2026-12-01T04:25:11Z	clean	140	clean:running-head	140 The Kybalion		pipeline
+C00736	2026-12-01T04:25:11Z	clean	140	clean:hyphen-join	accord-|ance	accordance	pipeline
+C00737	2026-12-01T04:25:11Z	clean	140	clean:hyphen-join	Vibra-|tion	Vibration	pipeline
+C00738	2026-12-01T04:25:11Z	clean	140	clean:hyphen-join	Mo-|lecular	Molecular	pipeline
+C00739	2026-12-01T04:25:11Z	clean	140	clean:hyphen-join	Attrac-|tion	Attraction	pipeline
+C00740	2026-12-01T04:25:11Z	clean	140	clean:hyphen-join	mys-|tery	mystery	pipeline
+C00741	2026-12-01T04:25:11Z	clean	141	clean:running-head	Vibration 141		pipeline
+C00742	2026-12-01T04:25:11Z	clean	141	clean:hyphen-join	under-|tood	undertood	pipeline
+C00743	2026-12-01T04:25:11Z	clean	141	clean:hyphen-join	Sub-|tance	Subtance	pipeline
+C00744	2026-12-01T04:25:11Z	clean	141	clean:hyphen-join	en-|irely	enirely	pipeline
+C00745	2026-12-01T04:25:11Z	clean	142	clean:running-head	142 The Kybalion		pipeline
+C00746	2026-12-01T04:25:11Z	clean	142	clean:hyphen-join	read-|ily	readily	pipeline
+C00747	2026-12-01T04:25:11Z	clean	143	clean:running-head	Vibration 143		pipeline
+C00748	2026-12-01T04:25:11Z	clean	143	clean:hyphen-join	de-|grees	degrees	pipeline
+C00749	2026-12-01T04:25:11Z	clean	143	clean:hyphen-join	becom-|ing	becoming	pipeline
+C00750	2026-12-01T04:25:11Z	clean	143	clean:hyphen-join	disap-|pears	disappears	pipeline
+C00751	2026-12-01T04:25:11Z	clean	144	clean:running-head	144 The Kybalion		pipeline
+C00752	2026-12-01T04:25:11Z	clean	144	clean:hyphen-join	ele-|ments	elements	pipeline
+C00753	2026-12-01T04:25:11Z	clean	144	clean:hyphen-join	follow-|ing	following	pipeline
+C00754	2026-12-01T04:25:11Z	clean	144	clean:hyphen-join	sepa-|rated	separated	pipeline
+C00755	2026-12-01T04:25:11Z	clean	145	clean:running-head	Vibration 145		pipeline
+C00756	2026-12-01T04:25:11Z	clean	145	clean:hyphen-join	entan-|gled	entangled	pipeline
+C00757	2026-12-01T04:25:11Z	clean	145	clean:hyphen-join	ma-|terial	material	pipeline
+C00758	2026-12-01T04:25:11Z	clean	145	clean:hyphen-join	accom-|panied	accompanied	pipeline
+C00759	2026-12-01T04:25:11Z	clean	146	clean:running-head	146 The Kybalion		pipeline
+C00760	2026-12-01T04:25:11Z	clean	146	clean:hyphen-join	ac-|quainted	acquainted	pipeline
+C00761	2026-12-01T04:25:11Z	clean	146	clean:hyphen-join	Princi-|ple	Principle	pipeline
+C00762	2026-12-01T04:25:11Z	clean	146	clean:hyphen-join	Phe-|nomena	Phenomena	pipeline
+C00763	2026-12-01T04:25:11Z	clean	147	clean:running-head	Vibration 147		pipeline
+C00764	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	Transmu-|tation	Transmutation	pipeline
+C00765	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	phenom-|ena	phenomena	pipeline
+C00766	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	Mas-|ters	Masters	pipeline
+C00767	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	appar-|ently	apparently	pipeline
+C00768	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	ob-|jects	objects	pipeline
+C00769	2026-12-01T04:25:11Z	clean	147	clean:hyphen-join	Prin-|cible	Princible	pipeline
+C00770	2026-12-01T04:25:11Z	clean	149	clean:folio	149		pipeline
+C00771	2026-12-01T04:25:11Z	clean	149	clean:hyphen-join	de-|gree	degree	pipeline
+C00772	2026-12-01T04:25:11Z	clean	149	clean:hyphen-join	para-|doxes	paradoxes	pipeline
+C00773	2026-12-01T04:25:11Z	clean	149	clean:hyphen-join	recog-|nized	recognized	pipeline
+C00774	2026-12-01T04:25:11Z	clean	149	clean:hyphen-join	say-|ings	sayings	pipeline
+C00775	2026-12-01T04:25:11Z	clean	149	clean:hyphen-join	follow-|ing	following	pipeline
+C00776	2026-12-01T04:25:11Z	clean	150	clean:running-head	150 The Kybalion		pipeline
+C00777	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	seem-|ingly	seemingly	pipeline
+C00778	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	recon-|ciled	reconciled	pipeline
+C00779	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	de-|gree’’	degree’’	pipeline
+C00780	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	reconcilia-|tion	reconciliation	pipeline
+C00781	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	recogni-|tion	recognition	pipeline
+C00782	2026-12-01T04:25:11Z	clean	150	clean:hyphen-join	Manifesta-|tion	Manifestation	pipeline
+C00783	2026-12-01T04:25:11Z	clean	151	clean:running-head	Polarity 151		pipeline
+C00784	2026-12-01T04:25:11Z	clean	151	clean:hyphen-join	thermom-|eter	thermometer	pipeline
+C00785	2026-12-01T04:25:11Z	clean	151	clean:hyphen-join	vibra-|tions	vibrations	pipeline
+C00786	2026-12-01T04:25:11Z	clean	151	clean:hyphen-join	rel-|ative	relative	pipeline
+C00787	2026-12-01T04:25:11Z	clean	152	clean:running-head	152 The Kybalion		pipeline
+C00788	2026-12-01T04:25:11Z	clean	152	clean:hyphen-join	dif-|ferences	differences	pipeline
+C00789	2026-12-01T04:25:11Z	clean	152	clean:hyphen-join	vio-|let	violet	pipeline
+C00790	2026-12-01T04:25:11Z	clean	152	clean:hyphen-join	rela-|tive	relative	pipeline
+C00791	2026-12-01T04:25:11Z	clean	153	clean:running-head	Polarity 153		pipeline
+C00792	2026-12-01T04:25:11Z	clean	153	clean:spacing	things diametrically opposed to each other ;	things diametrically opposed to each other;	pipeline
+C00793	2026-12-01T04:25:11Z	clean	154	clean:running-head	154 The Kybalion		pipeline
+C00794	2026-12-01T04:25:11Z	clean	154	clean:hyphen-join	Her-|metist	Hermetist	pipeline
+C00795	2026-12-01T04:25:11Z	clean	154	clean:hyphen-join	can-|not	cannot	pipeline
+C00796	2026-12-01T04:25:11Z	clean	154	clean:hyphen-join	be-|tween	between	pipeline
+C00797	2026-12-01T04:25:11Z	clean	154	clean:hyphen-join	Fear-|lessness	Fearlessness	pipeline
+C00798	2026-12-01T04:25:11Z	clean	155	clean:running-head	Polarity 155		pipeline
+C00799	2026-12-01T04:25:11Z	clean	155	clean:hyphen-join	un-|derstood	understood	pipeline
+C00800	2026-12-01T04:25:11Z	clean	155	clean:hyphen-join	an-|other	another	pipeline
+C00801	2026-12-01T04:25:11Z	clean	155	clean:hyphen-join	vibra-|tions	vibrations	pipeline
+C00802	2026-12-01T04:25:11Z	clean	156	clean:running-head	156 The Kybalion		pipeline
+C00803	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	transmuta-|tion	transmutation	pipeline
+C00804	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C00805	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	Pos-|itive	Positive	pipeline
+C00806	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	Posi-|tive	Positive	pipeline
+C00807	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	direc-|tion	direction	pipeline
+C00808	2026-12-01T04:25:11Z	clean	156	clean:hyphen-join	Posi-|tive	Positive	pipeline
+C00809	2026-12-01T04:25:11Z	clean	157	clean:running-head	Polarity 157		pipeline
+C00810	2026-12-01T04:25:11Z	clean	157	clean:hyphen-join	an-|other	another	pipeline
+C00811	2026-12-01T04:25:11Z	clean	157	clean:hyphen-join	under-|stood	understood	pipeline
+C00812	2026-12-01T04:25:11Z	clean	157	clean:hyphen-join	prin-|ciple	principle	pipeline
+C00813	2026-12-01T04:25:11Z	clean	157	clean:hyphen-join	bring-|ing	bringing	pipeline
+C00814	2026-12-01T04:25:11Z	clean	157	clean:hyphen-join	vibra-|tion	vibration	pipeline
+C00815	2026-12-01T04:25:11Z	clean	158	clean:running-head	158 The Kybalion		pipeline
+C00816	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	posi-|tive	positive	pipeline
+C00817	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	mat-|ters	matters	pipeline
+C00818	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	meth-|ods	methods	pipeline
+C00819	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	famil-|iarize	familiarize	pipeline
+C00820	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	Po-|larity	Polarity	pipeline
+C00821	2026-12-01T04:25:11Z	clean	158	clean:hyphen-join	sub-|jects	subjects	pipeline
+C00822	2026-12-01T04:25:11Z	clean	159	clean:folio	159		pipeline
+C00823	2026-12-01T04:25:11Z	clean	159	clean:spacing	and backward; a pendulum-like movement ;	and backward; a pendulum-like movement;	pipeline
+C00824	2026-12-01T04:25:11Z	clean	159	clean:hyphen-join	mani-|fests	manifests	pipeline
+C00825	2026-12-01T04:25:11Z	clean	159	clean:hyphen-join	move-|ment	movement	pipeline
+C00826	2026-12-01T04:25:11Z	clean	159	clean:hyphen-join	con-|nected	connected	pipeline
+C00827	2026-12-01T04:25:11Z	clean	159	clean:hyphen-join	de-|scribed	described	pipeline
+C00828	2026-12-01T04:25:11Z	clean	160	clean:running-head	160 The Kybalion		pipeline
+C00829	2026-12-01T04:25:11Z	clean	160	clean:spacing	word it. Universes are created ; reach their	word it. Universes are created; reach their	pipeline
+C00830	2026-12-01T04:25:11Z	clean	160	clean:hyphen-join	In-|breathing	Inbreathing	pipeline
+C00831	2026-12-01T04:25:11Z	clean	161	clean:running-head	Rhythm 161		pipeline
+C00832	2026-12-01T04:25:11Z	clean	161	clean:hyphen-join	im-|pulse	impulse	pipeline
+C00833	2026-12-01T04:25:11Z	clean	161	clean:hyphen-join	ener-|gies	energies	pipeline
+C00834	2026-12-01T04:25:11Z	clean	161	clean:hyphen-join	govern-|ments	governments	pipeline
+C00835	2026-12-01T04:25:11Z	clean	161	clean:hyphen-join	new-|birth	newbirth	pipeline
+C00836	2026-12-01T04:25:11Z	clean	162	clean:running-head	162 The Kybalion		pipeline
+C00837	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	move-|ment	movement	pipeline
+C00838	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	ap-|plied	applied	pipeline
+C00839	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	ap-|plied	applied	pipeline
+C00840	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	Pen-|dulum	Pendulum	pipeline
+C00841	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	under-|stood	understood	pipeline
+C00842	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	prin-|ciple	principle	pipeline
+C00843	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	man-|ifestations	manifestations	pipeline
+C00844	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	ac-|counts	accounts	pipeline
+C00845	2026-12-01T04:25:11Z	clean	162	clean:hyphen-join	our-|selves	ourselves	pipeline
+C00846	2026-12-01T04:25:11Z	clean	163	clean:running-head	Rhythm 163		pipeline
+C00847	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	dis-|covered	discovered	pipeline
+C00848	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	discov-|ered	discovered	pipeline
+C00849	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	af-|fected	affected	pipeline
+C00850	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	Neutrali-|zation	Neutralization	pipeline
+C00851	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	rais-|ing	raising	pipeline
+C00852	2026-12-01T04:25:11Z	clean	163	clean:hyphen-join	there-|fore	therefore	pipeline
+C00853	2026-12-01T04:25:11Z	clean	164	clean:running-head	164 The Kybalion		pipeline
+C00854	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	ad-|vanced	advanced	pipeline
+C00855	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	uncon-|scious	unconscious	pipeline
+C00856	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	at-|tained	attained	pipeline
+C00857	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	accom-|plish	accomplish	pipeline
+C00858	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	nega-|tive	negative	pipeline
+C00859	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	them-|selves	themselves	pipeline
+C00860	2026-12-01T04:25:11Z	clean	164	clean:hyphen-join	appre-|ciated	appreciated	pipeline
+C00861	2026-12-01T04:25:11Z	clean	165	clean:running-head	Rhythm 165		pipeline
+C00862	2026-12-01T04:25:11Z	clean	165	clean:hyphen-join	in-|variably	invariably	pipeline
+C00863	2026-12-01T04:25:11Z	clean	165	clean:hyphen-join	manifesta-|tion	manifestation	pipeline
+C00864	2026-12-01T04:25:11Z	clean	165	clean:hyphen-join	Princi-|ple	Principle	pipeline
+C00865	2026-12-01T04:25:11Z	clean	165	clean:hyphen-join	oper-|ates	operates	pipeline
+C00866	2026-12-01T04:25:11Z	clean	166	clean:running-head	166 The Kybalion		pipeline
+C00867	2026-12-01T04:25:11Z	clean	166	clean:spacing	( tied along with it.	(tied along with it.	pipeline
+C00868	2026-12-01T04:25:11Z	clean	166	clean:hyphen-join	defi-|nitions	definitions	pipeline
+C00869	2026-12-01T04:25:11Z	clean	166	clean:hyphen-join	Compen-|sate’’	Compensate’’	pipeline
+C00870	2026-12-01T04:25:11Z	clean	166	clean:hyphen-join	counterbal-|ances	counterbalances	pipeline
+C00871	2026-12-01T04:25:11Z	clean	166	clean:hyphen-join	dis-|tance	distance	pipeline
+C00872	2026-12-01T04:25:11Z	clean	166	clean:hyphen-join	dis-|tance	distance	pipeline
+C00873	2026-12-01T04:25:11Z	clean	167	clean:running-head	Rhythm 167		pipeline
+C00874	2026-12-01T04:25:11Z	clean	167	clean:hyphen-join	man-|ifested	manifested	pipeline
+C00875	2026-12-01T04:25:11Z	clean	167	clean:hyphen-join	pro-|jectile	projectile	pipeline
+C00876	2026-12-01T04:25:11Z	clean	167	clean:hyphen-join	tempera-|ment	temperament	pipeline
+C00877	2026-12-01T04:25:11Z	clean	168	clean:running-head	168 The Kybalion		pipeline
+C00878	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	de-|grees	degrees	pipeline
+C00879	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	de-|grees	degrees	pipeline
+C00880	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	pleas-|ure	pleasure	pipeline
+C00881	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	proportion-|ately	proportionately	pipeline
+C00882	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	cer-|tain	certain	pipeline
+C00883	2026-12-01T04:25:11Z	clean	168	clean:hyphen-join	con-|trary	contrary	pipeline
+C00884	2026-12-01T04:25:11Z	clean	169	clean:running-head	Rhythm 169		pipeline
+C00885	2026-12-01T04:25:11Z	clean	169	clean:hyphen-join	con-|sequence	consequence	pipeline
+C00886	2026-12-01T04:25:11Z	clean	169	clean:hyphen-join	de-|gree	degree	pipeline
+C00887	2026-12-01T04:25:11Z	clean	169	clean:hyphen-join	men-|tioned	mentioned	pipeline
+C00888	2026-12-01T04:25:11Z	clean	169	clean:hyphen-join	im-|portant	important	pipeline
+C00889	2026-12-01T04:25:11Z	clean	169	clean:hyphen-join	gen-|erally	generally	pipeline
+C00890	2026-12-01T04:25:11Z	clean	170	clean:running-head	170 The Kybalion		pipeline
+C00891	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	pos-|sess	possess	pipeline
+C00892	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	dain-|ties	dainties	pipeline
+C00893	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	pleas-|ure	pleasure	pipeline
+C00894	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	Compen-|sation	Compensation	pipeline
+C00895	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	bal-|ance	balance	pipeline
+C00896	2026-12-01T04:25:11Z	clean	170	clean:hyphen-join	suc-|ceeding	succeeding	pipeline
+C00897	2026-12-01T04:25:11Z	clean	171	clean:folio	171		pipeline
+C00898	2026-12-01T04:25:11Z	clean	171	clean:hyphen-join	un-|derlies	underlies	pipeline
+C00899	2026-12-01T04:25:11Z	clean	171	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00900	2026-12-01T04:25:11Z	clean	172	clean:running-head	172 The Kybalion		pipeline
+C00901	2026-12-01T04:25:11Z	clean	172	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00902	2026-12-01T04:25:11Z	clean	172	clean:hyphen-join	mean-|ing	meaning	pipeline
+C00903	2026-12-01T04:25:11Z	clean	172	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C00904	2026-12-01T04:25:11Z	clean	172	clean:hyphen-join	out-|side	outside	pipeline
+C00905	2026-12-01T04:25:11Z	clean	173	clean:running-head	Causation 173		pipeline
+C00906	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	some-|thing	something	pipeline
+C00907	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	con-|tinuity	continuity	pipeline
+C00908	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	there-|fore	therefore	pipeline
+C00909	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	noth-|ing	nothing	pipeline
+C00910	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	law-|lessness	lawlessness	pipeline
+C00911	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	ex-|pression	expression	pipeline
+C00912	2026-12-01T04:25:11Z	clean	173	clean:hyphen-join	hap-|penings	happenings	pipeline
+C00913	2026-12-01T04:25:11Z	clean	174	clean:running-head	174 The Kybalion		pipeline
+C00914	2026-12-01T04:25:11Z	clean	174	clean:hyphen-join	what-|soever	whatsoever	pipeline
+C00915	2026-12-01T04:25:11Z	clean	175	clean:running-head	Causation 175		pipeline
+C00916	2026-12-01T04:25:11Z	clean	175	clean:hyphen-join	re-|sults	results	pipeline
+C00917	2026-12-01T04:25:11Z	clean	176	clean:running-head	176 The Kybalion		pipeline
+C00918	2026-12-01T04:25:11Z	clean	176	clean:hyphen-join	contin-|uity	continuity	pipeline
+C00919	2026-12-01T04:25:11Z	clean	176	clean:hyphen-join	conse-|quent	consequent	pipeline
+C00920	2026-12-01T04:25:11Z	clean	176	clean:hyphen-join	exam-|ine	examine	pipeline
+C00921	2026-12-01T04:25:11Z	clean	176	clean:hyphen-join	sup-|porting	supporting	pipeline
+C00922	2026-12-01T04:25:11Z	clean	176	clean:hyphen-join	fol-|low	follow	pipeline
+C00923	2026-12-01T04:25:11Z	clean	177	clean:running-head	Causation 177		pipeline
+C00924	2026-12-01T04:25:11Z	clean	177	clean:hyphen-join	grandpar-|ents	grandparents	pipeline
+C00925	2026-12-01T04:25:11Z	clean	177	clean:hyphen-join	genera-|tions	generations	pipeline
+C00926	2026-12-01T04:25:11Z	clean	177	clean:hyphen-join	ances-|tors	ancestors	pipeline
+C00927	2026-12-01T04:25:11Z	clean	177	clean:hyphen-join	ef-|fects	effects	pipeline
+C00928	2026-12-01T04:25:11Z	clean	178	clean:running-head	178 The Kybalion		pipeline
+C00929	2026-12-01T04:25:11Z	clean	178	clean:hyphen-join	like-|wise	likewise	pipeline
+C00930	2026-12-01T04:25:11Z	clean	179	clean:running-head	Causation 179		pipeline
+C00931	2026-12-01T04:25:11Z	clean	179	clean:hyphen-join	re-|sults	results	pipeline
+C00932	2026-12-01T04:25:11Z	clean	179	clean:hyphen-join	consider-|ation	consideration	pipeline
+C00933	2026-12-01T04:25:11Z	clean	179	clean:hyphen-join	Teach-|ings	Teachings	pipeline
+C00934	2026-12-01T04:25:11Z	clean	179	clean:hyphen-join	an-|cient	ancient	pipeline
+C00935	2026-12-01T04:25:11Z	clean	180	clean:running-head	180 The Kybalion		pipeline
+C00936	2026-12-01T04:25:11Z	clean	181	clean:running-head	Causation 181		pipeline
+C00937	2026-12-01T04:25:11Z	clean	181	clean:hyphen-join	sur-|rounding	surrounding	pipeline
+C00938	2026-12-01T04:25:11Z	clean	181	clean:hyphen-join	in-|stead	instead	pipeline
+C00939	2026-12-01T04:25:11Z	clean	181	clean:hyphen-join	instru-|ments	instruments	pipeline
+C00940	2026-12-01T04:25:11Z	clean	182	clean:running-head	182 The Kybalion		pipeline
+C00941	2026-12-01T04:25:11Z	clean	182	clean:hyphen-join	knowl-|edge	knowledge	pipeline
+C00942	2026-12-01T04:25:11Z	clean	182	clean:hyphen-join	Uni-|versal	Universal	pipeline
+C00943	2026-12-01T04:25:11Z	clean	182	clean:hyphen-join	noth-|ing	nothing	pipeline
+C00944	2026-12-01T04:25:11Z	clean	182	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00945	2026-12-01T04:25:11Z	clean	183	clean:folio	183		pipeline
+C00946	2026-12-01T04:25:11Z	clean	183	clean:hyphen-join	Mascu-|line	Masculine	pipeline
+C00947	2026-12-01T04:25:11Z	clean	183	clean:hyphen-join	Femi-|nine	Feminine	pipeline
+C00948	2026-12-01T04:25:11Z	clean	183	clean:hyphen-join	pro-|create	procreate	pipeline
+C00949	2026-12-01T04:25:11Z	clean	184	clean:running-head	184 The Kybalion		pipeline
+C00950	2026-12-01T04:25:11Z	clean	184	clean:hyphen-join	im-|press	impress	pipeline
+C00951	2026-12-01T04:25:11Z	clean	184	clean:hyphen-join	Phi-|losophy	Philosophy	pipeline
+C00952	2026-12-01T04:25:11Z	clean	184	clean:hyphen-join	Sev-|enth	Seventh	pipeline
+C00953	2026-12-01T04:25:11Z	clean	184	clean:hyphen-join	fan-|ciful	fanciful	pipeline
+C00954	2026-12-01T04:25:11Z	clean	184	clean:hyphen-join	cre-|ating	creating	pipeline
+C00955	2026-12-01T04:25:11Z	clean	185	clean:running-head	Gender 185		pipeline
+C00956	2026-12-01T04:25:11Z	clean	185	clean:hyphen-join	cor-|puscles	corpuscles	pipeline
+C00957	2026-12-01T04:25:11Z	clean	185	clean:hyphen-join	corpus-|cles	corpuscles	pipeline
+C00958	2026-12-01T04:25:11Z	clean	185	clean:hyphen-join	re-|volving	revolving	pipeline
+C00959	2026-12-01T04:25:11Z	clean	185	clean:hyphen-join	seem-|ing	seeming	pipeline
+C00960	2026-12-01T04:25:11Z	clean	186	clean:running-head	186 The Kybalion		pipeline
+C00961	2026-12-01T04:25:11Z	clean	186	clean:hyphen-join	so-|called	socalled	pipeline
+C00962	2026-12-01T04:25:11Z	clean	186	clean:hyphen-join	regard-|ing	regarding	pipeline
+C00963	2026-12-01T04:25:11Z	clean	186	clean:hyphen-join	Nega-|tive’’	Negative’’	pipeline
+C00964	2026-12-01T04:25:11Z	clean	186	clean:hyphen-join	phenom-|ennon	phenomennon	pipeline
+C00965	2026-12-01T04:25:11Z	clean	186	clean:hyphen-join	Nega-|tive	Negative	pipeline
+C00966	2026-12-01T04:25:11Z	clean	187	clean:running-head	Gender 187		pipeline
+C00967	2026-12-01T04:25:11Z	clean	187	clean:hyphen-join	concep-|tions	conceptions	pipeline
+C00968	2026-12-01T04:25:11Z	clean	187	clean:hyphen-join	tak-|ing	taking	pipeline
+C00969	2026-12-01T04:25:11Z	clean	187	clean:hyphen-join	consid-|eration	consideration	pipeline
+C00970	2026-12-01T04:25:11Z	clean	187	clean:hyphen-join	com-|posed	composed	pipeline
+C00971	2026-12-01T04:25:11Z	clean	188	clean:running-head	188 The Kybalion		pipeline
+C00972	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	corpus-|cle	corpuscle	pipeline
+C00973	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	Mascu-|line	Masculine	pipeline
+C00974	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	en-|ergy	energy	pipeline
+C00975	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	elec-|trons	electrons	pipeline
+C00976	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	hav-|ing	having	pipeline
+C00977	2026-12-01T04:25:11Z	clean	188	clean:hyphen-join	mani-|festing	manifesting	pipeline
+C00978	2026-12-01T04:25:11Z	clean	189	clean:running-head	Gender 189		pipeline
+C00979	2026-12-01T04:25:11Z	clean	189	clean:hyphen-join	re-|pulsion	repulsion	pipeline
+C00980	2026-12-01T04:25:11Z	clean	189	clean:hyphen-join	opera-|tive	operative	pipeline
+C00981	2026-12-01T04:25:11Z	clean	189	clean:hyphen-join	organ-|ism	organism	pipeline
+C00982	2026-12-01T04:25:11Z	clean	190	clean:running-head	190 The Kybalion		pipeline
+C00983	2026-12-01T04:25:11Z	clean	190	clean:hyphen-join	manifesta-|tion	manifestation	pipeline
+C00984	2026-12-01T04:25:11Z	clean	190	clean:hyphen-join	sex-|activity	sexactivity	pipeline
+C00985	2026-12-01T04:25:11Z	clean	190	clean:hyphen-join	blow-|ing	blowing	pipeline
+C00986	2026-12-01T04:25:11Z	clean	190	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00987	2026-12-01T04:25:11Z	clean	190	clean:hyphen-join	mat-|ter	matter	pipeline
+C00988	2026-12-01T04:25:11Z	clean	191	clean:running-head	Gender 191		pipeline
+C00989	2026-12-01T04:25:11Z	clean	191	clean:hyphen-join	grow-|ing	growing	pipeline
+C00990	2026-12-01T04:25:11Z	clean	191	clean:hyphen-join	ac-|ceptance	acceptance	pipeline
+C00991	2026-12-01T04:25:11Z	clean	191	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C00992	2026-12-01T04:25:11Z	clean	192	clean:running-head	192 The Kybalion		pipeline
+C00993	2026-12-01T04:25:11Z	clean	192	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C00994	2026-12-01T04:25:11Z	clean	192	clean:hyphen-join	Men-|tal	Mental	pipeline
+C00995	2026-12-01T04:25:11Z	clean	193	clean:folio	193		pipeline
+C00996	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	fol-|lowed	followed	pipeline
+C00997	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	plaus-|ible	plausible	pipeline
+C00998	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	con-|stitution	constitution	pipeline
+C00999	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	popu-|larity	popularity	pipeline
+C01000	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	in-|dividual	individual	pipeline
+C01001	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	al-|most	almost	pipeline
+C01002	2026-12-01T04:25:11Z	clean	193	clean:hyphen-join	re-|garding	regarding	pipeline
+C01003	2026-12-01T04:25:11Z	clean	194	clean:running-head	194 The Kybalion		pipeline
+C01004	2026-12-01T04:25:11Z	clean	194	clean:hyphen-join	ref-|erences	references	pipeline
+C01005	2026-12-01T04:25:11Z	clean	194	clean:hyphen-join	Gen-|der	Gender	pipeline
+C01006	2026-12-01T04:25:11Z	clean	195	clean:running-head	Mental Gender 195		pipeline
+C01007	2026-12-01T04:25:11Z	clean	195	clean:hyphen-join	Ob-|_	Ob_	pipeline
+C01008	2026-12-01T04:25:11Z	clean	195	clean:hyphen-join	Femi-|nine	Feminine	pipeline
+C01009	2026-12-01T04:25:11Z	clean	195	clean:hyphen-join	stu-|dent	student	pipeline
+C01010	2026-12-01T04:25:11Z	clean	195	clean:hyphen-join	Her-|metic	Hermetic	pipeline
+C01011	2026-12-01T04:25:11Z	clean	196	clean:running-head	196 The Kybalion		pipeline
+C01012	2026-12-01T04:25:11Z	clean	196	clean:hyphen-join	Philoso-|phy	Philosophy	pipeline
+C01013	2026-12-01T04:25:11Z	clean	196	clean:hyphen-join	regard-|ing	regarding	pipeline
+C01014	2026-12-01T04:25:11Z	clean	196	clean:hyphen-join	in-|struction	instruction	pipeline
+C01015	2026-12-01T04:25:11Z	clean	196	clean:hyphen-join	con-|sciousness	consciousness	pipeline
+C01016	2026-12-01T04:25:11Z	clean	196	clean:hyphen-join	con-|sciousness	consciousness	pipeline
+C01017	2026-12-01T04:25:11Z	clean	197	clean:running-head	Mental Gender 197		pipeline
+C01018	2026-12-01T04:25:11Z	clean	197	clean:hyphen-join	ex-|ists	exists	pipeline
+C01019	2026-12-01T04:25:11Z	clean	197	clean:hyphen-join	re-|cesses	recesses	pipeline
+C01020	2026-12-01T04:25:11Z	clean	197	clean:hyphen-join	characterist-|ics	characteristics	pipeline
+C01021	2026-12-01T04:25:11Z	clean	197	clean:hyphen-join	per-|sonality	personality	pipeline
+C01022	2026-12-01T04:25:11Z	clean	198	clean:running-head	198 The Kybalion		pipeline
+C01023	2026-12-01T04:25:11Z	clean	198	clean:hyphen-join	to-|gether	together	pipeline
+C01024	2026-12-01T04:25:11Z	clean	198	clean:hyphen-join	hu-|morously	humorously	pipeline
+C01025	2026-12-01T04:25:11Z	clean	198	clean:hyphen-join	cloth-|ing	clothing	pipeline
+C01026	2026-12-01T04:25:11Z	clean	198	clean:hyphen-join	ship-|wreck	shipwreck	pipeline
+C01027	2026-12-01T04:25:11Z	clean	199	clean:running-head	Mental Gender 199		pipeline
+C01028	2026-12-01T04:25:11Z	clean	199	clean:hyphen-join	in-|deed	indeed	pipeline
+C01029	2026-12-01T04:25:11Z	clean	199	clean:hyphen-join	con-|sciousness	consciousness	pipeline
+C01030	2026-12-01T04:25:11Z	clean	199	clean:hyphen-join	iden-|tical	identical	pipeline
+C01031	2026-12-01T04:25:11Z	clean	200	clean:running-head	200 The Kybalion		pipeline
+C01032	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	re-|quires	requires	pipeline
+C01033	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	per-|formed	performed	pipeline
+C01034	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	consid-|ered	considered	pipeline
+C01035	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	an-|cients	ancients	pipeline
+C01036	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	men-|tal	mental	pipeline
+C01037	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	conscious-|ness	consciousness	pipeline
+C01038	2026-12-01T04:25:11Z	clean	200	clean:hyphen-join	crea-|tion	creation	pipeline
+C01039	2026-12-01T04:25:11Z	clean	201	clean:running-head	Mental Gender 201		pipeline
+C01040	2026-12-01T04:25:11Z	clean	201	clean:hyphen-join	ca-|pacity	capacity	pipeline
+C01041	2026-12-01T04:25:11Z	clean	201	clean:hyphen-join	con-|sciousness	consciousness	pipeline
+C01042	2026-12-01T04:25:11Z	clean	201	clean:hyphen-join	crea-|tion	creation	pipeline
+C01043	2026-12-01T04:25:11Z	clean	202	clean:running-head	202 The Kybalion		pipeline
+C01044	2026-12-01T04:25:11Z	clean	202	clean:hyphen-join	manifesta-|tion	manifestation	pipeline
+C01045	2026-12-01T04:25:11Z	clean	202	clean:hyphen-join	im-|pressions	impressions	pipeline
+C01046	2026-12-01T04:25:11Z	clean	203	clean:running-head	Mental Gender 203		pipeline
+C01047	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	Femi-|nine	Feminine	pipeline
+C01048	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	Prin-|ciple	Principle	pipeline
+C01049	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	con-|cepts	concepts	pipeline
+C01050	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	im-|agination	imagination	pipeline
+C01051	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	con-|tents	contents	pipeline
+C01052	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	re-|ceived	received	pipeline
+C01053	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	Femi-|nine	Feminine	pipeline
+C01054	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	genera-|tion	generation	pipeline
+C01055	2026-12-01T04:25:11Z	clean	203	clean:hyphen-join	em-|ploy	employ	pipeline
+C01056	2026-12-01T04:25:11Z	clean	204	clean:running-head	204 The Kybalion		pipeline
+C01057	2026-12-01T04:25:11Z	clean	204	clean:hyphen-join	classi-|fied	classified	pipeline
+C01058	2026-12-01T04:25:11Z	clean	204	clean:hyphen-join	Sugges-|tion	Suggestion	pipeline
+C01059	2026-12-01T04:25:11Z	clean	204	clean:hyphen-join	Vi-|brations	Vibrations	pipeline
+C01060	2026-12-01T04:25:11Z	clean	205	clean:running-head	Mental Gender 205		pipeline
+C01061	2026-12-01T04:25:11Z	clean	205	clean:hyphen-join	de-|velop	develop	pipeline
+C01062	2026-12-01T04:25:11Z	clean	205	clean:hyphen-join	Sug-|gestion	Suggestion	pipeline
+C01063	2026-12-01T04:25:11Z	clean	205	clean:hyphen-join	Vibra-|tory	Vibratory	pipeline
+C01064	2026-12-01T04:25:11Z	clean	205	clean:hyphen-join	re-|garded	regarded	pipeline
+C01065	2026-12-01T04:25:11Z	clean	205	clean:hyphen-join	Princi-|ples	Principles	pipeline
+C01066	2026-12-01T04:25:11Z	clean	206	clean:running-head	206 The Kybalion		pipeline
+C01067	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	aver-|age	average	pipeline
+C01068	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	per-|sons	persons	pipeline
+C01069	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	them-|selves	themselves	pipeline
+C01070	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	re-|main	remain	pipeline
+C01071	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	Princi-|ple	Principle	pipeline
+C01072	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	liv-|ing	living	pipeline
+C01073	2026-12-01T04:25:11Z	clean	206	clean:hyphen-join	dom-|inate	dominate	pipeline
+C01074	2026-12-01T04:25:11Z	clean	207	clean:running-head	Mental Gender 207		pipeline
+C01075	2026-12-01T04:25:11Z	clean	207	clean:hyphen-join	seed-|thoughts	seedthoughts	pipeline
+C01076	2026-12-01T04:25:11Z	clean	207	clean:hyphen-join	sheep-|like	sheeplike	pipeline
+C01077	2026-12-01T04:25:11Z	clean	207	clean:hyphen-join	oth-|ers	others	pipeline
+C01078	2026-12-01T04:25:11Z	clean	208	clean:running-head	208 The Kybalion		pipeline
+C01079	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	Hyp-|notism	Hypnotism	pipeline
+C01080	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	him-|self	himself	pipeline
+C01081	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	phenom-|ena	phenomena	pipeline
+C01082	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	Sugges-|tion	Suggestion	pipeline
+C01083	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	knowl-|edge	knowledge	pipeline
+C01084	2026-12-01T04:25:11Z	clean	208	clean:hyphen-join	nec-|essary	necessary	pipeline
+C01085	2026-12-01T04:25:11Z	clean	209	clean:running-head	Mental Gender 209		pipeline
+C01086	2026-12-01T04:25:11Z	clean	209	clean:hyphen-join	ac-|cordance	accordance	pipeline
+C01087	2026-12-01T04:25:11Z	clean	209	clean:hyphen-join	manifesta-|tion	manifestation	pipeline
+C01088	2026-12-01T04:25:11Z	clean	209	clean:hyphen-join	be-|low	below	pipeline
+C01089	2026-12-01T04:25:11Z	clean	209	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C01090	2026-12-01T04:25:11Z	clean	210	clean:running-head	210 The Kybalion		pipeline
+C01091	2026-12-01T04:25:11Z	clean	210	clean:hyphen-join	prac-|tice	practice	pipeline
+C01092	2026-12-01T04:25:11Z	clean	210	clean:hyphen-join	immuta-|ble	immutable	pipeline
+C01093	2026-12-01T04:25:11Z	clean	210	clean:hyphen-join	dis-|cussion	discussion	pipeline
+C01094	2026-12-01T04:25:11Z	clean	210	clean:hyphen-join	phe-|nomena	phenomena	pipeline
+C01095	2026-12-01T04:25:11Z	clean	210	clean:hyphen-join	psy-|chic	psychic	pipeline
+C01096	2026-12-01T04:25:11Z	clean	211	clean:hyphen-join	con-|sideration	consideration	pipeline
+C01097	2026-12-01T04:25:11Z	clean	211	clean:hyphen-join	Kybal-|ion	Kybalion	pipeline
+C01098	2026-12-01T04:25:11Z	clean	211	clean:hyphen-join	diff-|culties	diffculties	pipeline
+C01099	2026-12-01T04:25:11Z	clean	211	clean:hyphen-join	re-|garding	regarding	pipeline
+C01100	2026-12-01T04:25:11Z	clean	211	clean:hyphen-join	Recon-|ciler	Reconciler	pipeline
+C01101	2026-12-01T04:25:11Z	clean	213	clean:folio	213		pipeline
+C01102	2026-12-01T04:25:11Z	clean	213	clean:hyphen-join	ex-|pression	expression	pipeline
+C01103	2026-12-01T04:25:11Z	clean	214	clean:running-head	214 The Kybalion		pipeline
+C01104	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	forci-|bly	forcibly	pipeline
+C01105	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	Expres-|sion	Expression	pipeline
+C01106	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	Ac-|tion	Action	pipeline
+C01107	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	impor-|tant	important	pipeline
+C01108	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	At-|tention	Attention	pipeline
+C01109	2026-12-01T04:25:11Z	clean	214	clean:hyphen-join	Vibra-|tion	Vibration	pipeline
+C01110	2026-12-01T04:25:11Z	clean	215	clean:hyphen-join	qual-|ity	quality	pipeline
+C01111	2026-12-01T04:25:11Z	clean	215	clean:hyphen-join	disap-|pear	disappear	pipeline
+C01112	2026-12-01T04:25:11Z	clean	216	clean:running-head	216 The Kybalion		pipeline
+C01113	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	grad-|ually	gradually	pipeline
+C01114	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	con-|stantly	constantly	pipeline
+C01115	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	re-|make	remake	pipeline
+C01116	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	char-|acter	character	pipeline
+C01117	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	applica-|tion	application	pipeline
+C01118	2026-12-01T04:25:11Z	clean	216	clean:hyphen-join	impor-|tant	important	pipeline
+C01119	2026-12-01T04:25:11Z	clean	217	clean:running-head	Hermetic Axioms 217		pipeline
+C01120	2026-12-01T04:25:11Z	clean	217	clean:hyphen-join	mas-|tery	mastery	pipeline
+C01121	2026-12-01T04:25:11Z	clean	217	clean:hyphen-join	Men-|tal	Mental	pipeline
+C01122	2026-12-01T04:25:11Z	clean	217	clean:hyphen-join	ob-|tained	obtained	pipeline
+C01123	2026-12-01T04:25:11Z	clean	217	clean:hyphen-join	chap-|ters	chapters	pipeline
+C01124	2026-12-01T04:25:11Z	clean	217	clean:hyphen-join	feel-|ings	feelings	pipeline
+C01125	2026-12-01T04:25:11Z	clean	218	clean:running-head	218 The Kybalion		pipeline
+C01126	2026-12-01T04:25:11Z	clean	218	clean:hyphen-join	ex-|tent	extent	pipeline
+C01127	2026-12-01T04:25:11Z	clean	218	clean:hyphen-join	vibra-|tions	vibrations	pipeline
+C01128	2026-12-01T04:25:11Z	clean	218	clean:hyphen-join	ordi-|nary	ordinary	pipeline
+C01129	2026-12-01T04:25:11Z	clean	218	clean:hyphen-join	Hermet-|ist	Hermetist	pipeline
+C01130	2026-12-01T04:25:11Z	clean	218	clean:hyphen-join	re-|fusing’’	refusing’’	pipeline
+C01131	2026-12-01T04:25:11Z	clean	219	clean:running-head	Hermetic Axioms 219		pipeline
+C01132	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	at-|tained	attained	pipeline
+C01133	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	them-|selves	themselves	pipeline
+C01134	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	pol-|arized	polarized	pipeline
+C01135	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	Steadfast-|ness	Steadfastness	pipeline
+C01136	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	men-|tal	mental	pipeline
+C01137	2026-12-01T04:25:11Z	clean	219	clean:hyphen-join	bal-|ancing	balancing	pipeline
+C01138	2026-12-01T04:25:11Z	clean	220	clean:running-head	220 The Kybalion		pipeline
+C01139	2026-12-01T04:25:11Z	clean	220	clean:hyphen-join	en-|ables	enables	pipeline
+C01140	2026-12-01T04:25:11Z	clean	220	clean:hyphen-join	counter-|balance	counterbalance	pipeline
+C01141	2026-12-01T04:25:11Z	clean	220	clean:hyphen-join	coun-|ter	counter	pipeline
+C01142	2026-12-01T04:25:11Z	clean	220	clean:hyphen-join	peo-|ple	people	pipeline
+C01143	2026-12-01T04:25:11Z	clean	220	clean:hyphen-join	en-|vironment	environment	pipeline
+C01144	2026-12-01T04:25:11Z	clean	221	clean:running-head	Hermetic Axioms 221		pipeline
+C01145	2026-12-01T04:25:11Z	clean	221	clean:hyphen-join	feel-|ings	feelings	pipeline
+C01146	2026-12-01T04:25:11Z	clean	221	clean:hyphen-join	char-|acters	characters	pipeline
+C01147	2026-12-01T04:25:11Z	clean	221	clean:hyphen-join	in-|stead	instead	pipeline
+C01148	2026-12-01T04:25:11Z	clean	221	clean:hyphen-join	sub-|ject	subject	pipeline
+C01149	2026-12-01T04:25:11Z	clean	222	clean:running-head	222 Lhe Kybalion		pipeline
+C01150	2026-12-01T04:25:11Z	clean	222	clean:hyphen-join	move-|ments	movements	pipeline
+C01151	2026-12-01T04:25:11Z	clean	222	clean:hyphen-join	swim-|mer	swimmer	pipeline
+C01152	2026-12-01T04:25:11Z	clean	222	clean:hyphen-join	or-|dinary	ordinary	pipeline
+C01153	2026-12-01T04:25:11Z	clean	222	clean:hyphen-join	at-|tention	attention	pipeline
+C01154	2026-12-01T04:25:11Z	clean	222	clean:hyphen-join	en-|vironment	environment	pipeline
+C01155	2026-12-01T04:25:11Z	clean	223	clean:running-head	Hermetic Axioms 223		pipeline
+C01156	2026-12-01T04:25:11Z	clean	223	clean:hyphen-join	at-|tention	attention	pipeline
+C01157	2026-12-01T04:25:11Z	clean	223	clean:hyphen-join	phenom-|ena	phenomena	pipeline
+C01158	2026-12-01T04:25:11Z	clean	223	clean:hyphen-join	work-|ings’’	workings’’	pipeline
+C01159	2026-12-01T04:25:11Z	structure	16	clean:hyphen-page	pre-|pared	prepared	pipeline
+C01160	2026-12-01T04:25:11Z	structure	20	clean:hyphen-page	Con-|stantine	Constantine	pipeline
+C01161	2026-12-01T04:25:11Z	structure	27	clean:hyphen-page	IN-|FINITE	INFINITE	pipeline
+C01162	2026-12-01T04:25:11Z	structure	28	clean:hyphen-page	tem-|ple	temple	pipeline
+C01163	2026-12-01T04:25:11Z	structure	30	clean:hyphen-page	Un-|known	Unknown	pipeline
+C01164	2026-12-01T04:25:11Z	structure	35	clean:hyphen-page	per-|sonal	personal	pipeline
+C01165	2026-12-01T04:25:11Z	structure	39	clean:hyphen-page	environ-|ment	environment	pipeline
+C01166	2026-12-01T04:25:11Z	structure	46	clean:hyphen-page	Transmuta-|tion	Transmutation	pipeline
+C01167	2026-12-01T04:25:11Z	structure	57	clean:hyphen-page	emo-|tions	emotions	pipeline
+C01168	2026-12-01T04:25:11Z	structure	60	clean:hyphen-page	noth-|ing	nothing	pipeline
+C01169	2026-12-01T04:25:11Z	structure	81	clean:hyphen-page	philo-|sophical	philosophical	pipeline
+C01170	2026-12-01T04:25:11Z	structure	83	clean:hyphen-page	under-|stand	understand	pipeline
+C01171	2026-12-01T04:25:11Z	structure	89	clean:hyphen-page	pro-|mulgated	promulgated	pipeline
+C01172	2026-12-01T04:25:11Z	structure	90	clean:hyphen-page	prin-|ciple	principle	pipeline
+C01173	2026-12-01T04:25:11Z	structure	101	clean:hyphen-page	ap-|pearances	appearances	pipeline
+C01174	2026-12-01T04:25:11Z	structure	114	clean:hyphen-page	phe-|nomena	phenomena	pipeline
+C01175	2026-12-01T04:25:11Z	structure	115	clean:hyphen-page	explana-|tion	explanation	pipeline
+C01176	2026-12-01T04:25:11Z	structure	133	clean:hyphen-page	Beelze-|ub	Beelzeub	pipeline
+C01177	2026-12-01T04:25:11Z	structure	141	clean:hyphen-page	sci-|nce	scince	pipeline
+C01178	2026-12-01T04:25:11Z	structure	145	clean:hyphen-page	re-|solved’’	resolved’’	pipeline
+C01179	2026-12-01T04:25:11Z	structure	154	clean:hyphen-page	every-|where	everywhere	pipeline
+C01180	2026-12-01T04:25:11Z	structure	155	clean:hyphen-page	Ener-|getic	Energetic	pipeline
+C01181	2026-12-01T04:25:11Z	structure	157	clean:hyphen-page	ex-|tended	extended	pipeline
+C01182	2026-12-01T04:25:11Z	structure	165	clean:hyphen-page	emo-|tion	emotion	pipeline
+C01183	2026-12-01T04:25:11Z	structure	174	clean:hyphen-page	un-|related	unrelated	pipeline
+C01184	2026-12-01T04:25:11Z	structure	181	clean:hyphen-page	environ-|ment	environment	pipeline
+C01185	2026-12-01T04:25:11Z	structure	189	clean:hyphen-page	ioniza-|tion	ionization	pipeline
+C01186	2026-12-01T04:25:11Z	structure	190	clean:hyphen-page	re-|garding	regarding	pipeline
+C01187	2026-12-01T04:25:11Z	structure	201	clean:hyphen-page	re-|ceive	receive	pipeline
+C01188	2026-12-01T04:25:11Z	structure	202	clean:hyphen-page	crea-|tion	creation	pipeline
+C01189	2026-12-01T04:25:11Z	structure	203	clean:hyphen-page	Mas-|culine	Masculine	pipeline
+C01190	2026-12-01T04:25:11Z	structure	211	clean:hyphen-page	un-|Mental	unMental	pipeline
+C01191	2026-12-01T04:25:11Z	structure	216	clean:hyphen-page	let-|ting	letting	pipeline
+C01192	2026-12-01T04:25:11Z	structure	7	structure:renumber	INTRODUCTION.	Introduction	pipeline
+C01193	2026-12-01T04:25:11Z	structure	25	structure:renumber	CHAPTER [[D0006]]	II	pipeline
+C01194	2026-12-01T04:25:11Z	structure	95	structure:renumber	CHAPTER [[D0045]]	VII	pipeline
+C01195	2026-12-01T04:25:11Z	structure	159	structure:renumber	CHAPTER X1.	XI	pipeline
