@@ -4,9 +4,9 @@ Open readings wait for Jack. Answer them on the review PDF.
 
 | id | page | A | B | AI proposal | status | resolution |
 | --- | --- | --- | --- | --- | --- | --- |
-| D0001 | 8 | been promulgated | been-promulgated |  | open |  |
+| D0001 | 8 | been promulgated | been-promulgated | Witness (IA OCR) reads: been pTOmulgated | open |  |
 | D0002 | 15 | Tur | Tue | The (small capitals THE; chapter title) | open |  |
-| D0003 | 23 | V'he | Vhe | The | open |  |
+| D0003 | 23 | V'he | Vhe | The | resolved | The (Jack, M18) |
 | D0004 | 23 | cameth | cometh | cometh | open |  |
 | D0005 | 23 | acyoalion. | -cydalion, | Kybalion. | open |  |
 | D0006 | 25 | II. | IL. |  | resolved | (chapter renumbered II) |

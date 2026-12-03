@@ -7,7 +7,7 @@ number = "Introduction"
 title = ""
 first_page = "7"
 last_page = "14"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -25,7 +25,7 @@ number = "II"
 title = "The Seven Hermetic Principles"
 first_page = "25"
 last_page = "41"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -34,7 +34,7 @@ number = "III"
 title = "Mental Transmutation"
 first_page = "43"
 last_page = "51"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -43,7 +43,7 @@ number = "IV"
 title = "The All"
 first_page = "53"
 last_page = "63"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -52,7 +52,7 @@ number = "V"
 title = "The Mental Universe"
 first_page = "65"
 last_page = "76"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -61,7 +61,7 @@ number = "VI"
 title = "The Divine Paradox"
 first_page = "77"
 last_page = "93"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -70,7 +70,7 @@ number = "VII"
 title = "“The All” in All"
 first_page = "95"
 last_page = "111"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -79,7 +79,7 @@ number = "VIII"
 title = "The Planes of Correspondence"
 first_page = "113"
 last_page = "135"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -88,7 +88,7 @@ number = "IX"
 title = "Vibration"
 first_page = "137"
 last_page = "147"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -97,7 +97,7 @@ number = "X"
 title = "Polarity"
 first_page = "149"
 last_page = "158"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -106,7 +106,7 @@ number = "XI"
 title = "Rhythm"
 first_page = "159"
 last_page = "170"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -115,7 +115,7 @@ number = "XII"
 title = "Causation"
 first_page = "171"
 last_page = "182"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -124,7 +124,7 @@ number = "XIII"
 title = "Gender"
 first_page = "183"
 last_page = "192"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -133,7 +133,7 @@ number = "XIV"
 title = "Mental Gender"
 first_page = "193"
 last_page = "211"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""
 
 [[chapter]]
@@ -142,5 +142,5 @@ number = "XV"
 title = "Hermetic Axioms"
 first_page = "213"
 last_page = "227"
-status = "Processing"
+status = "Ready to read"
 signed_off = ""

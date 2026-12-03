@@ -2092,3 +2092,79 @@ C02090	2026-12-03T02:51:30Z	house	214	house:dash	e— 	e—	quotes
 C02091	2026-12-03T02:51:30Z	house	222	house:dash	e— 	e—	quotes
 C02092	2026-12-03T02:51:30Z	house	214	house:quotes	“‘To	“To	quotes
 C02093	2026-12-03T02:51:30Z	house	215	house:quotes	“‘To	“To	quotes
+C02094	2026-12-03T03:37:20Z	witness	8	witness:speck	é		witness
+C02095	2026-12-03T03:37:20Z	house	8	house:quotes	‘‘seribe	“seribe	quotes
+C02096	2026-12-03T03:37:20Z	house	8	house:quotes	gods,’’	gods,”	quotes
+C02097	2026-12-03T03:37:20Z	house	11	house:quotes	‘*Q,	“Q,	quotes
+C02098	2026-12-03T03:37:20Z	house	11	house:quotes	out!’’	out!”	quotes
+C02099	2026-12-03T03:37:20Z	house	11	house:quotes	‘‘strong	“strong	quotes
+C02100	2026-12-03T03:37:20Z	house	11	house:quotes	men,”’	men,”	quotes
+C02101	2026-12-03T03:37:20Z	house	11	house:quotes	‘‘milk	“milk	quotes
+C02102	2026-12-03T03:37:20Z	house	11	house:quotes	babes.’’	babes.”	quotes
+C02103	2026-12-03T03:37:20Z	house	12	house:quotes	‘‘Where	“Where	quotes
+C02104	2026-12-03T03:37:20Z	house	12	house:quotes	wide.’’	wide.”	quotes
+C02105	2026-12-03T03:37:20Z	house	12	house:quotes	‘‘When	“When	quotes
+C02106	2026-12-03T03:37:20Z	house	12	house:quotes	wisdom.’’	wisdom.”	quotes
+C02107	2026-12-03T03:37:20Z	house	12	house:quotes	‘‘The	“The	quotes
+C02108	2026-12-03T03:37:20Z	house	12	house:quotes	Understanding.’’	Understanding.”	quotes
+C02109	2026-12-03T03:37:20Z	house	13	house:quotes	‘‘heathen	“heathen	quotes
+C02110	2026-12-03T03:37:20Z	house	13	house:quotes	them’’	them”	quotes
+C02111	2026-12-03T03:37:20Z	house	13	house:quotes	‘‘Crucify!	“Crucify!	quotes
+C02112	2026-12-03T03:37:20Z	house	13	house:quotes	Crucify.’’	Crucify.”	quotes
+C02113	2026-12-03T03:37:20Z	house	14	house:quotes	‘‘words,	“words,	quotes
+C02114	2026-12-03T03:37:20Z	house	14	house:quotes	words’’	words”	quotes
+C02115	2026-12-03T03:37:21Z	sync	15	jack:correction	‘¢	“	Jack
+C02116	2026-12-03T03:37:21Z	sync	15	jack:insertion	eachings which|have so strong	 	Jack
+C02117	2026-12-03T03:37:22Z	sync	16	jack:correction	<		Jack
+C02118	2026-12-03T03:37:22Z	sync	16	jack:correction	?		Jack
+C02119	2026-12-03T03:37:22Z	sync	18	jack:correction	’?	”	Jack
+C02120	2026-12-03T03:37:22Z	sync	18	jack:correction	‘“‘	“	Jack
+C02121	2026-12-03T03:37:23Z	sync	18	jack:insertion	s with the ‘‘|Fount of Wisdo		Jack
+C02122	2026-12-03T03:37:23Z	sync	18	jack:correction	’		Jack
+C02123	2026-12-03T03:37:23Z	sync	19	jack:correction	?		Jack
+C02124	2026-12-03T03:37:24Z	sync	21	jack:correction	‘‘THE KYBALION,”’	The Kybalion,	Jack
+C02125	2026-12-03T03:37:25Z	sync	22	jack:correction	THE KYBALION	The Kybalion	Jack
+C02126	2026-12-03T03:37:25Z	sync	22	jack:correction	HERMES	Hermes	Jack
+C02127	2026-12-03T03:37:25Z	sync	22	jack:correction	THE KYBALION	The Kybalion	Jack
+C02128	2026-12-03T03:37:26Z	sync	23	jack:correction	D0003	The	Jack
+C02129	2026-12-03T03:37:26Z	sync	23	jack:correction	‘‘THE KYBALION”’	The Kybalion	Jack
+C02130	2026-12-03T03:37:26Z	sync	23	jack:correction	HERMES TRISMEGISTUS—	Hermes Trismegistus—	Jack
+C02131	2026-12-03T03:37:27Z	sync	23	jack:correction	KYBALION”’?		Jack
+C02132	2026-12-03T03:37:27Z	sync	23	jack:correction	‘‘THE	The Kybalion	Jack
+C02133	2026-12-03T03:37:27Z	sync	23	jack:correction	‘*	“	Jack
+C02134	2026-12-03T03:37:28Z	sync	23	jack:correction	to nil8	to fill	Jack
+C02135	2026-12-03T03:37:28Z	sync	23	jack:correction	witn	 with	Jack
+C02136	2026-12-03T03:37:33Z	house	17	house:dash	t —	t—	quotes
+C02137	2026-12-03T03:37:33Z	house	24	house:dash	r— 	r—	quotes
+C02138	2026-12-03T03:37:33Z	house	15	house:quotes	Understanding.’’—The	Understanding.”—The	quotes
+C02139	2026-12-03T03:37:33Z	house	16	house:quotes	‘‘The	“The	quotes
+C02140	2026-12-03T03:37:33Z	house	16	house:quotes	Masters.’’	Masters.”	quotes
+C02141	2026-12-03T03:37:33Z	house	16	house:quotes	‘‘man’’	“man”	quotes
+C02142	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘Hermes,	“Hermes,	quotes
+C02143	2026-12-03T03:37:33Z	house	18	house:quotes	Wisdom.’’	Wisdom.”	quotes
+C02144	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘the	“the	quotes
+C02145	2026-12-03T03:37:33Z	house	18	house:quotes	Gods,’’	Gods,”	quotes
+C02146	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘Trismegistus,”	“Trismegistus,”	quotes
+C02147	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘the	“the	quotes
+C02148	2026-12-03T03:37:33Z	house	18	house:quotes	thrice-great’’;	thrice-great”;	quotes
+C02149	2026-12-03T03:37:33Z	house	18	house:quotes	great-great’’;	great-great”;	quotes
+C02150	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘the	“the	quotes
+C02151	2026-12-03T03:37:33Z	house	18	house:quotes	greatest-great’’;	greatest-great”;	quotes
+C02152	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘Fount	“Fount	quotes
+C02153	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘hermetic’’	“hermetic”	quotes
+C02154	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘secret’’;	“secret”;	quotes
+C02155	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘sealed	“sealed	quotes
+C02156	2026-12-03T03:37:33Z	house	18	house:quotes	escape’’;	escape”;	quotes
+C02157	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘casting	“casting	quotes
+C02158	2026-12-03T03:37:33Z	house	18	house:quotes	swine,”’	swine,”	quotes
+C02159	2026-12-03T03:37:33Z	house	18	house:quotes	‘‘milk	“milk	quotes
+C02160	2026-12-03T03:37:33Z	house	18	house:quotes	men,’’	men,”	quotes
+C02161	2026-12-03T03:37:33Z	house	19	house:quotes	‘‘gods.’’	“gods.”	quotes
+C02162	2026-12-03T03:37:33Z	house	22	house:quotes	‘‘The	“The	quotes
+C02163	2026-12-03T03:37:33Z	house	22	house:quotes	Alchemy,’’	Alchemy,”	quotes
+C02164	2026-12-03T03:37:33Z	house	22	house:quotes	Stone’’	Stone”	quotes
+C02165	2026-12-03T03:37:33Z	house	23	house:quotes	wide.’’—The	wide.”—The	quotes
+C02166	2026-12-03T03:37:33Z	house	23	house:quotes	Wisdom.’’—The	Wisdom.”—The	quotes
+C02167	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	Kybalion :	Kybalion:	claude
+C02168	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	“ Where	“Where	claude
+C02169	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	‘When the ears	“When the ears	claude

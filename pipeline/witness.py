@@ -169,6 +169,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("title")
     ap.add_argument("witness", help="plain-text OCR of the same copy by another engine")
+    ap.add_argument("--to-chapter", type=int, default=999, help="last chapter (order) to touch")
     ap.add_argument("--from-chapter", type=int, default=1, help="first chapter (order in chapters.toml) to touch")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--report", help="write a word-vs-word difference list here")
@@ -189,7 +190,7 @@ def main() -> None:
     report = []
     for k in range(len(heads)):
         order = k + 1
-        if order < args.from_chapter:
+        if order < args.from_chapter or order > args.to_chapter:
             continue
         body = parts[2 + 2 * k]
         new, edits, props, diffs = process_chapter(body, wit[k], words)

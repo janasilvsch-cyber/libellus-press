@@ -36,6 +36,7 @@ def fix(word: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("title")
+    ap.add_argument("--to-chapter", type=int, default=999, help="last chapter (order) to touch")
     ap.add_argument("--from-chapter", type=int, default=1)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -46,7 +47,7 @@ def main() -> None:
     n = 0
     left = 0
     for k in range(len(parts) // 2):
-        if k + 1 < args.from_chapter:
+        if k + 1 < args.from_chapter or k + 1 > args.to_chapter:
             continue
         body = parts[2 + 2 * k]
 

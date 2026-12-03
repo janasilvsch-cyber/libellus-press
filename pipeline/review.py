@@ -157,7 +157,9 @@ def main() -> None:
     disputes = {d["id"]: d for d in read_disputes(t)}
     fixes_by_page: dict[str, list] = {}
     for row in ChangeLog.read(t.changes):
-        if (row["stage"] == "collate" and row["after"]) or row["who"] == "Jack":
+        # Highlight every word-level change a machine or Claude made (not the
+        # bulk house-style quote and dash changes), plus Jack's own.
+        if (row["stage"] in ("collate", "witness", "restore") and row["after"]) or row["who"] == "Jack":
             fixes_by_page.setdefault(row["page"], []).append(row)
     todo = range(1, len(chapters) + 1) if args.all else [args.chapter]
     for k in todo:
