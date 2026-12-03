@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "libellus-press": {
+      "source": { "source": "github", "repo": "janasilvsch-cyber/libellus-press" }
+    }
+  },
+  "enabledPlugins": {
+    "libellus@libellus-press": true
+  }
+}

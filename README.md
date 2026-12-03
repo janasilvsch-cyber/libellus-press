@@ -16,6 +16,7 @@ titles/        one folder per title, e.g. LIB-T01-kybalion/
   chapters.toml  per-chapter status, mirrored from Notion's Chapters database
   apparatus/     introduction, notes, glossary, bibliography
 checklists/    release, proofing, rights
+plugin/        the Libellus Claude Code plugin (skills for the rules and every pipeline step)
 tests/         synthetic fixture + end-to-end test (tests/run_fixture.sh)
 ```
 
@@ -48,6 +49,36 @@ red marks a disputed reading. Both are explained in the notes column.
 * **Quick fix:** a comment reading `old words -> new words`.
 * Anything else is passed along as a note. Nothing is guessed: if the marked words can't be found
   exactly once on that page, the change is listed in the sync report as not applied.
+
+## Claude Code plugin
+
+`plugin/` teaches Claude Code the press: the standing rules, title conventions, the Notion
+databases, and a skill for each workflow. Skills load on their own when the work calls for
+them, or you can call them by name:
+
+| Skill | Does |
+| --- | --- |
+| `/libellus:press-rules` | Standing rules, catalogue codes, title files, where Notion and scans live |
+| `/libellus:run-pipeline LIB-012 review` | Runs pipeline stages, checks the result, keeps Notion Chapters in step |
+| `/libellus:new-title` | Sets up `titles/<code>-<slug>/` after Jack approves the rights card |
+| `/libellus:resolve-disputes` | AI vision pass: reads page images, fills the AI proposal column, never closes a dispute |
+| `/libellus:chapter-review` | Review PDF out to Jack, his Acrobat markup back in through `sync.py` |
+| `/libellus:rights-check` | Drafts a sourced rights card on the Notion Titles row for Jack to approve |
+| `/libellus:release-check` | Read-only: what's left before a title can ship |
+
+**Sessions opened on this repo** (including Claude Code on the web) are offered the plugin
+automatically through `.claude/settings.json`; accept the prompt to trust it.
+
+**Everywhere else**, install it once in Claude Code:
+
+```
+/plugin marketplace add janasilvsch-cyber/libellus-press
+/plugin install libellus@libellus-press
+```
+
+The repo is private, so your computer needs GitHub access (`gh auth login`, or a local clone:
+`/plugin marketplace add ~/path/to/libellus-press`). Get updates with
+`/plugin marketplace update libellus-press`. Check it with `claude plugin validate .`.
 
 ## Setup
 
