@@ -1,7 +1,7 @@
 """Stage 7, Build: print PDF, EPUB and sample PDF from master.md.
 
-    python pipeline/build.py titles/LIB-T01-kybalion            # draft build
-    python pipeline/build.py titles/LIB-T01-kybalion --release  # refuses unless ready
+    python pipeline/build.py titles/LIB-012-kybalion            # draft build
+    python pipeline/build.py titles/LIB-012-kybalion --release  # refuses unless ready
 
 Everything comes from the one master file through one house template, so the
 print book and the ebook can never disagree.

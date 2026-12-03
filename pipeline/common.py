@@ -140,7 +140,8 @@ def read_disputes(title: Title) -> list[dict]:
     for line in title.disputes.read_text(encoding="utf-8").splitlines():
         if not line.startswith("| D"):
             continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        # Cells are split on unescaped pipes; write_disputes escapes "|" inside a reading as "\\|".
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip()[1:-1])]
         if len(cells) < 7:
             continue
         rows.append(dict(zip(["id", "page", "A", "B", "proposal", "status", "resolution"], cells)))

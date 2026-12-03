@@ -8,7 +8,7 @@ change to a text is logged against the source scan. See the Project Kit (section
 ```
 pipeline/      ocr, collate, clean, structure, review, sync, build (+ common.py, data/words.txt)
 template/      Typst house template (libellus.typ) and ebook CSS
-titles/        one folder per title, e.g. LIB-T01-kybalion/
+titles/        one folder per title, e.g. LIB-012-kybalion/
   title.toml     scan path, page offset, running heads, extra words
   master.md      the edited text: the one source of truth
   changes.log    every change: id, when, stage, page, rule, before, after, who
@@ -25,15 +25,17 @@ Scans stay out of the repo. They go in `Libellus Publishing/scans/<code>/` on Ja
 ## Running a title
 
 ```
-python3 pipeline/ocr.py       titles/LIB-T01-kybalion   # 1 ingest: two OCR passes per page
-python3 pipeline/collate.py   titles/LIB-T01-kybalion   # 2 collate: confident fixes logged, rest -> disputes.md
+python3 pipeline/ocr.py       titles/LIB-012-kybalion   # 1 ingest: two OCR passes per page
+python3 pipeline/collate.py   titles/LIB-012-kybalion   # 2 collate: confident fixes logged, rest -> disputes.md
 #   (a Claude session reads the page images and adds AI proposals to disputes.md)
-python3 pipeline/clean.py     titles/LIB-T01-kybalion   # 3 silent fixes from the edition standard, all logged
-python3 pipeline/structure.py titles/LIB-T01-kybalion   #   -> master.md with [p. N] markers, chapters.toml
-python3 pipeline/review.py    titles/LIB-T01-kybalion --chapter 1   # 4 side-by-side review PDF
+python3 pipeline/clean.py     titles/LIB-012-kybalion   # 3 silent fixes from the edition standard, all logged
+python3 pipeline/structure.py titles/LIB-012-kybalion   #   -> master.md with [p. N] markers, chapters.toml
+python3 pipeline/witness.py   titles/LIB-012-kybalion ia-ocr.txt   #   third OCR (another engine) fixes non-words, hints at disputes
+python3 pipeline/quotes.py    titles/LIB-012-kybalion   #   house style: “ ” quotes, closed-up em dashes, all logged
+python3 pipeline/review.py    titles/LIB-012-kybalion --chapter 1   # 4 side-by-side review PDF
 #   5 Jack reads and annotates in Acrobat, then signs off in Notion
-python3 pipeline/sync.py      titles/LIB-T01-kybalion path/to/ch01-review.pdf   # 6 annotations -> master
-python3 pipeline/build.py     titles/LIB-T01-kybalion [--release]               # 7 print PDF, EPUB, sample
+python3 pipeline/sync.py      titles/LIB-012-kybalion path/to/ch01-review.pdf   # 6 annotations -> master
+python3 pipeline/build.py     titles/LIB-012-kybalion [--release]               # 7 print PDF, EPUB, sample
 ```
 
 `--release` refuses while any chapter lacks sign-off, any dispute is open, or the title is a test title.

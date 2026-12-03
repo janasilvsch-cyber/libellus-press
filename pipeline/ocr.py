@@ -1,6 +1,6 @@
 """Stage 1, Ingest: render the scan and OCR every page twice.
 
-    python pipeline/ocr.py titles/LIB-T01-kybalion [--pages 1-40]
+    python pipeline/ocr.py titles/LIB-012-kybalion [--pages 1-40]
 
 Pass A: Tesseract (LSTM) on the plain greyscale page.
 Pass B: Tesseract on a binarised, slightly sharpened copy with a different

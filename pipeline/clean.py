@@ -1,6 +1,6 @@
 """Stage 3a, Clean: the silent typographic fixes the edition standard allows.
 
-    python pipeline/clean.py titles/LIB-T01-kybalion
+    python pipeline/clean.py titles/LIB-012-kybalion
 
 Allowed silent fixes (Project Kit, section 2), and only these:
   * long s to s, and typographic ligatures to their letters

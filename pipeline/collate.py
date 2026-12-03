@@ -1,6 +1,6 @@
 """Stage 2, Collate: compare the two OCR passes word by word.
 
-    python pipeline/collate.py titles/LIB-T01-kybalion
+    python pipeline/collate.py titles/LIB-012-kybalion
 
 Where both passes agree, the text is taken as read. Where they disagree:
 
