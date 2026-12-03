@@ -1,6 +1,6 @@
 """Stage 3b, Structure: assemble the cleaned pages into master.md.
 
-    python pipeline/structure.py titles/LIB-T01-kybalion [--force]
+    python pipeline/structure.py titles/LIB-012-kybalion [--force]
 
 master.md is the one source of truth for the edition. Once it exists, all
 further changes go through the logged steps (sync.py, or a logged edit), so

@@ -1,6 +1,6 @@
-# LIB-T01: The Kybalion, test title (T = test, never sold).
-code = "LIB-T01"
-test_title = true
+# LIB-012: The Kybalion (Chicago: Yogi Publication Society, 1908), annotated edition.
+# Rights card approved by Jack 2026-12-03. Formerly pipeline test title LIB-T01.
+code = "LIB-012"
 
 [meta]
 short_title = "The Kybalion"
@@ -9,6 +9,7 @@ author = "Three Initiates"
 [source]
 # The scan is not committed (size). Put it in the scans folder on Jack's
 # computer and point to it here, or pass --scan to ocr.py.
+# The scans folder keeps its old name LIB-T01 so existing copies still resolve.
 scan = "~/Libellus Publishing/scans/LIB-T01/kybalion-1908.pdf"
 # Scan page number minus this = page number of the 1908 edition. Set after
 # looking at the scan.

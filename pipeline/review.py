@@ -1,7 +1,7 @@
 """Stage 4, Publish for reading: one side-by-side review PDF per chapter.
 
-    python pipeline/review.py titles/LIB-T01-kybalion --chapter 1
-    python pipeline/review.py titles/LIB-T01-kybalion --all
+    python pipeline/review.py titles/LIB-012-kybalion --chapter 1
+    python pipeline/review.py titles/LIB-012-kybalion --all
 
 Each spread is one page of the copy-text: the scan on the left, our text of
 the same page on the right.

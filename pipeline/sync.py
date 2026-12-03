@@ -1,6 +1,6 @@
 """Stage 6, Sync back: read Jack's annotations from a marked-up review PDF.
 
-    python pipeline/sync.py titles/LIB-T01-kybalion path/to/ch01-review.pdf [--dry-run]
+    python pipeline/sync.py titles/LIB-012-kybalion path/to/ch01-review.pdf [--dry-run]
 
 Reads standard PDF comments (Acrobat, Preview, PDF Expert, etc.):
   * a comment on or beside a red disputed reading: "A", "B", or the reading
