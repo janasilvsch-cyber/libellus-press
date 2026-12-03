@@ -2168,3 +2168,8 @@ C02166	2026-12-03T03:37:33Z	house	23	house:quotes	Wisdom.’’—The	Wisdom.”
 C02167	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	Kybalion :	Kybalion:	claude
 C02168	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	“ Where	“Where	claude
 C02169	2026-12-03T03:37:39Z	restore	23	claude:spacing-and-quotes	‘When the ears	“When the ears	claude
+C02170	2026-12-03T03:41:14Z	sync	22	jack:emendation	he mastery of|Mental Forces,	supra-rational 	Jack
+C02171	2026-12-03T03:41:16Z	sync	23	jack:emendation	Great	Thrice	Jack
+C02172	2026-12-03T03:41:18Z	sync	24	jack:emendation	So	...so	Jack
+C02173	2026-12-03T03:41:18Z	sync	22	jack:emendation	of “The Art of Hermetic Alchemy,” which	of the Ars Regia—or Royal Art—of Hermetic Alchemy, which	Jack
+C02174	2026-12-03T03:41:18Z	sync	23	dispute:own	D0005 A=acyoalion. | B=-cydalion,	Kybalion.	Jack

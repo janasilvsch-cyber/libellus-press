@@ -207,6 +207,10 @@ def main() -> None:
     ap.add_argument("pdf")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--hold", help="comma-separated mark numbers (M05,M07) to leave unapplied")
+    ap.add_argument("--only", help="apply just these marks (e.g. ones held earlier); hold the rest")
+    ap.add_argument("--emend", action="store_true",
+                    help="these marks change the copy-text's wording on purpose: log them as jack:emendation "
+                         "so they are listed in the edition's table of emendations")
     args = ap.parse_args()
 
     t = load_title(args.title)
@@ -220,6 +224,7 @@ def main() -> None:
     meta = review_meta(doc)
 
     held_ids = {x.strip().upper() for x in (args.hold or "").split(",") if x.strip()}
+    only_ids = {x.strip().upper() for x in (args.only or "").split(",") if x.strip()}
     applied, skipped, notes, held = [], [], [], []
     mark_no = 0
     for i, page in enumerate(doc):
@@ -299,7 +304,7 @@ def main() -> None:
                 label = f"close up the space between “{left}” and “{right}”"
             else:
                 label = f"“{before}” → “{after}”" if before else f"insert “{after}” between “{left}” and “{right}”"
-            if mid in held_ids:
+            if mid in held_ids or (only_ids and mid not in only_ids):
                 held.append(f"{where}: {label}")
                 continue
             span = page_span(master, pnum) if pnum else None
@@ -362,7 +367,8 @@ def main() -> None:
             for did in ids:
                 if did in dmap and dmap[did]["status"] == "open":
                     dmap[did].update(status="resolved", resolution=f"{after.strip()} (Jack, {mid})")
-            log.add("sync", pnum, "jack:insertion" if not before else "jack:correction", before or f"{left}|{right}",
+            rule = "jack:emendation" if args.emend else ("jack:insertion" if not before else "jack:correction")
+            log.add("sync", pnum, rule, before or f"{left}|{right}",
                     after, who="Jack")
             applied.append(f"{where}: {label}")
 

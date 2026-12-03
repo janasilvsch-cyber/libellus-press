@@ -8,7 +8,7 @@ Open readings wait for Jack. Answer them on the review PDF.
 | D0002 | 15 | Tur | Tue | The (small capitals THE; chapter title) | open |  |
 | D0003 | 23 | V'he | Vhe | The | resolved | The (Jack, M18) |
 | D0004 | 23 | cameth | cometh | cometh | open |  |
-| D0005 | 23 | acyoalion. | -cydalion, | Kybalion. | open |  |
+| D0005 | 23 | acyoalion. | -cydalion, | Kybalion. | resolved | Kybalion. (Jack, M28) |
 | D0006 | 25 | II. | IL. |  | resolved | (chapter renumbered II) |
 | D0007 | 25 | HERMETIC | Hermetic |  | resolved | (chapter title confirmed by the 1908 Contents and both OCRs of the chapter head; C01218) |
 | D0008 | 25 | I. | II. | Witness (IA OCR) reads: COEEESPONDENCE. III. | open |  |

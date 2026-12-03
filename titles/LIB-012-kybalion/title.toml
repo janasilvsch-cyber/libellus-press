@@ -4,6 +4,7 @@ code = "LIB-012"
 
 [meta]
 short_title = "The Kybalion"
+copy_text_year = "1908"
 author = "Three Initiates"
 
 [source]
