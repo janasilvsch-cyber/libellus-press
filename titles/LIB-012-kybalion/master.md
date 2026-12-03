@@ -24,7 +24,7 @@ And the spirit of persecution has not as yet died out in the land. There are cer
 In this little work we have endeavored to give you an idea of the fundamental
  [p. 14] teachings of The Kybalion, striving to give you the working Principles, leaving you to apply them yourselves, rather than attempting to work out the teaching in detail. If you are a true student, you will be able to work out and apply these Principles—if not, then you must develop yourself into one, for otherwise the Hermetic Teachings will be as “words, words, words” to you. Tue THREE INITIATES.
 
-# I · [[D0002]] Hermetic Philosophy
+# I · The Hermetic Philosophy
 
 [p. 15] “The lips of wisdom are closed, except to the ears of Understanding.”—The Kybalion.
 
