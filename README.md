@@ -15,7 +15,7 @@ titles/        one folder per title, e.g. LIB-T01-kybalion/
   disputes.md    readings awaiting Jack
   chapters.toml  per-chapter status, mirrored from Notion's Chapters database
   apparatus/     introduction, notes, glossary, bibliography
-checklists/    release, proofing, rights
+checklists/    release, proofing, rights, launch
 tests/         synthetic fixture + end-to-end test (tests/run_fixture.sh)
 ```
 
