@@ -30,7 +30,10 @@ import sys
 import tomllib
 from pathlib import Path
 
+import io
+
 import pymupdf
+from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
 from common import DISPUTE_RE, PAGE_RE, ChangeLog, load_title, read_disputes  # noqa: E402
@@ -59,6 +62,20 @@ p { margin: 0 0 5pt 0; }
 .d { color: #9b2b1e; } .f { color: #7a6000; }
 """
 
+
+
+def scan_jpeg(path: Path, height: int = 1600, quality: int = 72) -> bytes:
+    """The page scan as a smaller JPEG, so review PDFs stay small enough to send.
+
+    The OCR page images are 300 dpi PNGs (about 1.2 MB each); at 1600 px tall
+    the print is still sharp on screen and the PDF is about a fifth the size.
+    """
+    im = Image.open(path)
+    if im.height > height:
+        im = im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.convert("L").save(buf, "JPEG", quality=quality, optimize=True)
+    return buf.getvalue()
 
 def chapter_pages(master: str) -> list[dict]:
     """Split master.md into chapters, and each chapter into source pages."""
@@ -164,7 +181,7 @@ def build_chapter(t, order: int, ch: dict, fixes_by_page: dict, disputes: dict) 
         img = t.work / "pages" / f"p{idx:04d}.png" if idx else None
         left = pymupdf.Rect(GUTTER, 36, half - GUTTER / 2, H - GUTTER)
         if img and img.exists():
-            page.insert_image(left, filename=str(img), keep_proportion=True)
+            page.insert_image(left, stream=scan_jpeg(img), keep_proportion=True)
         else:
             page.insert_textbox(left, f"(no scan image for source page {pnum})", fontsize=10)
         # Header: also the fallback for sync if the embedded data is lost.
