@@ -20,12 +20,14 @@ Run from the root of the `libellus-press` repo. If you are elsewhere, find it
 
 | # | Stage | Command | Writes |
 | --- | --- | --- | --- |
-| 1 | ingest | `python3 pipeline/ocr.py <title> [--pages 1-40] [--scan PATH]` | `work/ocr/A`, `work/ocr/B` (two Tesseract passes) |
+| 1 | ingest | `python3 pipeline/ocr.py <title> [--pages 1-40] [--scan PATH]` | `work/ocr/A`, `work/ocr/B` (two Tesseract passes). With `[ocr] layout = "text-layer"` in title.toml, each page is split into body and footnotes (`pipeline/layout.py`, from the scan's own text layer), and the text layer is kept as pass C to break A/B ties |
 | 2 | collate | `python3 pipeline/collate.py <title>` | `work/collated/`, confident fixes to `changes.log`, the rest to `disputes.md` |
 | 2b | AI proposals | the `resolve-disputes` skill | AI proposal column of `disputes.md` |
 | 3a | clean | `python3 pipeline/clean.py <title>` | `work/clean/`, silent fixes allowed by the edition standard, all logged |
 | 3b | structure | `python3 pipeline/structure.py <title> [--force]` | `master.md` with `[p. N]` markers, `chapters.toml` |
-| 3c | witness | `python3 pipeline/witness.py <title> <other-ocr.txt> [--from-chapter N] [--dry-run] [--report F]` | third-witness fixes of non-words, hints into disputes |
+| 3b′ | drop capitals | `python3 pipeline/dropcaps.py <title> <witness.txt> [--dry-run]` | restores the big initial letter OCR loses after a heading, confirmed by the witness |
+| 3c | witness | `python3 pipeline/witness.py <title> <other-ocr.txt> [--from-chapter N] [--dry-run] [--report F] [--anchor --drop REGEX --label NAME] [--proposals-only]` | third-witness fixes of non-words, hints into disputes. `--anchor` finds each chapter in a witness laid out differently (an e-text); `--proposals-only` only writes hints |
+| 3e | hand fixes | `python3 pipeline/fix.py <title> --page N --old … --new … --why …` or `--batch fixes.tsv` | logged corrections read from the page image (lost headings, footnotes whose mark OCR missed, catchwords). Never closes a dispute |
 | 3d | quotes | `python3 pipeline/quotes.py <title> [--from-chapter N] [--dry-run]` | curly double quotes, closed em dashes, logged |
 | 4 | review | `python3 pipeline/review.py <title> --chapter N` or `--all` | `review/chNN-review.pdf` |
 | 5 | Jack reads | (Jack, in Acrobat; signs off in Notion) | |

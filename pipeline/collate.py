@@ -1,6 +1,6 @@
 """Stage 2, Collate: compare the two OCR passes word by word.
 
-    python pipeline/collate.py titles/LIB-T01-kybalion
+    python pipeline/collate.py titles/LIB-012-kybalion
 
 Where both passes agree, the text is taken as read. Where they disagree:
 
@@ -9,6 +9,9 @@ Where both passes agree, the text is taken as read. Where they disagree:
     "confident fix" and is logged in changes.log with who = collate.
   * If one pass adds a lone speck of punctuation the other doesn't have,
     the speck is dropped and logged.
+  * If the scan has its own text layer (pass C, see ocr.py) and it agrees
+    exactly with A or with B, that reading is taken: two readings out of
+    three. Taking B is logged with rule collate:majority.
   * Anything else becomes a disputed reading: the text gets a marker
     [[D0001]] and disputes.md gets a row with both readings. A Claude
     session then looks at the page image and writes an AI proposal; Jack
@@ -71,9 +74,55 @@ def is_word(tok: str, words: set[str]) -> bool:
     return bool(parts) and all(p in words for p in parts)
 
 
-def collate_page(a: str, b: str, words: set[str], long_s: bool = False):
+FOLIO_ISH = re.compile(r"^[\[({_|]?\s*_?\s*[\dxivlcnu]{1,8}\.?\s*[\])}|]?$", re.I)
+
+
+def junk(r: str, words: set[str]) -> bool:
+    """Five or more tokens, under a third of them words: OCR of a picture, not of type."""
+    toks = r.split()
+    if len(toks) < 5:
+        return False
+    real = [x for x in toks if len(core(x)) >= 3 and is_word(x, words)]
+    return len(real) < len(toks) / 3
+
+
+def mostly_words(r: str, words: set[str]) -> bool:
+    toks = [x for x in r.split() if core(x)]
+    return bool(toks) and sum(is_word(x, words) for x in toks) >= 0.8 * len(toks)
+
+
+def norm(s: str) -> str:
+    """Compare readings across engines: quotes and the text layer's bullets don't count."""
+    s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("•", "*")
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def c_reader(ta: list[str], c: str | None):
+    """Return a function giving pass C's reading of pass A's tokens i1:i2."""
+    if c is None:
+        return None
+    tc = [x for x in tokens(c) if x != "\n"]
+    ka = [norm(x).lower() for x in ta]
+    kc = [norm(x).lower() for x in tc]
+    amap: dict[int, int] = {}
+    for blk in difflib.SequenceMatcher(a=ka, b=kc, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            amap[blk.a + k] = blk.b + k
+
+    def read(i1: int, i2: int) -> str | None:
+        before = [amap[k] for k in range(max(0, i1 - 3), i1) if k in amap]
+        after = [amap[k] for k in range(i2, min(len(ta), i2 + 3)) if k in amap]
+        if not before or not after or before[-1] != amap.get(i1 - 1) or after[0] != amap.get(i2):
+            return None  # no firm anchor on both sides
+        return " ".join(tc[before[-1] + 1: after[0]])
+
+    return read
+
+
+def collate_page(a: str, b: str, words: set[str], long_s: bool = False, c: str | None = None):
     """Return (output tokens, auto-fixes, disputes) for one page."""
     ta, tb = tokens(a), tokens(b)
+    read_c = c_reader(ta, c)
     sm = difflib.SequenceMatcher(a=ta, b=tb, autojunk=False)
     out: list[str] = []
     fixes: list[tuple[str, str, str]] = []  # (rule, before(A), after)
@@ -120,6 +169,40 @@ def collate_page(a: str, b: str, words: set[str], long_s: bool = False):
             if nl_after:
                 out.append("\n")
             continue
+        # The page's folio, read two ways ("(84)" / "( 84 )"): pass A stands and
+        # clean.py strips it as a running head.
+        if "\n" not in ta[:i1] and FOLIO_ISH.match(ra) and (not rb or FOLIO_ISH.match(rb)):
+            out += sa
+            continue
+        # Noise read from an engraving or ornament: neither pass found words.
+        if junk(ra, words) and (not rb or junk(rb, words)):
+            fixes.append(("collate:ornament", ra, ""))
+            out += [x for x in sa if x == "\n"]
+            continue
+        # One pass read an engraving as noise, the other read the type beside it.
+        if rb and junk(rb, words) and mostly_words(ra, words):
+            out += sa
+            continue
+        if ra and junk(ra, words) and mostly_words(rb, words):
+            fixes.append(("collate:ornament", ra, rb))
+            out += [t for t in sb if t != "\n"] + (["\n"] if sa and sa[-1] == "\n" else [])
+            continue
+        # Pass B lost a passage that pass A read as plain words: A stands.
+        if not rb and len(ra.split()) >= 8 and mostly_words(ra, words):
+            out += sa
+            continue
+        rc = read_c(i1, i2) if read_c else None
+        if rc is not None and ra and rb:
+            if norm(rc) == norm(ra):
+                out += sa
+                continue  # A and C agree: A stands, nothing changed
+            if norm(rc) == norm(rb):
+                fixes.append(("collate:majority", ra, rb))
+                nl_after = sa and sa[-1] == "\n"
+                out += [t for t in sb if t != "\n"]
+                if nl_after:
+                    out.append("\n")
+                continue
         disputes.append((ra, rb))
         out.append(f"[[DISPUTE:{len(disputes) - 1}]]")
         if sa and sa[-1] == "\n":
@@ -168,15 +251,17 @@ def main() -> None:
 
     new_disputes = []
     n_fix = 0
-    first = t.cfg.get("structure", {}).get("first_scan_page", 1)
+    c_dir = t.work / "ocr" / "C"
     for pa in sorted(a_dir.glob("p*.txt")):
         idx = int(pa.stem[1:])
-        if idx < first:
-            continue  # front matter left out of the edition
+        if not t.in_text(idx):
+            continue  # front matter, plates or advertisements left out of the edition
         page = t.source_page(idx)
         pb = b_dir / pa.name
+        pc = c_dir / pa.name
         toks, fixes, disps = collate_page(pa.read_text(encoding="utf-8"), pb.read_text(encoding="utf-8"), words,
-                                              long_s=t.cfg.get("ocr", {}).get("long_s", False))
+                                              long_s=t.cfg.get("ocr", {}).get("long_s", False),
+                                              c=pc.read_text(encoding="utf-8") if pc.exists() else None)
         for rule, before, after in fixes:
             log.add("collate", page, rule, before, after, who="collate")
             n_fix += 1

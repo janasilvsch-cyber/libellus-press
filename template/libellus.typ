@@ -22,12 +22,17 @@
 // A disputed reading not yet resolved. Draft builds show reading A in red;
 // release builds refuse to run while any are open.
 #let dispute(id, reading) = highlight(fill: rgb("#f6c9c4"), extent: 1pt)[#reading#super(text(size: 5pt, fill: rgb("#9b2b1e"))[#id])]
+// A row of asterisks in the copy-text ("* * * *", an omission or section break)
+// comes from Pandoc as a horizontal rule: set it as a spaced asterism.
+#let horizontalrule = align(center, block(above: 1.1em, below: 1.1em)[\* #h(1.6em) \* #h(1.6em) \* #h(1.6em) \*])
+
 
 #let libellus(
   title: "",
   author: "",
   editor: "The Editor, Libellus",
   draft: true,
+  chapter-label: "Chapter",
   body,
 ) = {
   set document(title: title, author: author)
@@ -57,8 +62,10 @@
     v(1.1in)
     set align(center)
     set par(first-line-indent: 0pt)
-    text(size: 9pt, tracking: 0.18em, fill: ink-soft, upper("Chapter"))
-    v(0.4em)
+    if chapter-label != "" {
+      text(size: 9pt, tracking: 0.18em, fill: ink-soft, upper(chapter-label))
+      v(0.4em)
+    }
     text(size: 15pt, weight: "regular", it.body)
     v(0.6in)
   }

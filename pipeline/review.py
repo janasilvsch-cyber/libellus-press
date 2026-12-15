@@ -1,7 +1,7 @@
 """Stage 4, Publish for reading: one side-by-side review PDF per chapter.
 
-    python pipeline/review.py titles/LIB-T01-kybalion --chapter 1
-    python pipeline/review.py titles/LIB-T01-kybalion --all
+    python pipeline/review.py titles/LIB-012-kybalion --chapter 1
+    python pipeline/review.py titles/LIB-012-kybalion --all
 
 Each spread is one page of the copy-text: the scan on the left, our text of
 the same page on the right.
@@ -46,6 +46,11 @@ h1 { font-size: 13pt; text-align: center; font-weight: normal; margin: 6pt 0 10p
 .dis { background-color: #f6c9c4; }
 .id { font-size: 6pt; color: #9b2b1e; }
 .fid { font-size: 6pt; color: #8a6d00; }
+h2 { font-size: 11pt; text-align: center; font-weight: normal; font-variant: small-caps; margin: 8pt 0 6pt 0; }
+sup.fn { font-size: 7pt; color: #1f4e8c; }
+hr { border: 0; border-top: 0.5pt solid #999; width: 30%; margin: 8pt 0 4pt 0; }
+.fnp { font-size: 9pt; text-indent: 0; line-height: 1.3; }
+.np { font-size: 7pt; color: #777; }
 """
 NOTES_CSS = """
 * { font-family: sans-serif; }
@@ -73,16 +78,40 @@ def chapter_pages(master: str) -> list[dict]:
     return chapters
 
 
+NOTE_START = "^["
+
+
+def split_notes(p: str) -> tuple[str, list[str]]:
+    """Take Pandoc inline notes ^[...] out of a paragraph: text with ⟦FNk⟧ markers, and the notes."""
+    out, notes = [], []
+    i = 0
+    while i < len(p):
+        if p.startswith(NOTE_START, i):
+            depth, j = 1, i + 2
+            while j < len(p) and depth:
+                if p[j] == "\\":
+                    j += 2
+                    continue
+                depth += {"[": 1, "]": -1}.get(p[j], 0)
+                j += 1
+            notes.append(p[i + 2: j - 1].replace("\\[", "[").replace("\\]", "]"))
+            out.append(f"⟦FN{len(notes)}⟧")
+            i = j
+        else:
+            out.append(p[i])
+            i += 1
+    return "".join(out), notes
+
+
 def render_text(chunk: str, page: str, fixes: list[dict], disputes: dict, heading: str | None):
     notes: list[str] = []
     paras = [p.strip() for p in chunk.split("\n\n") if p.strip()]
     out = []
+    footnotes: list[str] = []
     if heading:
         out.append(f"<h1>{html.escape(heading)}</h1>")
-    for p in paras:
-        if p.startswith("# "):
-            continue
-        h = html.escape(p)
+
+    def mark(h: str) -> str:
         for f in fixes:
             after = html.escape(f["after"])
             if after and after in h and f"data-c='{f['id']}'" not in h:
@@ -99,8 +128,26 @@ def render_text(chunk: str, page: str, fixes: list[dict], disputes: dict, headin
             )
             return f"<span class='dis'>{html.escape(d.get('A', '?'))}</span><span class='id'>{m.group(1)}</span>"
 
-        h = DISPUTE_RE.sub(disp, h)
+        return DISPUTE_RE.sub(disp, h)
+
+    for p in paras:
+        if p.startswith("# "):
+            continue
+        m = re.match(r"^(#{2,4}) (.*)$", p)
+        if m:
+            out.append(f"<h{len(m.group(1))}>{html.escape(m.group(2))}</h{len(m.group(1))}>")
+            continue
+        text, fns = split_notes(p)
+        h = mark(html.escape(text))
+        for k, fn in enumerate(fns, 1):
+            n = len(footnotes) + 1
+            h = h.replace(f"⟦FN{k}⟧", f"<sup class='fn'>{n}</sup>", 1)
+            fh = mark(html.escape(fn))
+            fh = re.sub(r"\[np\. ([^\]]+)\]", r"<span class='np'>[continues on p. \1]</span>", fh)
+            footnotes.append(f"<p class='fnp'><sup>{n}</sup> {fh}</p>")
         out.append(f"<p>{h}</p>")
+    if footnotes:
+        out.append("<hr/>" + "".join(footnotes))
     return "".join(out), "".join(notes)
 
 
@@ -109,16 +156,12 @@ def build_chapter(t, order: int, ch: dict, fixes_by_page: dict, disputes: dict) 
     out_dir.mkdir(exist_ok=True)
     doc = pymupdf.open()
     meta_pages = []
-    off = t.cfg.get("source", {}).get("page_offset", 0)
     for i, (pnum, chunk) in enumerate(ch["pages"]):
         page = doc.new_page(width=W, height=H)
         half = W / 2
         # Left: the scan.
-        try:
-            idx = int(pnum) + off
-            img = t.work / "pages" / f"p{idx:04d}.png"
-        except ValueError:
-            img = None
+        idx = t.scan_index(pnum)
+        img = t.work / "pages" / f"p{idx:04d}.png" if idx else None
         left = pymupdf.Rect(GUTTER, 36, half - GUTTER / 2, H - GUTTER)
         if img and img.exists():
             page.insert_image(left, filename=str(img), keep_proportion=True)
@@ -157,7 +200,9 @@ def main() -> None:
     disputes = {d["id"]: d for d in read_disputes(t)}
     fixes_by_page: dict[str, list] = {}
     for row in ChangeLog.read(t.changes):
-        if (row["stage"] == "collate" and row["after"]) or row["who"] == "Jack":
+        # Highlight every word-level change a machine or Claude made (not the
+        # bulk house-style quote and dash changes), plus Jack's own.
+        if (row["stage"] in ("collate", "witness", "restore", "ai") and row["after"]) or row["who"] == "Jack":
             fixes_by_page.setdefault(row["page"], []).append(row)
     todo = range(1, len(chapters) + 1) if args.all else [args.chapter]
     for k in todo:

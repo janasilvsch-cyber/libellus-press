@@ -56,10 +56,63 @@ class Title:
         return b
 
     def source_page(self, index: int) -> int | str:
-        """Source-edition page number for scan page `index` (1-based)."""
-        off = self.cfg.get("source", {}).get("page_offset", 0)
+        """Source-edition page number for scan page `index` (1-based).
+
+        Arabic pages are `index - page_offset`. Front matter numbered in roman
+        (title.toml [source] roman_offset, with roman_first_scan_page and
+        roman_last_scan_page) comes back as lower-case roman ("xiv"). Any other
+        page before the text is "pre<index>".
+        """
+        src = self.cfg.get("source", {})
+        off = src.get("page_offset", 0)
         n = index - off
-        return n if n >= 1 else f"pre{index}"
+        if n >= 1:
+            return n
+        roff = src.get("roman_offset")
+        if roff is not None and src.get("roman_first_scan_page", 1) <= index <= src.get("roman_last_scan_page", 0):
+            return to_roman(index - roff).lower()
+        return f"pre{index}"
+
+    def in_text(self, index: int) -> bool:
+        """Is scan page `index` part of the edition's text (title.toml [structure])?"""
+        sc = self.cfg.get("structure", {})
+        return (sc.get("first_scan_page", 1) <= index <= sc.get("last_scan_page", 10**6)
+                and index not in sc.get("skip_scan_pages", []))
+
+    def scan_index(self, page: str) -> int | None:
+        """Scan page (1-based) for a source page label: the inverse of source_page."""
+        src = self.cfg.get("source", {})
+        page = str(page)
+        if page.isdigit():
+            return int(page) + src.get("page_offset", 0)
+        if page.startswith("pre") and page[3:].isdigit():
+            return int(page[3:])
+        if re.fullmatch(r"[ivxlcdm]+", page) and src.get("roman_offset") is not None:
+            return from_roman(page) + src["roman_offset"]
+        return None
+
+
+ROMAN = [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"),
+         (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
+
+
+def to_roman(n: int) -> str:
+    out = ""
+    for v, r in ROMAN:
+        while n >= v:
+            out += r
+            n -= v
+    return out
+
+
+def from_roman(s: str) -> int:
+    vals = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100, "d": 500, "m": 1000}
+    s = s.lower()
+    total = 0
+    for k, ch in enumerate(s):
+        v = vals[ch]
+        total += -v if k + 1 < len(s) and vals[s[k + 1]] > v else v
+    return total
 
 
 def load_title(path: str | os.PathLike) -> Title:
@@ -140,7 +193,8 @@ def read_disputes(title: Title) -> list[dict]:
     for line in title.disputes.read_text(encoding="utf-8").splitlines():
         if not line.startswith("| D"):
             continue
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        # Cells are split on unescaped pipes; write_disputes escapes "|" inside a reading as "\\|".
+        cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip()[1:-1])]
         if len(cells) < 7:
             continue
         rows.append(dict(zip(["id", "page", "A", "B", "proposal", "status", "resolution"], cells)))
