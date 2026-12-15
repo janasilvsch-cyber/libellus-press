@@ -1,0 +1,6 @@
+{
+  "name": "libellus",
+  "version": "0.1.0",
+  "description": "The Libellus press workflow: standing rules, the text pipeline (OCR to build), dispute and chapter review, rights and release checks, and where the Notion databases live.",
+  "author": { "name": "Libellus Publishing" }
+}

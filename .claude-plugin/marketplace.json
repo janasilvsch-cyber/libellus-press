@@ -1,0 +1,15 @@
+{
+  "name": "libellus-press",
+  "owner": { "name": "Libellus Publishing" },
+  "metadata": {
+    "description": "Libellus Publishing's own Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "libellus",
+      "source": "./plugin",
+      "description": "The Libellus press workflow: standing rules, the text pipeline (OCR to build), dispute and chapter review, rights and release checks, and where the Notion databases live.",
+      "category": "productivity"
+    }
+  ]
+}
