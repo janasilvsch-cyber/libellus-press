@@ -28,6 +28,7 @@
   author: "",
   editor: "The Editor, Libellus",
   draft: true,
+  chapter-label: "Chapter",
   body,
 ) = {
   set document(title: title, author: author)
@@ -57,8 +58,10 @@
     v(1.1in)
     set align(center)
     set par(first-line-indent: 0pt)
-    text(size: 9pt, tracking: 0.18em, fill: ink-soft, upper("Chapter"))
-    v(0.4em)
+    if chapter-label != "" {
+      text(size: 9pt, tracking: 0.18em, fill: ink-soft, upper(chapter-label))
+      v(0.4em)
+    }
     text(size: 15pt, weight: "regular", it.body)
     v(0.6in)
   }

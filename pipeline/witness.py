@@ -21,11 +21,17 @@ The witness is aligned with master.md chapter by chapter. Where they differ:
 
 Chapters before --from-chapter are left alone (e.g. a chapter Jack is
 already reviewing, so his marks still match the text).
+
+--anchor: for a witness without "CHAPTER" headings (or with other matter in
+it, such as a retyped e-text), each chapter of master.md is found in the
+witness by its opening words instead. Lines matching --drop (regexes, e.g.
+the witness's own page numbers) are left out first.
 """
 from __future__ import annotations
 
 import argparse
 import difflib
+import unicodedata
 import re
 import sys
 from pathlib import Path
@@ -65,6 +71,50 @@ def witness_chapters(text: str, words: set[str]) -> list[str]:
     return chapters
 
 
+def anchor_chapters(text: str, bodies: list[str], words: set[str], drop: list[str]) -> list[str]:
+    """Cut the witness into chapters by finding each chapter's opening words in it."""
+    drop_res = [re.compile(d) for d in drop]
+    lines = [ln.strip() for ln in text.splitlines()]
+    lines = [ln for ln in lines if ln and not any(r.search(ln) for r in drop_res)]
+    out = ""
+    for ln in lines:
+        if out.endswith("-") and not out.endswith("--"):
+            left = out.rsplit(None, 1)[-1][:-1]
+            right = ln.split(None, 1)[0]
+            if is_word(core(left) + core(right), words):
+                out = out[:-1] + ln
+                continue
+        out += (" " if out else "") + ln
+    wtoks = out.split()
+    wk = [key(t) for t in wtoks]
+    index: dict[tuple, list[int]] = {}
+    N = 5
+    for i in range(len(wk) - N):
+        index.setdefault(tuple(wk[i:i + N]), []).append(i)
+    starts = []
+    last = 0
+    for body in bodies:
+        plain = re.sub(r"\^\[.*?\]", " ", MARK_RE.sub(" ", body))  # notes sit elsewhere in a witness
+        mk = [key(t) for t in plain.split() if key(t)]
+        pos = None
+        for j in range(0, max(1, min(len(mk) - N, 200))):
+            hits = [h for h in index.get(tuple(mk[j:j + N]), []) if h >= last]
+            if hits:
+                pos = max(last, hits[0] - j)
+                break
+        starts.append(pos)
+        if pos is not None:
+            last = pos
+    chapters = []
+    for k, st in enumerate(starts):
+        if st is None:
+            chapters.append("")
+            continue
+        nxt = next((x for x in starts[k + 1:] if x is not None), len(wtoks))
+        chapters.append(" ".join(wtoks[st:nxt]))
+    return chapters
+
+
 def key(tok: str) -> str:
     return core(tok.strip(QUOTES)).lower()
 
@@ -81,11 +131,25 @@ def looks_like(a: str, b: str) -> bool:
     return difflib.SequenceMatcher(a=a.lower(), b=b.lower()).ratio() >= 0.6
 
 
+def plain(s: str) -> str:
+    """Letters without accents or ligatures: "aërial" and "aerial", "Stobæus" and "Stobaeus" are the same."""
+    s = unicodedata.normalize("NFKD", s.replace("æ", "ae").replace("œ", "oe").replace("Æ", "Ae").replace("Œ", "Oe"))
+    return "".join(ch for ch in s if not unicodedata.combining(ch)).lower()
+
+
+def same_but_style(ours: str, theirs: str) -> bool:
+    """The witness differs only by accents or ligatures (a retyped text often drops them)."""
+    return plain(core(ours)) == plain(core(theirs))
+
+
 def splice(mtok: str, wtok: str) -> str:
     """Put the witness's letters inside our token's punctuation frame."""
     c = core(mtok)
     if not c:
         return wtok
+    frame = mtok.replace(c, "", 1)
+    if re.search(r"[^\s.,;:!?’‘“”\"'()\[\]—-]", frame):
+        return wtok  # our frame is OCR debris ("/wo,", "¢wo"): take the witness's whole word
     return mtok.replace(c, core(wtok) or c, 1)
 
 
@@ -118,7 +182,8 @@ def process_chapter(body: str, wit: str, words: set[str]):
             # A longer stretch with several differences: pair the words one to
             # one and fix only our non-words whose witness word looks like them.
             for i, w in zip(ours, theirs):
-                if i in bad and is_word(w.strip(QUOTES), words) and core(w) and looks_like(core(mtoks[i]), core(w)):
+                if i in bad and is_word(w.strip(QUOTES), words) and core(w) and looks_like(core(mtoks[i]), core(w)) \
+                        and not same_but_style(mtoks[i], w):
                     s, e = spans[i][0], spans[i][1]
                     edits.append((s, e, splice(mtoks[i], w), "witness:dictionary", body[s:e]))
             continue
@@ -137,6 +202,8 @@ def process_chapter(body: str, wit: str, words: set[str]):
             continue
         ours_core = "".join(core(mtoks[i]) for i in ours)
         theirs_core = "".join(core(t) for t in theirs)
+        if plain(" ".join(core(mtoks[i]) for i in ours)) == plain(" ".join(core(t) for t in theirs)):
+            continue  # only accents or ligatures differ: our reading of the scan stands
         if not looks_like(ours_core, theirs_core):
             continue
         if len(ours) == len(theirs):
@@ -172,15 +239,24 @@ def main() -> None:
     ap.add_argument("--to-chapter", type=int, default=999, help="last chapter (order) to touch")
     ap.add_argument("--from-chapter", type=int, default=1, help="first chapter (order in chapters.toml) to touch")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--proposals-only", action="store_true",
+                    help="only write the witness's readings into open disputes; change no text")
     ap.add_argument("--report", help="write a word-vs-word difference list here")
+    ap.add_argument("--anchor", action="store_true", help="find chapters in the witness by their opening words")
+    ap.add_argument("--drop", action="append", default=[], help="regex: witness lines to leave out (with --anchor)")
+    ap.add_argument("--label", default="IA OCR", help="name of the witness, shown in dispute proposals")
     args = ap.parse_args()
 
     t = load_title(args.title)
     words = load_words(t.cfg.get("ocr", {}).get("extra_words", []))
-    wit = witness_chapters(Path(args.witness).read_text(encoding="utf-8", errors="replace"), words)
     text = t.master.read_text(encoding="utf-8")
     parts = re.split(r"(?m)^(# .*)$", text)  # [pre, head1, body1, head2, body2, ...]
     heads = parts[1::2]
+    wtext = Path(args.witness).read_text(encoding="utf-8", errors="replace")
+    if args.anchor:
+        wit = anchor_chapters(wtext, parts[2::2], words, args.drop)
+    else:
+        wit = witness_chapters(wtext, words)
     if len(heads) != len(wit):
         sys.exit(f"master has {len(heads)} chapters but the witness has {len(wit)}; check the chapter heading pattern")
     log = None if args.dry_run else ChangeLog(t)
@@ -193,8 +269,13 @@ def main() -> None:
         if order < args.from_chapter or order > args.to_chapter:
             continue
         body = parts[2 + 2 * k]
+        if not wit[k]:
+            print(f"{heads[k]}: not found in the witness, skipped")
+            continue
         new, edits, props, diffs = process_chapter(body, wit[k], words)
         first_page = page_of(body, len(body), "?")
+        if args.proposals_only:
+            edits, new = [], body
         for s, e, after, rule, before in sorted(edits):
             n_edit += 1
             if log:
@@ -203,8 +284,9 @@ def main() -> None:
                 print(f"{heads[k][:30]:30}  p.{page_of(body, s, '?'):>4}  {rule:20} {before!r} -> {after!r}")
         for did, reading in props.items():
             d = by_id.get(did)
-            if d and d["status"] == "open" and reading and not d["proposal"]:
-                d["proposal"] = f"Witness (IA OCR) reads: {reading}"
+            if d and d["status"] == "open" and reading and f"({args.label})" not in d["proposal"]:
+                note = f"Witness ({args.label}) reads: {reading}"
+                d["proposal"] = f"{d['proposal']}; {note}" if d["proposal"] else note
                 n_prop += 1
         report += [(heads[k], a, b) for a, b in diffs]
         parts[2 + 2 * k] = new

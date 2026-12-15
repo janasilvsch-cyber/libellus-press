@@ -1,0 +1,92 @@
+# One entry per chapter. status and signed_off mirror the Chapters database in Notion.
+# signed_off is set only after Jack signs the chapter off there.
+
+[[chapter]]
+order = 1
+number = ""
+title = "Note"
+first_page = "pre3"
+last_page = "pre3"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 2
+number = ""
+title = "The Hermetic Books"
+first_page = "i"
+last_page = "viii"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 3
+number = ""
+title = "The Hermetic System and the Significance of Its Present Revival"
+first_page = "ix"
+last_page = "xviii"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 4
+number = ""
+title = "An Introduction to The Virgin of the World"
+first_page = "xix"
+last_page = "1"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 5
+number = ""
+title = "The Virgin of the World"
+first_page = "1"
+last_page = "40"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 6
+number = ""
+title = "A Treatise on Initiations; or, Asclepios"
+first_page = "45"
+last_page = "96"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 7
+number = ""
+title = "The Definitions of Asclepios"
+first_page = "101"
+last_page = "114"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 8
+number = ""
+title = "Fragments of the Book of Hermes to His Son Tatios"
+first_page = "119"
+last_page = "140"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 9
+number = ""
+title = "Fragments of the Writings of Hermes to Ammon"
+first_page = "141"
+last_page = "148"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 10
+number = ""
+title = "Various Hermetic Fragments"
+first_page = "149"
+last_page = "154"
+status = "Processing"
+signed_off = ""

@@ -27,6 +27,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import DISPUTE_RE, PAGE_RE, REPO, load_title, read_disputes  # noqa: E402
 
 
+NP_RE = re.compile(r"\[np\. ([^\]]+)\]")
+
+
 def typ_str(s: str) -> str:
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
@@ -34,6 +37,7 @@ def typ_str(s: str) -> str:
 def to_typst_markdown(md: str, disputes: dict[str, dict]) -> str:
     """Swap our markers for raw Typst calls that Pandoc passes through."""
     md = PAGE_RE.sub(lambda m: f"`#pg({typ_str(m.group(1))})`{{=typst}}", md)
+    md = NP_RE.sub(lambda m: f"`#pg({typ_str(m.group(1))})`{{=typst}}", md)  # page break inside a footnote
 
     def disp(m: re.Match) -> str:
         d = disputes.get(m.group(1), {})
@@ -46,6 +50,7 @@ def to_typst_markdown(md: str, disputes: dict[str, dict]) -> str:
 
 def to_epub_markdown(md: str, disputes: dict[str, dict]) -> str:
     md = PAGE_RE.sub(lambda m: f'<span class="pg">[{m.group(1)}]</span>', md)
+    md = NP_RE.sub(lambda m: f'<span class="pg">[{m.group(1)}]</span>', md)
     return DISPUTE_RE.sub(lambda m: disputes.get(m.group(1), {}).get("resolution") or disputes.get(m.group(1), {}).get("A", ""), md)
 
 
@@ -63,7 +68,8 @@ def compile_pdf(body_typ: str, meta: dict, draft: bool, out: Path) -> None:
         tmpd = Path(tmp)
         main = (
             f'#import "{Path("..") / template.relative_to(REPO)}": *\n'
-            f"#show: libellus.with(title: {typ_str(meta['short_title'])}, author: {typ_str(meta['author'])}, draft: {'true' if draft else 'false'})\n\n"
+            f"#show: libellus.with(title: {typ_str(meta['short_title'])}, author: {typ_str(meta['author'])}, draft: {'true' if draft else 'false'}, "
+            f"chapter-label: {typ_str(meta.get('chapter_label', 'Chapter'))})\n\n"
             + body_typ
         )
         (tmpd / "main.typ").write_text(main, encoding="utf-8")
