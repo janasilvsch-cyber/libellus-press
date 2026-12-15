@@ -155,6 +155,15 @@ def main() -> None:
         # Footnotes: put each note in place of its mark (as a placeholder for now).
         pos = (0, 0)  # (paragraph, offset) of the last mark found on this page
         for k, note in enumerate(page_notes):
+            dm = re.match(r"^\[\[(D\d{4})\]\]\s*", note)
+            if dm and dm.group(1) in dmap:  # the note's mark itself is a disputed reading
+                d = dmap[dm.group(1)]
+                rm = next((NOTE_MARK.match(r) for r in (d["A"], d["B"]) if NOTE_MARK.match(r or "")), None)
+                rest = [r.strip() for r in (d["A"], d["B"]) if r.strip() != rm.group().strip()] if rm else []
+                if rm and all(len(r) <= 1 and not r.isalpha() for r in rest):
+                    d.update(status="resolved", resolution=f"(footnote mark {rm.group(1)})")
+                    log.add("structure", page, "structure:footnote-mark", dm.group(), rm.group(1))
+                    note = rm.group(1) + " " + note[dm.end():]
             m = NOTE_MARK.match(note)
             if not m:
                 if last_note and k == 0:  # a note carried over from the page before
@@ -240,9 +249,18 @@ def main() -> None:
             swallowed = [bare]
             for _ in range(h.get("absorb", 0)):  # heading set over several lines
                 if i + 1 < len(paras):
+                    nxt = PAGE_RE.sub("", paras[i + 1]).strip()
+                    # OCR can run the last heading line into the body: take only
+                    # the heading's own sentence and leave the body text in place.
+                    m = re.match(r"^(.{1,100}?\.)\s+(\S.{40,})$", nxt, re.S) if len(nxt) > 120 else None
+                    if m:
+                        pages_here += PAGE_RE.findall(paras[i + 1])
+                        swallowed.append(m.group(1))
+                        paras[i + 1] = m.group(2)
+                        break
                     i += 1
                     pages_here += PAGE_RE.findall(paras[i])
-                    swallowed.append(PAGE_RE.sub("", paras[i]).strip())
+                    swallowed.append(nxt)
             before = " / ".join(swallowed)
             for did in DISPUTE_RE.findall(before):  # a misread heading no longer matters
                 if did in dmap:

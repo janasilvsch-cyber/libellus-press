@@ -22,6 +22,10 @@
 // A disputed reading not yet resolved. Draft builds show reading A in red;
 // release builds refuse to run while any are open.
 #let dispute(id, reading) = highlight(fill: rgb("#f6c9c4"), extent: 1pt)[#reading#super(text(size: 5pt, fill: rgb("#9b2b1e"))[#id])]
+// A row of asterisks in the copy-text ("* * * *", an omission or section break)
+// comes from Pandoc as a horizontal rule: set it as a spaced asterism.
+#let horizontalrule = align(center, block(above: 1.1em, below: 1.1em)[\* #h(1.6em) \* #h(1.6em) \* #h(1.6em) \*])
+
 
 #let libellus(
   title: "",

@@ -33,6 +33,10 @@ python3 pipeline/clean.py     titles/LIB-012-kybalion   # 3 silent fixes from th
 python3 pipeline/structure.py titles/LIB-012-kybalion   #   -> master.md with [p. N] markers, chapters.toml
 python3 pipeline/witness.py   titles/LIB-012-kybalion ia-ocr.txt   #   third OCR (another engine) fixes non-words, hints at disputes
 python3 pipeline/quotes.py    titles/LIB-012-kybalion   #   house style: “ ” quotes, closed-up em dashes, all logged
+# Books with footnotes, roman prelims and drop capitals (e.g. LIB-001) also use:
+#   [ocr] layout = "text-layer" in title.toml (body and notes OCR'd apart, scan text layer as pass C),
+#   [[structure.heading]] entries for titles and Parts, pipeline/dropcaps.py <title> <witness.txt>,
+#   witness.py --anchor for an e-text witness, and pipeline/fix.py for logged hand corrections
 python3 pipeline/review.py    titles/LIB-012-kybalion --chapter 1   # 4 side-by-side review PDF
 #   5 Jack reads and annotates in Acrobat, then signs off in Notion
 python3 pipeline/sync.py      titles/LIB-012-kybalion path/to/ch01-review.pdf   # 6 annotations -> master
