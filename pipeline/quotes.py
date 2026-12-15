@@ -60,6 +60,20 @@ def main() -> None:
             return m.group().replace(" ", "")
 
         body = re.sub(r"\w[”’]?— (?=[\w“‘])|\w —(?=\w)", close_dash, body)
+
+        def close_quote(m: re.Match) -> str:
+            nonlocal n
+            pg = re.findall(r"\[p\. ([^\]]+)\]", body[:m.start()])
+            new = "“" if m.group("o") else "”"
+            n += 1
+            if log:
+                log.add("house", pg[-1] if pg else "?", "house:quotes", m.group(), new, who="quotes")
+            return new
+
+        # A quote set off from its word by a thin space comes out of OCR as
+        # "‘‘ Theatrum" or "Chemicum ’’": close it up as well.
+        body = re.sub(r"(?<![\w’”])(?P<o>‘‘|‘“|“‘|“) (?=[\w‘(])"
+                      r"|(?<=[\w.,;:!?)]) (?P<c>’’|”’|’”|”)(?=[\s\],;.)]|$)", close_quote, body)
         page = "?"
         out = []
         for tok in re.split(r"(\s+)", body):

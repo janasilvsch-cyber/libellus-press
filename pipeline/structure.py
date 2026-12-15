@@ -106,8 +106,8 @@ def find_ref(page_paras: list[str], pos: tuple[int, int], cls: str, words: set[s
                 if mm and lm.start(2) >= mm.start():
                     break
                 stem, tail = lm.group(1), lm.group(2)
-                if tail == "*" and cls != "*":
-                    continue
+                if tail in "*§" and tail != cls:
+                    continue  # a mark of another note, read right
                 if stem.lower() in words and (stem + tail).lower() not in words:
                     return pi, _Span(lm.start(2), lm.end(2), tail)
         if mm:

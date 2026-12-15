@@ -13,6 +13,9 @@ is cut up:
     catchword                 a lone "[word" at bottom right   (clean.py strips it, logged)
     digitiser's watermark     "Digitized by Google"           never OCR'd: not part of the book
 
+With `[ocr] note_rule = true`, the cut between body and notes is taken from the
+rule printed above the notes, found in the page image, where there is one.
+
 The text of the layer is also kept as a third reading (pass C) that
 collate.py uses to break ties between passes A and B.
 """
@@ -78,7 +81,24 @@ def page_lines(page: pymupdf.Page) -> list[Line]:
     return out
 
 
-def analyse(page: pymupdf.Page, note_ratio: float = 0.93) -> Layout:
+def rule_y(page: pymupdf.Page) -> float | None:
+    """The y (in points) of the short horizontal rule that books like LIB-002
+    print between the text and the footnotes, found in the page image."""
+    import numpy as np
+    pix = page.get_pixmap(dpi=150, colorspace=pymupdf.csGRAY)
+    a = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width)
+    H, W = a.shape
+    for y in range(int(H * 0.2), H - 2):
+        d = a[y] < 170
+        if not d.any():
+            continue
+        edges = np.flatnonzero(np.diff(np.concatenate(([0], d.astype(np.int8), [0]))))
+        if (edges[1::2] - edges[::2]).max() > 0.3 * W:
+            return y / H * page.rect.height
+    return None
+
+
+def analyse(page: pymupdf.Page, note_ratio: float = 0.93, note_rule: bool = False) -> Layout:
     W, H = page.rect.width, page.rect.height
     lines = page_lines(page)
     # Watermark: digitiser's mark near the foot of the page.
@@ -125,4 +145,10 @@ def analyse(page: pymupdf.Page, note_ratio: float = 0.93) -> Layout:
         body = (0.0, top - 1.5)
     else:
         body = (0.0, bottom)
+    if note_rule:
+        # The rule printed above the notes is a surer guide than type sizes
+        # in the text layer, which can put the last lines of text among the notes.
+        ry = rule_y(page)
+        if ry is not None and ry < bottom - 8:
+            body, notes = (0.0, ry - 1), (ry + 1, bottom)
     return Layout(W, H, body, notes, bottom, lines, body_size)

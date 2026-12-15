@@ -114,7 +114,7 @@ def main() -> None:
             (b_dir / f"{name}.txt").write_text(tesseract(bw, 6, lang), encoding="utf-8")
             bw.unlink()
         else:
-            lay = layout.analyse(doc[i - 1], ocfg.get("note_ratio", 0.93))
+            lay = layout.analyse(doc[i - 1], ocfg.get("note_ratio", 0.93), ocfg.get("note_rule", False))
             bands = [("body", lay.body, lang)] + ([("notes", lay.notes, notes_lang)] if lay.notes else [])
             out = {"A": [], "B": [], "C": []}
             full = Image.open(png)

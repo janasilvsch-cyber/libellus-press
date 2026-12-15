@@ -30,6 +30,9 @@ lang = "eng"
 notes_lang = "eng"
 # Cut each page into body and footnotes from the scan's own text layer.
 layout = "text-layer"
+# Cut body from notes at the rule printed above the notes (the text layer
+# alone put the last lines of some pages among the notes).
+note_rule = true
 extra_words = [
   # French and Latin titles cited in the Preface and notes
   "Philosophie", "Naturelle", "Traicté", "Bibliothèque", "Alchimiques", "Philosophes", "des", "Anciens", "Essai", "Moyen", "sur", "Artis", "Auriferæ", "Auriferae", "Biblioth",
