@@ -1,0 +1,128 @@
+# LIB-002: The Turba Philosophorum, or Assembly of the Sages, tr. Arthur Edward Waite
+# (London: George Redway, 1896). Rights card approved by Jack 2026-11-30.
+code = "LIB-002"
+test_title = false
+
+[meta]
+short_title = "The Turba Philosophorum"
+copy_text_year = "1896"
+author = "Anonymous (Turba Philosophorum)"
+translator = "Arthur Edward Waite"
+# The divisions are the Preface and the treatise; the 72 Dicta are level-2 headings.
+chapter_label = ""
+
+[source]
+# The scan is not committed (size). Internet Archive item cu31924012366088:
+# Cornell University Library's own scan (Kirtas, 300 ppi greyscale, no
+# watermark), 232 images. Copy in the project files: scans/LIB-002/.
+# Other scans of the same 1896 edition, kept as witnesses: IA
+# turbaphilosophor00gratiala (University of California copy, 400 ppi) and
+# alchemyturbaphil00waitrich (UC, another copy).
+scan = "~/Libellus Publishing/scans/LIB-002/turba-philosophorum-1896.pdf"
+page_offset = 14
+# The Preface is paged in roman: scan 11 = p. i ... scan 14 = p. iv.
+roman_offset = 10
+roman_first_scan_page = 11
+roman_last_scan_page = 14
+
+[ocr]
+lang = "eng"
+notes_lang = "eng"
+# Cut each page into body and footnotes from the scan's own text layer.
+layout = "text-layer"
+extra_words = [
+  # French and Latin titles cited in the Preface and notes
+  "Philosophie", "Naturelle", "Traicté", "Bibliothèque", "Alchimiques", "Philosophes", "des", "Anciens", "Essai", "Moyen", "sur", "Artis", "Auriferæ", "Auriferae", "Biblioth",
+  "Abladus", "Acratus", "Acsubofen", "Afflontus", "Africanus", "Agadaimon", "Agadmon", "Agathodaemon", "Agathodaimon", "Alabastron",
+  "Albar", "Alzernad", "Anaxagoras", "Androdamas", "Antiphons", "Antoninus", "Arabian", "Arabic", "Arcanum",
+  "Arisleus", "Aristenes", "Aristeus", "Artis", "Ascanius", "Asem", "Assuberes", "Attamus", "Auriferae", "Babylonians",
+  "Bacsen", "Balgus", "Barcus", "Belus", "Berthelot", "Bibliotheca", "Bocascus", "Bodillus", "Bonellus", "Bonites",
+  "Bonus", "Boritis", "Brodium", "Byzantine", "Cambar", "Carsufle", "Cerus", "Chemica", "Chemicum", "Chrysocorallos",
+  "Chrysopeia", "Chuhul", "Constans", "Corsufle", "Curiosa", "Custos", "Dardaris", "Democritic", "Democritus", "Diomedes",
+  "Dioscorus", "Ebsemich", "Effistus", "Efflucidinus", "Emiganus", "Ethel", "Ethelia", "Ethelias", "Ethelie", "Etsir",
+  "Exercitationes", "Eximenus", "Eximindus", "Exumdrus", "Fihrist", "Florus", "Frictes", "Geber", "Gratarolo", "Gratarolus",
+  "Habib", "Heraclius", "Hermes", "Horfolcos", "Iximidrus", "Ixir", "Jargus", "Kenckel", "Kerkoros", "Kitab",
+  "Kohol", "Kuhul", "Leucippus", "Locusta", "Locustes", "Lucas", "Magnesia", "Mangetus", "Mardeck", "Mardek",
+  "Maria", "Marteck", "Menabdus", "Mercurius", "Minium", "Moses", "Mundus", "Mythraic", "Nicarus", "Nictimerus",
+  "Obsemeganus", "Olympiodorus", "Orfulus", "Orpiment", "Ostanes", "Ouroboros", "Ourobouros", "Pandolfus", "Pandolphus", "Panopolite",
+  "Paracelsus", "Parmenides", "Pelagus", "Petrus", "Philo", "Philosophers", "Philosophorum", "Philotis", "Pibechius", "Pythagoras",
+  "Pythagorical", "Rarson", "Redway", "Rubigo", "Rulandus", "Saginatum", "Salmon", "Socrates", "Stephanus", "Synesius",
+  "Syriac", "Theatrum", "Theophilus", "Tincture", "Tractatus", "Trevisan", "Turba", "Tyrian", "Tyrians", "Waite",
+  "Zenon", "Zimon", "Zosimos", "Zosimus", "alchemical", "alchemically", "alchemists", "alembic", "aludel", "anciently",
+  "answereth", "arcana", "arcanum", "assertest", "athanor", "boritis", "brodiums", "calcination", "calx", "causeth",
+  "citrine", "coadunation", "coction", "coequalling", "coinlike", "cometh", "concording", "congelation", "consanguineous", "continueth",
+  "copperas", "coruscating", "coruscation", "cruciate", "cruciates", "cucurbit", "decoct", "decoction", "decoctions", "decocts",
+  "disjoined", "dost", "doth", "encephalous", "ferment", "fixation", "fluxible", "forasmuch", "forma", "hast",
+  "hath", "hermaphroditic", "humectated", "imbibition", "imbue", "imbued", "imbuing", "incerate", "inceration", "incorporeals",
+  "inspissated", "inspissation", "intelligences", "knowest", "lamina", "magistery", "makest", "maketh", "minera", "minium",
+  "molybdochalchos", "natron", "nummus", "orpiment", "oxyde", "oxydes", "predestinated", "protoxide", "realgar", "recension",
+  "recensions", "rotundum", "rubigo", "saith", "sandarac", "sayest", "scoriae", "seest", "shew", "shewed",
+  "shewn", "similitude", "speakest", "speaketh", "spissitude", "sublimation", "sublime", "sublimed", "sulphureous", "symbolical",
+  "tabula", "takest", "thereof", "tinctures", "tinge", "tinged", "tingeing", "tinges", "uncommunicated", "untranslatable",
+  "verdegris", "vivified", "vivifies", "vivify", "volatiles", "wherefore", "whereof", "wisheth", "worketh",
+]
+
+[clean]
+# Folios are bare numbers (often misread: "io6", "ig8", "aoi"); the running
+# head "The Turba Philosophorum." comes with the folio on the same line.
+running_heads = [
+  '^[\dioIlgsSTa^]{1,4}\s*\.?\s*$',
+  '^(\S{0,5}|\[\[D\d{4}\]\])\s*[^\w\s]{0,3}\s*T\S{0,3}\s+Tu\S{1,4}\s+Ph\S{6,14}\s*[.,]?\s*(\S{0,5}|\[\[D\d{4}\]\])\s*$',
+  '^(i{1,3}|iv)[.,]?\s+Preface[.,]?$', '^Preface[.,]?\s+(i{1,3}|iv)[.,]?$',
+]
+# The printer's signature letter at the foot of a gathering's first page ("B", "C 2").
+signature_re = '^[A-Z]{1,2}\s?2?\.?$'
+# Headings that stand on their own line: the Dicta, and the Epistle's italic title.
+display = ['^The\s+[A-Za-z\-\[\] 0-9]{3,30}\s*Dict\w{1,3}\s*\.?\s*\S?$']
+
+[structure]
+# Left out: Cornell's bookplate and blanks (1-6), half-title (7), title page (9),
+# blanks (8, 10), the blank after p. 207 (222), the Index (pp. 209-211, scans
+# 223-225: its page numbers are the 1896 pagination) and the end blanks.
+first_scan_page = 11
+last_scan_page = 221
+# Waite marks the notes * † ‡ § afresh on each page.
+note_marks_in_order = true
+
+[[structure.heading]]
+page = "i"
+match = '^PREFACE\.?$'
+title = "Preface"
+
+[[structure.heading]]
+page = 1
+match = '^(T\w{1,2}\s+)?Tur?\w{1,3}\b'
+absorb = 2
+title = "The Turba Philosophorum"
+
+[[structure.heading]]
+page = 1
+match = '^The\s+Epistle\s+of'
+level = 2
+title = "The Epistle of Arisleus, prefixed to the Words of the Sages, concerning the purport of this Book, for the Benefit of Posterity, and the same being as here follows"
+
+# Each Dictum heading, on whatever page it falls; titles are taken in order
+# from `sequence` (OCR garbles the ordinals).
+[[structure.heading]]
+match = '^The\s+[A-Za-z\- ]{0,24}\s*Dict\w{1,3}\s*[.,]?\s*\S?$'
+level = 2
+sequence = [
+  "The First Dictum", "The Second Dictum", "The Third Dictum", "The Fourth Dictum", "The Fifth Dictum",
+  "The Sixth Dictum", "The Seventh Dictum", "The Eighth Dictum", "The Ninth Dictum", "The Tenth Dictum",
+  "The Eleventh Dictum", "The Twelfth Dictum", "The Thirteenth Dictum", "The Fourteenth Dictum",
+  "The Fifteenth Dictum", "The Sixteenth Dictum", "The Seventeenth Dictum", "The Eighteenth Dictum",
+  "The Nineteenth Dictum", "The Twentieth Dictum", "The Twenty-first Dictum", "The Twenty-Second Dictum",
+  "The Twenty-third Dictum", "The Twenty-fourth Dictum", "The Twenty-fifth Dictum", "The Twenty-Sixth Dictum",
+  "The Twenty-Seventh Dictum", "The Twenty-eighth Dictum", "The Twenty-Ninth Dictum", "The Thirtieth Dictum",
+  "The Thirty-First Dictum", "The Thirty-Second Dictum", "The Thirty-Third Dictum", "The Thirty-Fourth Dictum",
+  "The Thirty-Fifth Dictum", "The Thirty-Sixth Dictum", "The Thirty-Seventh Dictum", "The Thirty-Eighth Dictum",
+  "The Thirty-Ninth Dictum", "The Fortieth Dictum", "The Forty-First Dictum", "The Forty-Second Dictum",
+  "The Forty-Third Dictum", "The Forty-Fourth Dictum", "The Forty-Fifth Dictum", "The Forty-Sixth Dictum",
+  "The Forty-Seventh Dictum", "The Forty-Eighth Dictum", "The Forty-Ninth Dictum", "The Fiftieth Dictum",
+  "The Fifty-First Dictum", "The Fifty-Second Dictum", "The Fifty-Third Dictum", "The Fifty-Fourth Dictum",
+  "The Fifty-Fifth Dictum", "The Fifty-Sixth Dictum", "The Fifty-Seventh Dictum", "The Fifty-Eighth Dictum",
+  "The Fifty-Ninth Dictum", "The Sixtieth Dictum", "The Sixty-First Dictum", "The Sixty-Second Dictum",
+  "The Sixty-Third Dictum", "The Sixty-Fourth Dictum", "The Sixty-Fifth Dictum", "The Sixty-Sixth Dictum",
+  "The Sixty-Seventh Dictum", "The Sixty-Eighth Dictum", "The Sixty-Ninth Dictum", "The Seventieth Dictum",
+  "The Seventy-First Dictum", "The Seventy-Second Dictum",
+]

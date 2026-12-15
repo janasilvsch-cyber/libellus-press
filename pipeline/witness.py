@@ -153,6 +153,14 @@ def splice(mtok: str, wtok: str) -> str:
     return mtok.replace(c, core(wtok) or c, 1)
 
 
+def small_caps(new: str, ours: str) -> str:
+    """A name set in small capitals ("PyrHacoras") that the witness reads in
+    full capitals ("PYTHAGORAS") is written with a capital and lower case."""
+    if re.search(r"[a-z]", ours):
+        return re.sub(r"\b[A-Z]{2,}\b", lambda m: m.group().capitalize(), new)
+    return new
+
+
 def process_chapter(body: str, wit: str, words: set[str]):
     """Return (new body, changes, dispute proposals, word-vs-word differences)."""
     spans = [(m.start(), m.end(), m.group()) for m in re.finditer(r"\S+", body)]
@@ -175,8 +183,8 @@ def process_chapter(body: str, wit: str, words: set[str]):
         if disp:
             proposals[disp[0][2:-2]] = " ".join(theirs) if len(theirs) <= 6 else ""
             continue
-        if any(mtoks[i].startswith("[p.") or mtoks[i].endswith("]") for i in ours):
-            continue  # don't edit across a page marker
+        if any(mtoks[i].startswith("[p.") or mtoks[i].endswith("]") or "^[" in mtoks[i] for i in ours):
+            continue  # don't edit across a page marker or into a note's opening
         bad = [i for i in ours if is_bad(mtoks[i], words) and "—" not in mtoks[i]]
         if len(ours) == len(theirs) and len(ours) > 3:
             # A longer stretch with several differences: pair the words one to
@@ -185,7 +193,7 @@ def process_chapter(body: str, wit: str, words: set[str]):
                 if i in bad and is_word(w.strip(QUOTES), words) and core(w) and looks_like(core(mtoks[i]), core(w)) \
                         and not same_but_style(mtoks[i], w):
                     s, e = spans[i][0], spans[i][1]
-                    edits.append((s, e, splice(mtoks[i], w), "witness:dictionary", body[s:e]))
+                    edits.append((s, e, small_caps(splice(mtoks[i], w), body[s:e]), "witness:dictionary", body[s:e]))
             continue
         if len(ours) > 3 or len(theirs) > 3:
             continue  # long differences are alignment noise or real omissions: leave for Jack
@@ -216,7 +224,9 @@ def process_chapter(body: str, wit: str, words: set[str]):
             trail = re.search(r"[^A-Za-z0-9]*$", mtoks[ours[-1]]).group()
             new = [lead + " ".join(core(t) for t in theirs) + trail]
         s, e = spans[ours[0]][0], spans[ours[-1]][1]
-        after = " ".join(new)
+        after = small_caps(" ".join(new), body[s:e])
+        if sum(ch in ".,;:!?" for ch in after) < sum(ch in ".,;:!?" for ch in body[s:e]):
+            continue  # the witness would drop our punctuation: leave it for Jack
         if after != body[s:e]:
             edits.append((s, e, after, "witness:dictionary", body[s:e]))
     out = body

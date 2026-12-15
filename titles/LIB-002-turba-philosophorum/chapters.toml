@@ -1,0 +1,20 @@
+# One entry per chapter. status and signed_off mirror the Chapters database in Notion.
+# signed_off is set only after Jack signs the chapter off there.
+
+[[chapter]]
+order = 1
+number = ""
+title = "Preface"
+first_page = "i"
+last_page = "iv"
+status = "Processing"
+signed_off = ""
+
+[[chapter]]
+order = 2
+number = ""
+title = "The Turba Philosophorum"
+first_page = "1"
+last_page = "207"
+status = "Processing"
+signed_off = ""
