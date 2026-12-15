@@ -13,8 +13,20 @@ What it does:
   * turns "CHAPTER I" + a short title line into "# I · Title"
   * writes chapters.toml: one entry per chapter with its source pages
 
-Footnotes, verse and tables are not handled yet (the Kybalion test text has
-none worth the effort); they are the next things to add.
+Footnotes (pages cleaned with a @@NOTES@@ section, see ocr.py layout mode):
+  * each note's mark in the text (* † ‡ §, often read as + or t) is replaced
+    by the note itself as a Pandoc inline note ^[...], logged with rule
+    structure:footnote. Notes stay on their page, so sync.py finds them.
+  * a note continued on the next page is joined to its note, with an
+    [np. N] marker where the scan's page N begins.
+  * a note whose mark can't be found is listed in work/unplaced-notes.md
+    and left out of master.md until it is placed by hand (logged).
+
+Headings: title.toml can list them ([[structure.heading]]: page, match,
+level, title) for books whose divisions are not "CHAPTER I", and
+part_re turns e.g. "PART IV." into a level-2 heading "## Part IV".
+
+Verse and tables are not handled yet.
 """
 from __future__ import annotations
 
@@ -26,7 +38,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from collate import load_words  # noqa: E402
-from common import DISPUTE_RE, PAGE_RE, ChangeLog, load_title, read_disputes, write_disputes  # noqa: E402
+from common import DISPUTE_RE, PAGE_RE, from_roman, ChangeLog, load_title, read_disputes, write_disputes  # noqa: E402
 
 SMALL = set("a an and as at but by for in nor of on or the to with".split())
 
@@ -54,6 +66,43 @@ def title_case(s: str) -> str:
 
 
 END_PUNCT = re.compile(r"[.!?:”\"’')\]]$")
+NOTES_SEP = "@@NOTES@@"
+NOTE_MARK = re.compile(r"^\s*(\*|†|‡|§|‖|¶|\+|\|\||[tf}{$](?=\s?[A-Z“‘\"(\[]))\s?")
+# The same marks in the running text. * and † (read + or }) can sit anywhere
+# after a word; t, f and ‡ misreadings only count right after punctuation.
+REF_RE = {
+    # (not the "* * * *" that marks an omission)
+    "*": re.compile(r"(?<![*\s])\s?\*(?!\s?\*)(?<!\*\s\*)|(?<=[\s—])\*(?=\s|$)(?!\s\*)(?<!\*\s\*)"),
+    "†": re.compile(r"(?<=[\w.,;:!?’”\")\]])\s?[+†}]|(?<=[.,;:!?’”\")\]])[tf]\b"),
+    "‡": re.compile(r"(?<=[\w.,;:!?’”\")\]])\s?[‡}{$]|(?<=[.,;:!?’”\")\]])[tf]\b"),
+    "§": re.compile(r"(?<=[\w.,;:!?’”\")\]])\s?§"),
+    "‖": re.compile(r"(?<=[\w.,;:!?’”\")\]])\s?(?:‖|\|\|)"),
+    "¶": re.compile(r"(?<=[\w.,;:!?’”\")\]])\s?¶"),
+}
+MARK_CLASS = {"*": "*", "†": "†", "+": "†", "‡": "‡", "§": "§", "‖": "‖", "||": "‖", "¶": "¶",
+              "t": "†", "f": "†", "}": "†", "{": "‡", "$": "‡"}
+
+
+def note_inline(text: str) -> str:
+    """A note as Pandoc inline-note text: unbalanced brackets escaped."""
+    depth = 0
+    out = []
+    for ch in text:
+        if ch == "[":
+            depth += 1
+        elif ch == "]":
+            if depth == 0:
+                out.append("\\]")
+                continue
+            depth -= 1
+        out.append(ch)
+    s = "".join(out)
+    if depth:  # an opening bracket never closed: escape them all
+        s = s.replace("\\]", "]").replace("[", "\\[").replace("]", "\\]")
+        s = re.sub(r"\\\[\\\[(D\d{4,})\\\]\\\]", r"[[\1]]", s)
+        s = re.sub(r"\\\[np\. ([^\\\]]+)\\\]", r"[np. \1]", s)
+    return s
+
 
 
 def main() -> None:
@@ -67,6 +116,22 @@ def main() -> None:
         sys.exit(f"{t.master} exists; it is the source of truth. Use --force only to rebuild a test title.")
     scfg = t.cfg.get("structure", {})
     chap_re = re.compile(scfg.get("chapter_re", r"^CHAPTER [IVXLC]+\.?$"))
+    head_cfg = scfg.get("heading", [])
+    part_re = re.compile(scfg["part_re"]) if scfg.get("part_re") else None
+
+    def is_heading(para: str, page) -> dict | None:
+        """A configured heading (or a Part heading) that this paragraph is."""
+        bare = DISPUTE_RE.sub("", PAGE_RE.sub("", para)).strip()
+        for h in head_cfg:
+            if str(h.get("page", page)) == str(page) and re.match(h["match"], bare):
+                return h
+        if part_re:
+            m = part_re.match(bare)
+            if m:
+                num = m.group(1).upper().replace("L", "I").replace("1", "I")
+                ok = re.fullmatch(r"X{0,3}(IX|IV|V?I{0,3})", num) and num
+                return {"level": 2, "title": f"Part {num}" if ok else "Part", "part": not ok}
+        return None
     first_page = scfg.get("first_scan_page", 1)
     words = load_words(t.cfg.get("ocr", {}).get("extra_words", []))
     log = ChangeLog(t)
@@ -74,17 +139,67 @@ def main() -> None:
     dmap = {d["id"]: d for d in disputes}
 
     paras: list[str] = []  # each item is a paragraph; markers live inline
+    notes: dict[str, str] = {}  # placeholder id -> note text
+    last_note: str | None = None
+    unplaced: list[str] = []
     for p in sorted((t.work / "clean").glob("p*.txt")):
         idx = int(p.stem[1:])
-        if idx < first_page:
+        if idx < first_page or not t.in_text(idx):
             continue
         page = t.source_page(idx)
         marker = f"[p. {page}]"
-        page_paras = [s for s in p.read_text(encoding="utf-8").split("\n\n") if s.strip()]
+        text = p.read_text(encoding="utf-8")
+        body_txt, _, notes_txt = text.partition(f"\n{NOTES_SEP}\n")
+        page_paras = [s for s in body_txt.split("\n\n") if s.strip()]
+        page_notes = [s.strip() for s in notes_txt.split("\n\n") if s.strip()]
+        # Footnotes: put each note in place of its mark (as a placeholder for now).
+        pos = (0, 0)  # (paragraph, offset) of the last mark found on this page
+        for k, note in enumerate(page_notes):
+            dm = re.match(r"^\[\[(D\d{4})\]\]\s*", note)
+            if dm and dm.group(1) in dmap:  # the note's mark itself is a disputed reading
+                d = dmap[dm.group(1)]
+                rm = next((NOTE_MARK.match(r) for r in (d["A"], d["B"]) if NOTE_MARK.match(r or "")), None)
+                rest = [r.strip() for r in (d["A"], d["B"]) if r.strip() != rm.group().strip()] if rm else []
+                if rm and all(len(r) <= 1 and not r.isalpha() for r in rest):
+                    d.update(status="resolved", resolution=f"(footnote mark {rm.group(1)})")
+                    log.add("structure", page, "structure:footnote-mark", dm.group(), rm.group(1))
+                    note = rm.group(1) + " " + note[dm.end():]
+            m = NOTE_MARK.match(note)
+            if not m:
+                if last_note and k == 0:  # a note carried over from the page before
+                    notes[last_note] += f" [np. {page}] " + note
+                    log.add("structure", page, "structure:footnote-continued", "", note[:60])
+                elif last_note and k > 0:  # a further paragraph of the note above
+                    notes[last_note] += " " + note
+                else:
+                    unplaced.append(f"| {page} | (no mark) | {note} |")
+                continue
+            cls = MARK_CLASS.get(m.group(1), "*")
+            body_note = note[m.end():].strip()
+            found = None
+            for pi in range(pos[0], len(page_paras)):
+                start = pos[1] if pi == pos[0] else 0
+                mm = REF_RE[cls].search(page_paras[pi], start)
+                if mm:
+                    found = (pi, mm)
+                    break
+            if not found:
+                unplaced.append(f"| {page} | {m.group(1)} | {note} |")
+                last_note = None
+                continue
+            pi, mm = found
+            nid = f"N{len(notes) + 1:04d}"
+            notes[nid] = body_note
+            last_note = nid
+            ph = f"⟦{nid}⟧"
+            para = page_paras[pi]
+            page_paras[pi] = para[: mm.start()] + ph + para[mm.end():]
+            pos = (pi, mm.start() + len(ph))
+            log.add("structure", page, "structure:footnote", mm.group(), f"^[{body_note[:50]}…]")
         if not page_paras:
             continue
         head = page_paras[0].strip()
-        if paras and not chap_re.match(head):
+        if paras and not chap_re.match(head) and not is_heading(head, page):
             prev = paras[-1]
             m = re.search(r"(\w+)-$", prev)
             if m:
@@ -104,6 +219,12 @@ def main() -> None:
                 continue
         page_paras[0] = marker + " " + head
         paras += page_paras
+    paras = [re.sub(r"⟦(N\d{4})⟧", lambda m: "^[" + note_inline(notes[m.group(1)]) + "]", p) for p in paras]
+    unplaced_path = t.work / "unplaced-notes.md"
+    unplaced_path.write_text("# Notes whose mark was not found\n\n| page | mark | note |\n| --- | --- | --- |\n"
+                             + "\n".join(unplaced) + "\n", encoding="utf-8")
+    if unplaced:
+        print(f"{len(unplaced)} notes not placed: see {unplaced_path}")
 
     # Headings and chapter table.
     out: list[str] = []
@@ -111,12 +232,56 @@ def main() -> None:
     i = 0
     current_page = None
     pending = ""
+    last_chapter_at = 0
     while i < len(paras):
         para = paras[i]
         pages_here = PAGE_RE.findall(para)
         bare = PAGE_RE.sub("", para).strip()
         head_ids = DISPUTE_RE.findall(bare)
-        if chap_re.match(DISPUTE_RE.sub("X", bare)):
+        here = pages_here[0] if pages_here else current_page
+        h = is_heading(para, here) if (head_cfg or part_re) else None
+        if h and h.get("part"):
+            # A Part whose numeral OCR lost: number it from the one before.
+            prev = [x for x in out[last_chapter_at:] if x.startswith("## Part ")]
+            n_part = (from_roman(prev[-1][8:]) if prev else 0) + 1
+            h = {"level": 2, "title": f"Part {roman(n_part)}"}
+        if h:
+            swallowed = [bare]
+            for _ in range(h.get("absorb", 0)):  # heading set over several lines
+                if i + 1 < len(paras):
+                    nxt = PAGE_RE.sub("", paras[i + 1]).strip()
+                    # OCR can run the last heading line into the body: take only
+                    # the heading's own sentence and leave the body text in place.
+                    m = re.match(r"^(.{1,100}?\.)\s+(\S.{40,})$", nxt, re.S) if len(nxt) > 120 else None
+                    if m:
+                        pages_here += PAGE_RE.findall(paras[i + 1])
+                        swallowed.append(m.group(1))
+                        paras[i + 1] = m.group(2)
+                        break
+                    i += 1
+                    pages_here += PAGE_RE.findall(paras[i])
+                    swallowed.append(nxt)
+            before = " / ".join(swallowed)
+            for did in DISPUTE_RE.findall(before):  # a misread heading no longer matters
+                if did in dmap:
+                    dmap[did].update(status="resolved", resolution=f"(heading set as “{h['title']}”)")
+            if before != h["title"]:
+                log.add("structure", here, "structure:heading", before, h["title"])
+            if h.get("level", 1) == 1:
+                if chapters:
+                    chapters[-1]["last_page"] = str(current_page)
+                chapters.append({"order": len(chapters) + 1, "number": h.get("number", ""), "title": h["title"],
+                                 "first_page": str(here)})
+                out.append(f"# {h['title']}")
+                last_chapter_at = len(out)
+            else:
+                out.append(f"{'#' * h['level']} {h['title']}")
+            if pages_here:
+                pending = f"[p. {pages_here[0]}] "
+                current_page = pages_here[-1]
+            i += 1
+            continue
+        if not head_cfg and chap_re.match(DISPUTE_RE.sub("X", bare)):
             num = re.sub(r"(?i)^chapter\s+", "", bare).rstrip(".")
             title_txt = ""
             if scfg.get("renumber"):

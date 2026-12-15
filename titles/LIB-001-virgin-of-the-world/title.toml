@@ -1,0 +1,130 @@
+# LIB-001: The Virgin of the World of Hermes Mercurius Trismegistus, tr. Anna Kingsford
+# and Edward Maitland (London: George Redway, 1885). Rights card approved by Jack 2026-11-30.
+code = "LIB-001"
+test_title = false
+
+[meta]
+short_title = "The Virgin of the World"
+copy_text_year = "1885"
+author = "Hermes Mercurius Trismegistus"
+translator = "Anna Kingsford and Edward Maitland"
+# The divisions are separate works and essays, not numbered chapters.
+chapter_label = ""
+
+[source]
+# The scan is not committed (size). Internet Archive item
+# 1885-kingsford-maitland-virgin-of-the-world (Google's scan of a University of
+# California copy, 195 pages). Copy in the project files: scans/LIB-001/.
+scan = "~/Libellus Publishing/scans/LIB-001/virgin-of-the-world-1885.pdf"
+page_offset = 37
+# Front matter is paged in roman: scan 6 = p. i ... scan 35 = p. xxx.
+roman_offset = 5
+roman_first_scan_page = 6
+roman_last_scan_page = 35
+
+[ocr]
+lang = "eng"
+# The notes quote the Greek text (polytonic): OCR them with Greek as well.
+notes_lang = "eng+grc"
+# Cut each page into body and footnotes from the scan's own text layer, and
+# leave out the "Digitized by Google" mark (not part of the 1885 book).
+layout = "text-layer"
+extra_words = ["Hermes", "Trismegistus", "Trismegistos", "Mercurius", "Hermetic", "Hermetists", "Kosmos", "Kosmic",
+  "Asclepios", "Tatios", "Tat", "Ammon", "Horos", "Isis", "Osiris", "Kneph", "Momos", "Hephaistos", "Imouthes",
+  "Kingsford", "Maitland", "Menard", "Patrizzi", "Canter", "Stobaeus", "Stobæus", "Lactantius", "Apuleius",
+  "Pymander", "Poemandres", "Fryar", "Redway", "Persephone", "Demeter", "Kore", "Hades", "Zeus", "Kronos",
+  "Ares", "Aphrodite", "Phoebus", "Artemis", "Kytheraea", "Olympos", "Synesios", "Fabricius", "Heeren", "Suidas",
+  "Cyril", "Plumptre", "Plumtre", "Ficinus", "Marsilius", "Hermas", "Philo", "Iamblichus", "Porphyry", "Proclus",
+  "Plotinus", "Pythagoras", "Thoth", "Anubis", "Apollo", "Pan", "Eros", "Logos", "Nous", "Gnosis", "Gnostic",
+  "Kabbalah", "Kabbalistic", "Kabbalists", "Theosophy", "Theosophical", "Alexandrian", "Neoplatonic",
+  "Neoplatonists", "Hindoo", "Hindostan", "Puranas", "Vedas", "Yadavas", "Menes", "Hierophant", "Hierophants",
+  "Eleusinian", "Eleusis", "Dionysos", "Bacchus", "Iacchos", "Hermaic", "Daemon", "Daemons", "Demiurgos",
+  "Demiurge", "Pleroma", "Aeon", "Aeons", "Æons", "Anima", "Mundi", "Sophia", "Pistis", "Valentinus",
+  "Hephaistobulus", "Imouthe", "Ophites", "Hermetica", "Psyche", "Cupid", "Venus", "Ceres", "Proserpine",
+  "Diana", "Minerva", "Pallas", "Athena", "Jupiter", "Saturn", "Mercury", "Mars", "Selene", "Helios",
+  # archaic forms the translation uses, so no witness "corrects" them
+  "hast", "dost", "canst", "couldst", "wouldst", "shouldst", "mayst", "mightst", "knowest", "woful", "wast",
+  "wert", "hadst", "didst", "seest", "sayest", "goeth", "cometh", "maketh", "conformable", "shew", "shewn",
+  "shewed", "shewing", "develope", "developes", "developed", "aërial", "Ménard", "Synésios", "Phœbus", "Stobæus", "Kytheræa"]
+
+[clean]
+# Folios are "( 12 )" or "( xiv. )" in round brackets, often misread.
+running_heads = ['^[\[({_|]?\s*_?\s*[\dxivlcnu]{1,8}\.?\s*[\])}|]?\s*$']
+
+[structure]
+# Scan 3 is the publisher's Note. Left out: title page and frontispiece (1-2),
+# imprint and blank (4-5), the half-titles, blanks and full-page plates before
+# each work (36-37, 78-81, 134-137, 152-155), and the Redway advertisements
+# after p. 154 (192-195). Engravings inside the text are not transcribed.
+first_scan_page = 3
+last_scan_page = 191
+skip_scan_pages = [4, 5, 36, 37, 78, 79, 80, 81, 134, 135, 136, 137, 152, 153, 154, 155]
+# "PART IV." starts a level-2 heading; Parts are renumbered in order within
+# each work when OCR garbles the numeral.
+part_re = '^-?PART\s*([IVXLl1]{0,6})\.?\s*$'
+
+# Each essay and work is a "chapter" (one review PDF each). Titles are set as
+# printed on the work's first page; headings set over several lines are
+# joined (absorb = number of following lines).
+[[structure.heading]]
+page = "pre3"
+match = '^NOTE\.?$'
+title = "Note"
+
+[[structure.heading]]
+page = "i"
+match = '^The Hermetic Books'
+title = "The Hermetic Books"
+
+[[structure.heading]]
+page = "ix"
+match = '^The Hermetic System'
+absorb = 2
+title = "The Hermetic System and the Significance of Its Present Revival"
+
+[[structure.heading]]
+page = "xix"
+match = '^An Introduction'
+absorb = 2
+title = "An Introduction to The Virgin of the World"
+
+[[structure.heading]]
+page = 1
+match = '^THE VIRGIN OF THE WORLD'
+title = "The Virgin of the World"
+
+[[structure.heading]]
+page = 1
+match = '^I\.$'
+level = 2
+title = "Part I"
+
+[[structure.heading]]
+page = 45
+match = '^(A\s+)?TREATISE ON INITIATIONS'
+absorb = 2
+title = "A Treatise on Initiations; or, Asclepios"
+
+[[structure.heading]]
+page = 101
+match = '^THE$'
+absorb = 1
+title = "The Definitions of Asclepios"
+
+[[structure.heading]]
+page = 119
+match = '^FRAGMENTS OF THE BOOK'
+absorb = 2
+title = "Fragments of the Book of Hermes to His Son Tatios"
+
+[[structure.heading]]
+page = 141
+match = '^FRAGMENTS of the WRITINGS'
+absorb = 1
+title = "Fragments of the Writings of Hermes to Ammon"
+
+[[structure.heading]]
+page = 149
+match = '^VARIOUS$'
+absorb = 1
+title = "Various Hermetic Fragments"
