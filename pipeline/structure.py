@@ -19,11 +19,15 @@ Footnotes (pages cleaned with a @@NOTES@@ section, see ocr.py layout mode):
     structure:footnote. Notes stay on their page, so sync.py finds them.
   * a note continued on the next page is joined to its note, with an
     [np. N] marker where the scan's page N begins.
+  * with [structure] note_marks_in_order = true (notes marked * † ‡ § ‖ ¶
+    afresh on each page), a note's mark is known from its place on the page, so
+    a mark OCR misread (a quote, a bullet, "t" stuck to the word) still finds it.
   * a note whose mark can't be found is listed in work/unplaced-notes.md
     and left out of master.md until it is placed by hand (logged).
 
 Headings: title.toml can list them ([[structure.heading]]: page, match,
-level, title) for books whose divisions are not "CHAPTER I", and
+level, title, or sequence for a recurring heading such as "The Fifth Dictum",
+whose titles are used in order) for books whose divisions are not "CHAPTER I", and
 part_re turns e.g. "PART IV." into a level-2 heading "## Part IV".
 
 Verse and tables are not handled yet.
@@ -31,6 +35,7 @@ Verse and tables are not handled yet.
 from __future__ import annotations
 
 import argparse
+import difflib
 import re
 import sys
 import tomllib
@@ -83,6 +88,48 @@ MARK_CLASS = {"*": "*", "†": "†", "+": "†", "‡": "‡", "§": "§", "‖
               "t": "†", "f": "†", "}": "†", "{": "‡", "$": "‡"}
 
 
+ORDER = ["*", "†", "‡", "§", "‖", "¶"]
+AMBIG_MARK = re.compile(r"^\s*([“”\"•~■^]|‘‘|''|’’)\s?")
+# A note mark OCR has run into the word before it: "coppert", "water}".
+LOOSE_REF = re.compile(r"(?<![\w’'])([A-Za-z]{2,})([tf}{$+|§*])(?=[\s.,;:!?)\]’”—]|$)")
+
+
+def find_ref(page_paras: list[str], pos: tuple[int, int], cls: str, words: set[str] | None):
+    """The next mark of class `cls` in the page's text after `pos`. With `words`,
+    a mark misread as a letter stuck to its word ("coppert") counts too, when the
+    word without it is a word and the word with it is not."""
+    for pi in range(pos[0], len(page_paras)):
+        start = pos[1] if pi == pos[0] else 0
+        mm = REF_RE[cls].search(page_paras[pi], start)
+        if words is not None:
+            for lm in LOOSE_REF.finditer(page_paras[pi], start):
+                if mm and lm.start(2) >= mm.start():
+                    break
+                stem, tail = lm.group(1), lm.group(2)
+                if tail in "*§" and tail != cls:
+                    continue  # a mark of another note, read right
+                if stem.lower() in words and (stem + tail).lower() not in words:
+                    return pi, _Span(lm.start(2), lm.end(2), tail)
+        if mm:
+            return pi, mm
+    return None
+
+
+class _Span:
+    """A match-like object for a mark found by LOOSE_REF."""
+    def __init__(self, a: int, b: int, text: str):
+        self._a, self._b, self._t = a, b, text
+
+    def start(self) -> int:
+        return self._a
+
+    def end(self) -> int:
+        return self._b
+
+    def group(self) -> str:
+        return self._t
+
+
 def note_inline(text: str) -> str:
     """A note as Pandoc inline-note text: unbalanced brackets escaped."""
     depth = 0
@@ -105,6 +152,27 @@ def note_inline(text: str) -> str:
 
 
 
+def heading_notes(s: str) -> tuple[str, str]:
+    """Split the Pandoc inline notes ^[...] off the end of a heading line."""
+    notes = ""
+    while s.endswith("]"):
+        depth, j = 0, len(s) - 1
+        while j >= 0:
+            if s[j] == "]" and (j == 0 or s[j - 1] != "\\"):
+                depth += 1
+            elif s[j] == "[" and (j == 0 or s[j - 1] != "\\"):
+                depth -= 1
+                if depth == 0:
+                    break
+            j -= 1
+        if j > 0 and s[j - 1] == "^":
+            notes = s[j - 1:] + notes
+            s = s[: j - 1].rstrip()
+        else:
+            break
+    return s, notes
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("title")
@@ -122,8 +190,21 @@ def main() -> None:
     def is_heading(para: str, page) -> dict | None:
         """A configured heading (or a Part heading) that this paragraph is."""
         bare = DISPUTE_RE.sub("", PAGE_RE.sub("", para)).strip()
+        bare, _ = heading_notes(bare)
         for h in head_cfg:
             if str(h.get("page", page)) == str(page) and re.match(h["match"], bare):
+                if h.get("sequence"):
+                    # A heading that recurs (e.g. "The Fifth Dictum"): the title is the
+                    # entry of `sequence` the OCR reads most like, or else the next
+                    # one in order (OCR garbles the ordinals).
+                    seq = h["sequence"]
+                    nxt = seq_used.get(id(h), 0)
+                    plain = re.sub(r"[^A-Za-z]+", " ", bare).strip().lower()
+                    best = max(range(len(seq)), key=lambda k: difflib.SequenceMatcher(None, plain, seq[k].lower().replace("-", " ")).ratio())
+                    ratio = difflib.SequenceMatcher(None, plain, seq[best].lower().replace("-", " ")).ratio()
+                    k = best if ratio >= 0.9 and best >= nxt else nxt
+                    title = seq[k] if k < len(seq) else f"{seq[-1]} (+{k})"
+                    return {**h, "title": title, "_seq": id(h), "_k": k}
                 return h
         if part_re:
             m = part_re.match(bare)
@@ -132,7 +213,9 @@ def main() -> None:
                 ok = re.fullmatch(r"X{0,3}(IX|IV|V?I{0,3})", num) and num
                 return {"level": 2, "title": f"Part {num}" if ok else "Part", "part": not ok}
         return None
+    seq_used: dict[int, int] = {}  # sequence heading -> how many of its titles are used
     first_page = scfg.get("first_scan_page", 1)
+    in_order = bool(scfg.get("note_marks_in_order"))
     words = load_words(t.cfg.get("ocr", {}).get("extra_words", []))
     log = ChangeLog(t)
     disputes = read_disputes(t)
@@ -153,7 +236,22 @@ def main() -> None:
         page_paras = [s for s in body_txt.split("\n\n") if s.strip()]
         page_notes = [s.strip() for s in notes_txt.split("\n\n") if s.strip()]
         # Footnotes: put each note in place of its mark (as a placeholder for now).
+        if in_order and page_notes:
+            # A note mark OCR read as part of a disputed word ("Acsubofen*"):
+            # take it out of the readings and put it after the word.
+            def unmark(mm: re.Match) -> str:
+                d = dmap.get(mm.group(1))
+                if not d or d.get("status") != "open":
+                    return mm.group(0)
+                ends = {r.rstrip()[-1:] for r in (d["A"], d["B"]) if r.strip()}
+                if len(ends) == 1 and (mark := ends.pop()) in "*†‡§+}{$":
+                    d["A"], d["B"] = d["A"].rstrip()[:-1].rstrip(), d["B"].rstrip()[:-1].rstrip()
+                    log.add("structure", page, "structure:footnote-mark", f"{mm.group(1)} …{mark}", mark)
+                    return mm.group(0) + mark
+                return mm.group(0)
+            page_paras = [re.sub(r"\[\[(D\d{4})\]\]", unmark, pp) for pp in page_paras]
         pos = (0, 0)  # (paragraph, offset) of the last mark found on this page
+        ordinal = 0  # how many notes have started on this page
         for k, note in enumerate(page_notes):
             dm = re.match(r"^\[\[(D\d{4})\]\]\s*", note)
             if dm and dm.group(1) in dmap:  # the note's mark itself is a disputed reading
@@ -165,6 +263,27 @@ def main() -> None:
                     log.add("structure", page, "structure:footnote-mark", dm.group(), rm.group(1))
                     note = rm.group(1) + " " + note[dm.end():]
             m = NOTE_MARK.match(note)
+            ambiguous = None
+            if not m and in_order:
+                ambiguous = AMBIG_MARK.match(note)  # "*" read as a quote or bullet, or a continuation
+                if not ambiguous and k == 0 and last_note and re.search(r"[.!?”\"’)]\s*$", notes[last_note]):
+                    # The note before ended a sentence, and this one opens with a
+                    # disputed word or a stray letter (its mark misread): a new note,
+                    # if its mark can be found in the text.
+                    ambiguous = re.match(r"^(?=\[\[D\d{4}\]\])()|^([TI1l]|44)\s(?=[A-Z])", note)
+            if ambiguous:
+                cls = ORDER[min(ordinal, len(ORDER) - 1)]
+                found = find_ref(page_paras, pos, cls, words)
+                if found:
+                    m = ambiguous
+                    dm2 = re.match(r"^\[\[(D\d{4})\]\]\s*", note)
+                    d2 = dmap.get(dm2.group(1)) if dm2 else None
+                    if d2 and not any(re.search(r"[A-Za-z]{2}", r or "") for r in (d2["A"], d2["B"])):
+                        # the disputed "word" is only the misread mark itself
+                        d2.update(status="resolved", resolution=f"(footnote mark {cls})")
+                        note = note[dm2.end():]
+                        m = re.match(r"^()", note)
+                    log.add("structure", page, "structure:footnote-mark", ambiguous.group(1) or (dm2.group().strip() if dm2 else ""), cls)
             if not m:
                 if last_note and k == 0:  # a note carried over from the page before
                     notes[last_note] += f" [np. {page}] " + note
@@ -174,15 +293,13 @@ def main() -> None:
                 else:
                     unplaced.append(f"| {page} | (no mark) | {note} |")
                 continue
-            cls = MARK_CLASS.get(m.group(1), "*")
+            if in_order:  # the book numbers its notes * † ‡ § ‖ ¶ afresh on each page
+                cls = ORDER[min(ordinal, len(ORDER) - 1)]
+                ordinal += 1
+            else:
+                cls = MARK_CLASS.get(m.group(1), "*")
             body_note = note[m.end():].strip()
-            found = None
-            for pi in range(pos[0], len(page_paras)):
-                start = pos[1] if pi == pos[0] else 0
-                mm = REF_RE[cls].search(page_paras[pi], start)
-                if mm:
-                    found = (pi, mm)
-                    break
+            found = find_ref(page_paras, pos, cls, words if in_order else None)
             if not found:
                 unplaced.append(f"| {page} | {m.group(1)} | {note} |")
                 last_note = None
@@ -245,6 +362,8 @@ def main() -> None:
             prev = [x for x in out[last_chapter_at:] if x.startswith("## Part ")]
             n_part = (from_roman(prev[-1][8:]) if prev else 0) + 1
             h = {"level": 2, "title": f"Part {roman(n_part)}"}
+        if h and h.get("_seq"):
+            seq_used[h["_seq"]] = h["_k"] + 1
         if h:
             swallowed = [bare]
             for _ in range(h.get("absorb", 0)):  # heading set over several lines
@@ -267,15 +386,16 @@ def main() -> None:
                     dmap[did].update(status="resolved", resolution=f"(heading set as “{h['title']}”)")
             if before != h["title"]:
                 log.add("structure", here, "structure:heading", before, h["title"])
+            _, hnotes = heading_notes(PAGE_RE.sub("", para).strip())  # a note on the heading stays on it
             if h.get("level", 1) == 1:
                 if chapters:
                     chapters[-1]["last_page"] = str(current_page)
                 chapters.append({"order": len(chapters) + 1, "number": h.get("number", ""), "title": h["title"],
                                  "first_page": str(here)})
-                out.append(f"# {h['title']}")
+                out.append(f"# {h['title']}{hnotes}")
                 last_chapter_at = len(out)
             else:
-                out.append(f"{'#' * h['level']} {h['title']}")
+                out.append(f"{'#' * h['level']} {h['title']}{hnotes}")
             if pages_here:
                 pending = f"[p. {pages_here[0]}] "
                 current_page = pages_here[-1]

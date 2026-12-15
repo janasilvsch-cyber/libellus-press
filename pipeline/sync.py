@@ -383,7 +383,8 @@ def main() -> None:
     t.master.write_text(master, encoding="utf-8")
     write_disputes(t, disputes)
     order = (meta or {}).get("chapter", 0)
-    out = t.dir / "review" / f"ch{order:02d}-sync-report.md"
+    part = (meta or {}).get("part")
+    out = t.dir / "review" / (f"ch{order:02d}-part{part:02d}-sync-report.md" if part else f"ch{order:02d}-sync-report.md")
     out.parent.mkdir(exist_ok=True)
     out.write_text(text, encoding="utf-8")
     print(text)

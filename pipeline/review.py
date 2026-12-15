@@ -2,6 +2,7 @@
 
     python pipeline/review.py titles/LIB-012-kybalion --chapter 1
     python pipeline/review.py titles/LIB-012-kybalion --all
+    python pipeline/review.py titles/LIB-002-turba-philosophorum --all --split 20
 
 Each spread is one page of the copy-text: the scan on the left, our text of
 the same page on the right.
@@ -19,6 +20,9 @@ How Jack marks it up, in Adobe Acrobat or any app with standard comments:
 Then save the PDF into the review folder and run sync.py.
 
 Writes <title>/review/chNN-review.pdf (not committed; it is a build output).
+With --split, a long chapter becomes chNN-partKK-review.pdf files, cut where a
+level-2 heading starts a page; sync.py reads any of them, since it finds text
+by source page.
 """
 from __future__ import annotations
 
@@ -168,11 +172,41 @@ def render_text(chunk: str, page: str, fixes: list[dict], disputes: dict, headin
     return "".join(out), "".join(notes)
 
 
-def build_chapter(t, order: int, ch: dict, fixes_by_page: dict, disputes: dict) -> Path:
+def split_parts(ch: dict, target: int) -> list[dict]:
+    """Cut a long chapter into parts of about `target` source pages, each
+    starting on the page where a level-2 heading (e.g. a Dictum) begins."""
+    parts: list[dict] = []
+    cur: list = []
+    heads: list[str] = []
+    for pnum, chunk in ch["pages"]:
+        # heading text only: no footnote, nor the paragraph a page chunk may run on into
+        h2 = [re.split(r"\^\[|\s{2,}|\n", h)[0].strip() for h in re.findall(r"(?m)^## (.*)$", chunk)]
+        if h2 and len(cur) >= target:
+            parts.append({"pages": cur, "heads": heads})
+            cur, heads = [], []
+        cur.append((pnum, chunk))
+        heads += [h if len(h) <= 40 else h.split(",")[0] for h in h2]  # short form of a long title
+    if cur:
+        if parts and len(cur) < target // 3:  # a short tail joins the part before
+            parts[-1]["pages"] += cur
+            parts[-1]["heads"] += heads
+        else:
+            parts.append({"pages": cur, "heads": heads})
+    return parts
+
+
+def build_chapter(t, order: int, ch: dict, fixes_by_page: dict, disputes: dict, part: dict | None = None) -> Path:
     out_dir = t.dir / "review"
     out_dir.mkdir(exist_ok=True)
     doc = pymupdf.open()
     meta_pages = []
+    label = ch["heading"]
+    first_heading_page = ch["pages"][0][0] if ch["pages"] else None
+    if part:
+        heads = part["heads"]
+        span = f"{heads[0]} to {heads[-1]}" if len(heads) > 1 else (heads[0] if heads else "")
+        label = f"{ch['heading']} · part {part['n']} of {part['of']}" + (f" ({span})" if span else "")
+        ch = {**ch, "pages": part["pages"]}
     for i, (pnum, chunk) in enumerate(ch["pages"]):
         page = doc.new_page(width=W, height=H)
         half = W / 2
@@ -185,21 +219,23 @@ def build_chapter(t, order: int, ch: dict, fixes_by_page: dict, disputes: dict) 
         else:
             page.insert_textbox(left, f"(no scan image for source page {pnum})", fontsize=10)
         # Header: also the fallback for sync if the embedded data is lost.
-        page.insert_text((GUTTER, 22), f"{t.code} · {ch['heading']} · source p. {pnum} · review page {i + 1}/{len(ch['pages'])}",
+        page.insert_text((GUTTER, 22), f"{t.code} · {label} · source p. {pnum} · review page {i + 1}/{len(ch['pages'])}",
                          fontsize=8, color=(0.35, 0.35, 0.35))
         page.draw_line((half, 30), (half, H - GUTTER), color=(0.8, 0.8, 0.8), width=0.5)
         # Right: our text, then the notes column.
         text_rect = pymupdf.Rect(half + GUTTER / 2, 36, W - 190, H - GUTTER)
         notes_rect = pymupdf.Rect(W - 180, 36, W - GUTTER, H - GUTTER)
-        body, notes = render_text(chunk, pnum, fixes_by_page.get(pnum, []), disputes, ch["heading"] if i == 0 else None)
+        body, notes = render_text(chunk, pnum, fixes_by_page.get(pnum, []), disputes, ch["heading"] if pnum == first_heading_page and i == 0 else None)
         page.insert_htmlbox(text_rect, body, css=CSS, scale_low=0.4)
         if notes:
             page.insert_htmlbox(notes_rect, notes, css=NOTES_CSS, scale_low=0.4)
         meta_pages.append({"review_page": i + 1, "source_page": pnum, "text_rect": list(text_rect)})
     meta = {"code": t.code, "chapter": order, "heading": ch["heading"], "pages": meta_pages}
+    if part:
+        meta["part"] = part["n"]
     doc.embfile_add("libellus-review.json", json.dumps(meta).encode(), filename="libellus-review.json")
-    doc.set_metadata({"title": f"{t.code} review · {ch['heading']}", "creator": "libellus-press review.py"})
-    out = out_dir / f"ch{order:02d}-review.pdf"
+    doc.set_metadata({"title": f"{t.code} review · {label}", "creator": "libellus-press review.py"})
+    out = out_dir / (f"ch{order:02d}-part{part['n']:02d}-review.pdf" if part else f"ch{order:02d}-review.pdf")
     doc.save(out, garbage=3, deflate=True)
     return out
 
@@ -210,6 +246,9 @@ def main() -> None:
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--chapter", type=int, help="chapter order number (1 = first chapter)")
     g.add_argument("--all", action="store_true")
+    ap.add_argument("--split", type=int, metavar="PAGES",
+                    help="cut chapters longer than this into parts of about PAGES source pages, "
+                         "each starting at a level-2 heading (chNN-partKK-review.pdf)")
     args = ap.parse_args()
 
     t = load_title(args.title)
@@ -223,7 +262,14 @@ def main() -> None:
             fixes_by_page.setdefault(row["page"], []).append(row)
     todo = range(1, len(chapters) + 1) if args.all else [args.chapter]
     for k in todo:
-        out = build_chapter(t, k, chapters[k - 1], fixes_by_page, disputes)
+        ch = chapters[k - 1]
+        if args.split and len(ch["pages"]) > args.split * 1.5:
+            parts = split_parts(ch, args.split)
+            for n, part in enumerate(parts, 1):
+                out = build_chapter(t, k, ch, fixes_by_page, disputes, {**part, "n": n, "of": len(parts)})
+                print(f"review: {out}")
+            continue
+        out = build_chapter(t, k, ch, fixes_by_page, disputes)
         print(f"review: {out}")
     # Mark the chapters Ready to read in chapters.toml (Notion is updated by Claude).
     path = t.dir / "chapters.toml"

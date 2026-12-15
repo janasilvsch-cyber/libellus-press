@@ -1,0 +1,1474 @@
+id	when	stage	page	rule	before	after	who
+C00001	2026-12-15T11:51:20Z	collate	iii	collate:dictionary	alsoin	also in	collate
+C00002	2026-12-15T11:51:20Z	collate	1	collate:dictionary	Avrisleus,	Arisleus,	collate
+C00003	2026-12-15T11:51:20Z	collate	2	collate:dictionary	“lhe	"The	collate
+C00004	2026-12-15T11:51:20Z	collate	3	collate:dictionary	isa	is a	collate
+C00005	2026-12-15T11:51:20Z	collate	7	collate:dictionary	1s	is	collate
+C00006	2026-12-15T11:51:20Z	collate	11	collate:dictionary	“Ihe	* The	collate
+C00007	2026-12-15T11:51:20Z	collate	11	collate:dictionary	oi	of	collate
+C00008	2026-12-15T11:51:20Z	collate	16	collate:dictionary	thow	thou	collate
+C00009	2026-12-15T11:51:20Z	collate	19	collate:dictionary	Tursa	TurBa	collate
+C00010	2026-12-15T11:51:20Z	collate	25	collate:dictionary	Extmenus	Eximenus	collate
+C00011	2026-12-15T11:51:20Z	collate	25	collate:dictionary	fireis	fire is	collate
+C00012	2026-12-15T11:51:20Z	collate	25	collate:dictionary	Hpistle	Epistle	collate
+C00013	2026-12-15T11:51:20Z	collate	28	collate:dictionary	igg	Egg	collate
+C00014	2026-12-15T11:51:20Z	collate	28	collate:dictionary	allalchemy.	all alchemy.	collate
+C00015	2026-12-15T11:51:20Z	collate	32	collate:dictionary	Dtcitum.	Dictum.	collate
+C00016	2026-12-15T11:51:20Z	collate	33	collate:dictionary	Inthese	In these	collate
+C00017	2026-12-15T11:51:20Z	collate	34	collate:dictionary	syneésius,	synesius,	collate
+C00018	2026-12-15T11:51:20Z	collate	39	collate:dictionary	givesa	gives a	collate
+C00019	2026-12-15T11:51:20Z	collate	40	collate:dictionary	teason	treason	collate
+C00020	2026-12-15T11:51:20Z	collate	40	collate:ornament	em rere. 2 0606hlmumtltlt wt wm?		collate
+C00021	2026-12-15T11:51:20Z	collate	41	collate:dictionary	4I	41	collate
+C00022	2026-12-15T11:51:20Z	collate	44	collate:dictionary	shallfind	shall find	collate
+C00023	2026-12-15T11:51:20Z	collate	49	collate:dictionary	séa,	sea,	collate
+C00024	2026-12-15T11:51:20Z	collate	49	collate:dictionary	B	5	collate
+C00025	2026-12-15T11:51:20Z	collate	50	collate:dictionary	“ Ihe	” The	collate
+C00026	2026-12-15T11:51:20Z	collate	51	collate:dictionary	WOTK,	work,	collate
+C00027	2026-12-15T11:51:20Z	collate	53	collate:majority	Ged,	God,	collate
+C00028	2026-12-15T11:51:20Z	collate	53	collate:dictionary	jn	in	collate
+C00029	2026-12-15T11:51:20Z	collate	54	collate:majority	Dave	Have	collate
+C00030	2026-12-15T11:51:20Z	collate	55	collate:majority	i.¢.,	i.e.,	collate
+C00031	2026-12-15T11:51:20Z	collate	56	collate:dictionary	Io	10	collate
+C00032	2026-12-15T11:51:20Z	collate	57	collate:dictionary	workof	work of	collate
+C00033	2026-12-15T11:51:20Z	collate	57	collate:dictionary	J	I	collate
+C00034	2026-12-15T11:51:20Z	collate	69	collate:dictionary	Pnilosophorum	Philosophorum	collate
+C00035	2026-12-15T11:51:20Z	collate	69	collate:dictionary	ot	of	collate
+C00036	2026-12-15T11:51:20Z	collate	72	collate:speck	)		collate
+C00037	2026-12-15T11:51:20Z	collate	72	collate:dictionary	1s	is	collate
+C00038	2026-12-15T11:51:20Z	collate	87	collate:dictionary	Phitosophorum.	Philosophorum.	collate
+C00039	2026-12-15T11:51:20Z	collate	89	collate:dictionary	specialinstance	special instance	collate
+C00040	2026-12-15T11:51:20Z	collate	91	collate:majority	and-operated	and operated	collate
+C00041	2026-12-15T11:51:20Z	collate	93	collate:dictionary	Turpa	TurBa	collate
+C00042	2026-12-15T11:51:20Z	collate	93	collate:dictionary	allcertain	all certain	collate
+C00043	2026-12-15T11:51:20Z	collate	94	collate:dictionary	Turpa:	TurBa:	collate
+C00044	2026-12-15T11:51:20Z	collate	95	collate:dictionary	—TIsis	—Isis	collate
+C00045	2026-12-15T11:51:20Z	collate	109	collate:dictionary	body.i	body.	collate
+C00046	2026-12-15T11:51:20Z	collate	110	collate:dictionary	IIo	110	collate
+C00047	2026-12-15T11:51:20Z	collate	110	collate:dictionary	hands,t	hands,!	collate
+C00048	2026-12-15T11:51:20Z	collate	110	collate:dictionary	anda	and a	collate
+C00049	2026-12-15T11:51:20Z	collate	117	collate:dictionary	1I7	117	collate
+C00050	2026-12-15T11:51:20Z	collate	118	collate:dictionary	Turpa	TurBa	collate
+C00051	2026-12-15T11:51:20Z	collate	119	collate:ornament	ee ee a .) eek		collate
+C00052	2026-12-15T11:51:20Z	collate	121	collate:dictionary	2osimus,	Zosimus,	collate
+C00053	2026-12-15T11:51:20Z	collate	125	collate:dictionary	equivatent	equivalent	collate
+C00054	2026-12-15T11:51:20Z	collate	129	collate:majority	ana	and	collate
+C00055	2026-12-15T11:51:20Z	collate	129	collate:dictionary	K	4	collate
+C00056	2026-12-15T11:51:20Z	collate	132	collate:dictionary	‘ [t 1s	‘‘ It is	collate
+C00057	2026-12-15T11:51:20Z	collate	133	collate:dictionary	Tuvba	Turba	collate
+C00058	2026-12-15T11:51:20Z	collate	134	collate:dictionary	Ascantus	Ascanius	collate
+C00059	2026-12-15T11:51:20Z	collate	134	collate:dictionary	\\Nhen	‘When	collate
+C00060	2026-12-15T11:51:20Z	collate	135	collate:dictionary	“Ihe	“ the	collate
+C00061	2026-12-15T11:51:20Z	collate	141	collate:dictionary	I4I	141	collate
+C00062	2026-12-15T11:51:20Z	collate	141	collate:speck	_		collate
+C00063	2026-12-15T11:51:20Z	collate	155	collate:dictionary	YWater	Water	collate
+C00064	2026-12-15T11:51:20Z	collate	160	collate:dictionary	oftwo.	of two.	collate
+C00065	2026-12-15T11:51:20Z	collate	160	collate:majority	0	O	collate
+C00066	2026-12-15T11:51:20Z	collate	171	collate:dictionary	17I	171	collate
+C00067	2026-12-15T11:51:20Z	collate	173	collate:speck	;		collate
+C00068	2026-12-15T11:51:20Z	collate	175	collate:dictionary	Bonires:	Bonites:	collate
+C00069	2026-12-15T11:51:20Z	collate	187	collate:majority	for	[or	collate
+C00070	2026-12-15T11:51:20Z	collate	190	collate:speck	|		collate
+C00071	2026-12-15T11:51:20Z	collate	190	collate:dictionary	a#ccording	According	collate
+C00072	2026-12-15T11:51:20Z	collate	192	collate:dictionary	“The ioliowing	“ The following	collate
+C00073	2026-12-15T11:51:20Z	collate	201	collate:majority	pericon	Sericon	collate
+C00074	2026-12-15T11:51:20Z	collate	207	collate:dictionary	Phtlosophorum.	Philosophorum.	collate
+C00075	2026-12-15T11:51:20Z	clean	i	clean:spacing	be ascertained, originally written in Latin ; the	be ascertained, originally written in Latin; the	pipeline
+C00076	2026-12-15T11:51:20Z	clean	ii	clean:running-head	ii, Preface.		pipeline
+C00077	2026-12-15T11:51:20Z	clean	iii	clean:running-head	Preface. iii.		pipeline
+C00078	2026-12-15T11:51:20Z	clean	iii	clean:hyphen-join	collec-|tion	collection	pipeline
+C00079	2026-12-15T11:51:20Z	clean	iii	clean:hyphen-join	Philoso-|phorum	Philosophorum	pipeline
+C00080	2026-12-15T11:51:20Z	clean	iii	clean:hyphen-join	Chemi-|cum	Chemicum	pipeline
+C00081	2026-12-15T11:51:20Z	clean	iii	clean:hyphen-join	transla-|tions	translations	pipeline
+C00082	2026-12-15T11:51:20Z	clean	iv	clean:running-head	iv. Preface.		pipeline
+C00083	2026-12-15T11:51:20Z	clean	iv	clean:hyphen-join	commen-|taries	commentaries	pipeline
+C00084	2026-12-15T11:51:20Z	clean	iv	clean:hyphen-join	consider-|able	considerable	pipeline
+C00085	2026-12-15T11:51:20Z	clean	1	clean:signature	B		pipeline
+C00086	2026-12-15T11:51:20Z	clean	1	clean:hyphen-join	Pytha-|goras	Pythagoras	pipeline
+C00087	2026-12-15T11:51:20Z	clean	2	clean:running-head	2 The Turba Philosophorum.		pipeline
+C00088	2026-12-15T11:51:20Z	clean	2	clean:hyphen-join	dis-|ciples	disciples	pipeline
+C00089	2026-12-15T11:51:20Z	clean	3	clean:signature	B2		pipeline
+C00090	2026-12-15T11:51:20Z	clean	3	clean:running-head	The Turba Philosophorum. 3		pipeline
+C00091	2026-12-15T11:51:20Z	clean	3	clean:hyphen-join	sum-|moned	summoned	pipeline
+C00092	2026-12-15T11:51:20Z	clean	4	clean:running-head	4 The Turba Philosophorum.		pipeline
+C00093	2026-12-15T11:51:20Z	clean	4	clean:hyphen-join	con-|quers	conquers	pipeline
+C00094	2026-12-15T11:51:20Z	clean	5	clean:running-head	The Turba Philosophorum. 5		pipeline
+C00095	2026-12-15T11:51:20Z	clean	5	clean:hyphen-join	estab-|lish	establish	pipeline
+C00096	2026-12-15T11:51:20Z	clean	6	clean:running-head	6 The Turba Philosophorum.		pipeline
+C00097	2026-12-15T11:51:20Z	clean	7	clean:running-head	The Turba Philosophorum. 7		pipeline
+C00098	2026-12-15T11:51:20Z	clean	7	clean:spacing	earth is manifest in proportion ; but	earth is manifest in proportion; but	pipeline
+C00099	2026-12-15T11:51:20Z	clean	7	clean:hyphen-join	inspis-|sated	inspissated	pipeline
+C00100	2026-12-15T11:51:20Z	clean	7	clean:hyphen-join	Excel-|lently	Excellently	pipeline
+C00101	2026-12-15T11:51:20Z	clean	8	clean:running-head	8 The Turba Philosophorum.		pipeline
+C00102	2026-12-15T11:51:20Z	clean	8	clean:hyphen-join	inspis-|sated	inspissated	pipeline
+C00103	2026-12-15T11:51:20Z	clean	9	clean:running-head	The Turba Philosophorum. 9		pipeline
+C00104	2026-12-15T11:51:20Z	clean	9	clean:spacing	therefore, is of less rarity than water ?	therefore, is of less rarity than water?	pipeline
+C00105	2026-12-15T11:51:20Z	clean	9	clean:hyphen-join	there-|fore	therefore	pipeline
+C00106	2026-12-15T11:51:20Z	clean	10	clean:running-head	To The Turba Philosophorum.		pipeline
+C00107	2026-12-15T11:51:20Z	clean	10	clean:spacing	They answer :—Thou hast said well ;	They answer :—Thou hast said well;	pipeline
+C00108	2026-12-15T11:51:20Z	clean	11	clean:running-head	The Turba Philosophorum. II		pipeline
+C00109	2026-12-15T11:51:20Z	clean	11	clean:spacing	conjoined ; the visible cortex or shell	conjoined; the visible cortex or shell	pipeline
+C00110	2026-12-15T11:51:20Z	clean	11	clean:hyphen-join	under-|stand	understand	pipeline
+C00111	2026-12-15T11:51:20Z	clean	12	clean:running-head	12 The Turba Philosophorum.		pipeline
+C00112	2026-12-15T11:51:20Z	clean	12	clean:hyphen-join	Conse-|quently	Consequently	pipeline
+C00113	2026-12-15T11:51:20Z	clean	13	clean:running-head	The Turba Philosophorum. 13		pipeline
+C00114	2026-12-15T11:51:20Z	clean	13	clean:spacing	us which bears witness otherwise ?	us which bears witness otherwise?	pipeline
+C00115	2026-12-15T11:51:20Z	clean	14	clean:running-head	14 The Turba Philosophorum.		pipeline
+C00116	2026-12-15T11:51:20Z	clean	14	clean:spacing	the Babylonians ; I think he surpasses	the Babylonians; I think he surpasses	pipeline
+C00117	2026-12-15T11:51:20Z	clean	14	clean:hyphen-join	impor-|tance	importance	pipeline
+C00118	2026-12-15T11:51:20Z	clean	15	clean:running-head	The Turba Philosophorum. 15		pipeline
+C00119	2026-12-15T11:51:20Z	clean	15	clean:hyphen-join	discrimin-|ated	discriminated	pipeline
+C00120	2026-12-15T11:51:20Z	clean	15	clean:hyphen-join	promis-|ing	promising	pipeline
+C00121	2026-12-15T11:51:20Z	clean	16	clean:running-head	16 The Turba Philosophorum.		pipeline
+C00122	2026-12-15T11:51:20Z	clean	16	clean:hyphen-join	con-|fesses	confesses	pipeline
+C00123	2026-12-15T11:51:20Z	clean	17	clean:signature	B		pipeline
+C00124	2026-12-15T11:51:20Z	clean	17	clean:running-head	The Turba Philosophorum. 17		pipeline
+C00125	2026-12-15T11:51:20Z	clean	17	clean:hyphen-join	de-|scribed	described	pipeline
+C00126	2026-12-15T11:51:20Z	clean	17	clean:hyphen-join	any-|thing	anything	pipeline
+C00127	2026-12-15T11:51:20Z	clean	18	clean:running-head	18 The Turba Philosophorum.		pipeline
+C00128	2026-12-15T11:51:20Z	clean	18	clean:hyphen-join	Under-|stand	Understand	pipeline
+C00129	2026-12-15T11:51:20Z	clean	18	clean:spacing	reason ; the other is not seen and is not described, for it is	reason; the other is not seen and is not described, for it is	pipeline
+C00130	2026-12-15T11:51:20Z	clean	19	clean:running-head	The Turba Philosophorum. 19		pipeline
+C00131	2026-12-15T11:51:20Z	clean	19	clean:hyphen-join	predes-|tinated	predestinated	pipeline
+C00132	2026-12-15T11:51:20Z	clean	19	clean:hyphen-join	pos-|sesses	possesses	pipeline
+C00133	2026-12-15T11:51:20Z	clean	20	clean:running-head	20 The Turba Philosophorum.		pipeline
+C00134	2026-12-15T11:51:20Z	clean	20	clean:spacing	vegetables ; some of these are created	vegetables; some of these are created	pipeline
+C00135	2026-12-15T11:51:20Z	clean	20	clean:hyphen-join	com-|position	composition	pipeline
+C00136	2026-12-15T11:51:20Z	clean	20	clean:hyphen-join	dis-|course	discourse	pipeline
+C00137	2026-12-15T11:51:20Z	clean	21	clean:running-head	The Turba Philosophorum. at		pipeline
+C00138	2026-12-15T11:51:20Z	clean	21	clean:spacing	of the air which is concealed therein ;	of the air which is concealed therein;	pipeline
+C00139	2026-12-15T11:51:20Z	clean	21	clean:hyphen-join	con-|tain	contain	pipeline
+C00140	2026-12-15T11:51:20Z	clean	22	clean:running-head	22 The Turba Philosophorum.		pipeline
+C00141	2026-12-15T11:51:20Z	clean	22	clean:hyphen-join	Under-|stand	Understand	pipeline
+C00142	2026-12-15T11:51:20Z	clean	22	clean:hyphen-join	every-|thing	everything	pipeline
+C00143	2026-12-15T11:51:20Z	clean	22	clean:hyphen-join	Under-|stand	Understand	pipeline
+C00144	2026-12-15T11:51:20Z	clean	23	clean:running-head	The Turba Philosophorum. 23		pipeline
+C00145	2026-12-15T11:51:20Z	clean	23	clean:hyphen-join	per-|ceive	perceive	pipeline
+C00146	2026-12-15T11:51:20Z	clean	23	clean:spacing	the art must be referred as toa primary source ; and it was	the art must be referred as toa primary source; and it was	pipeline
+C00147	2026-12-15T11:51:20Z	clean	24	clean:running-head	24 The Turba Philosophorum.		pipeline
+C00148	2026-12-15T11:51:20Z	clean	24	clean:hyphen-join	dis-|ciples	disciples	pipeline
+C00149	2026-12-15T11:51:20Z	clean	24	clean:hyphen-join	genera-|tions	generations	pipeline
+C00150	2026-12-15T11:51:20Z	clean	25	clean:running-head	The Turba Philosophorum. 25		pipeline
+C00151	2026-12-15T11:51:20Z	clean	25	clean:spacing	them : Be, and they were made, with the	them: Be, and they were made, with the	pipeline
+C00152	2026-12-15T11:51:20Z	clean	25	clean:hyphen-join	un-|initiated	uninitiated	pipeline
+C00153	2026-12-15T11:51:20Z	clean	26	clean:running-head	26 The Turba Philosophorum.		pipeline
+C00154	2026-12-15T11:51:20Z	clean	26	clean:spacing	diversity is more than I have stated ;	diversity is more than I have stated;	pipeline
+C00155	2026-12-15T11:51:20Z	clean	26	clean:hyphen-join	na-|ture	nature	pipeline
+C00156	2026-12-15T11:51:20Z	clean	26	clean:hyphen-join	di-|versity	diversity	pipeline
+C00157	2026-12-15T11:51:20Z	clean	26	clean:hyphen-join	ele-|ments	elements	pipeline
+C00158	2026-12-15T11:51:20Z	clean	27	clean:running-head	The Turba Philosophorum. 27		pipeline
+C00159	2026-12-15T11:51:20Z	clean	27	clean:spacing	them is a secret arcanum ; two of them	them is a secret arcanum; two of them	pipeline
+C00160	2026-12-15T11:51:20Z	clean	27	clean:spacing	elements, namely, earth and water ; now	elements, namely, earth and water; now	pipeline
+C00161	2026-12-15T11:51:20Z	clean	27	clean:hyphen-join	govern-|ment	government	pipeline
+C00162	2026-12-15T11:51:20Z	clean	27	clean:hyphen-join	with-|out	without	pipeline
+C00163	2026-12-15T11:51:20Z	clean	27	clean:hyphen-join	opera-|tions	operations	pipeline
+C00164	2026-12-15T11:51:20Z	clean	27	clean:hyphen-join	com-|mingled	commingled	pipeline
+C00165	2026-12-15T11:51:20Z	clean	27	clean:hyphen-join	accom-|plished	accomplished	pipeline
+C00166	2026-12-15T11:51:20Z	clean	28	clean:running-head	28 The Turba Philosophorum.		pipeline
+C00167	2026-12-15T11:51:20Z	clean	28	clean:hyphen-join	pro-|cesses	processes	pipeline
+C00168	2026-12-15T11:51:20Z	clean	28	clean:hyphen-join	au-|thorities	authorities	pipeline
+C00169	2026-12-15T11:51:20Z	clean	29	clean:running-head	The Turba Philosophorum. 29		pipeline
+C00170	2026-12-15T11:51:20Z	clean	29	clean:hyphen-join	twenty-|first	twentyfirst	pipeline
+C00171	2026-12-15T11:51:20Z	clean	29	clean:hyphen-join	regenera-|tion	regeneration	pipeline
+C00172	2026-12-15T11:51:20Z	clean	29	clean:hyphen-join	pro-|duces	produces	pipeline
+C00173	2026-12-15T11:51:20Z	clean	30	clean:running-head	30 The Turba Philosophorum.		pipeline
+C00174	2026-12-15T11:51:20Z	clean	31	clean:running-head	The Turba Philosophorum. 31		pipeline
+C00175	2026-12-15T11:51:20Z	clean	31	clean:hyphen-join	blood-|colour	bloodcolour	pipeline
+C00176	2026-12-15T11:51:20Z	clean	32	clean:running-head	32 The Turba Philosophorum.		pipeline
+C00177	2026-12-15T11:51:20Z	clean	32	clean:hyphen-join	volu-|minously	voluminously	pipeline
+C00178	2026-12-15T11:51:20Z	clean	32	clean:hyphen-join	consangui-|neous	consanguineous	pipeline
+C00179	2026-12-15T11:51:20Z	clean	33	clean:signature	D		pipeline
+C00180	2026-12-15T11:51:20Z	clean	33	clean:running-head	The Turba Philosophorum. 33		pipeline
+C00181	2026-12-15T11:51:20Z	clean	33	clean:hyphen-join	there-|fore	therefore	pipeline
+C00182	2026-12-15T11:51:20Z	clean	34	clean:running-head	34 The Turba Philosophorum.		pipeline
+C00183	2026-12-15T11:51:20Z	clean	35	clean:running-head	The Turba Philosophorum. 35		pipeline
+C00184	2026-12-15T11:51:20Z	clean	36	clean:running-head	36 The Turba Philosophorum.		pipeline
+C00185	2026-12-15T11:51:20Z	clean	36	clean:hyphen-join	over-|comes	overcomes	pipeline
+C00186	2026-12-15T11:51:20Z	clean	37	clean:running-head	The Turba Philosophorum. 37		pipeline
+C00187	2026-12-15T11:51:20Z	clean	37	clean:spacing	is whitened !	is whitened!	pipeline
+C00188	2026-12-15T11:51:20Z	clean	38	clean:running-head	38 The Turba Philosophorum.		pipeline
+C00189	2026-12-15T11:51:20Z	clean	38	clean:hyphen-join	quick-|silver	quicksilver	pipeline
+C00190	2026-12-15T11:51:20Z	clean	38	clean:hyphen-join	there-|fore	therefore	pipeline
+C00191	2026-12-15T11:51:20Z	clean	39	clean:running-head	The Turba Philosophorum. 39		pipeline
+C00192	2026-12-15T11:51:20Z	clean	40	clean:running-head	40 The Turba Philosophorum.		pipeline
+C00193	2026-12-15T11:51:20Z	clean	40	clean:hyphen-join	accom-|plished	accomplished	pipeline
+C00194	2026-12-15T11:51:20Z	clean	41	clean:running-head	The Turba Philosophorum. 41		pipeline
+C00195	2026-12-15T11:51:20Z	clean	41	clean:hyphen-join	coagu-|late	coagulate	pipeline
+C00196	2026-12-15T11:51:20Z	clean	41	clean:hyphen-join	con-|verted	converted	pipeline
+C00197	2026-12-15T11:51:20Z	clean	42	clean:running-head	42 The Turba Philosophorum.		pipeline
+C00198	2026-12-15T11:51:20Z	clean	42	clean:spacing	a stone, and also not a stone ; common	a stone, and also not a stone; common	pipeline
+C00199	2026-12-15T11:51:20Z	clean	42	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00200	2026-12-15T11:51:20Z	clean	42	clean:hyphen-join	har-|mony	harmony	pipeline
+C00201	2026-12-15T11:51:20Z	clean	43	clean:running-head	The Turba Philosophorum. 43		pipeline
+C00202	2026-12-15T11:51:20Z	clean	43	clean:hyphen-join	un-|known	unknown	pipeline
+C00203	2026-12-15T11:51:20Z	clean	44	clean:running-head	44 The Turba Philosophorum.		pipeline
+C00204	2026-12-15T11:51:20Z	clean	44	clean:spacing	not escape from the vessel ; but coagu-	not escape from the vessel; but coagu-	pipeline
+C00205	2026-12-15T11:51:20Z	clean	44	clean:hyphen-join	coagu-|late	coagulate	pipeline
+C00206	2026-12-15T11:51:20Z	clean	44	clean:spacing	* The second recension adds : “that is, after the manner	* The second recension adds: “that is, after the manner	pipeline
+C00207	2026-12-15T11:51:20Z	clean	45	clean:running-head	The Turba Philosophorum. 45		pipeline
+C00208	2026-12-15T11:51:20Z	clean	46	clean:running-head	46 The Turba Philosophorum.		pipeline
+C00209	2026-12-15T11:51:20Z	clean	46	clean:spacing	us, therefore, what is this humidity ?	us, therefore, what is this humidity?	pipeline
+C00210	2026-12-15T11:51:20Z	clean	47	clean:running-head	The Turba Philosophorum. 47		pipeline
+C00211	2026-12-15T11:51:20Z	clean	48	clean:running-head	48 The Turba Philosophorum.		pipeline
+C00212	2026-12-15T11:51:20Z	clean	48	clean:hyphen-join	Pre-|pare	Prepare	pipeline
+C00213	2026-12-15T11:51:20Z	clean	49	clean:running-head	The Turba Philosophorum. 49		pipeline
+C00214	2026-12-15T11:51:20Z	clean	49	clean:hyphen-join	sufficient-|ly	sufficiently	pipeline
+C00215	2026-12-15T11:51:20Z	clean	49	clean:spacing	* The second recension reads : ‘ with water of snow.”’	* The second recension reads: ‘ with water of snow.”’	pipeline
+C00216	2026-12-15T11:51:20Z	clean	50	clean:running-head	50 The Turba Philosophorum.		pipeline
+C00217	2026-12-15T11:51:20Z	clean	50	clean:hyphen-join	there-|fore	therefore	pipeline
+C00218	2026-12-15T11:51:20Z	clean	51	clean:running-head	The Turba Philosophorum, 51		pipeline
+C00219	2026-12-15T11:51:20Z	clean	51	clean:hyphen-join	over-|comes	overcomes	pipeline
+C00220	2026-12-15T11:51:20Z	clean	51	clean:spacing	Orner. Nature rejoices nature ; nature charms nature;	Orner. Nature rejoices nature; nature charms nature;	pipeline
+C00221	2026-12-15T11:51:20Z	clean	51	clean:spacing	nature triumphs over nature ; nature masters nature; and	nature triumphs over nature; nature masters nature; and	pipeline
+C00222	2026-12-15T11:51:20Z	clean	52	clean:running-head	52 The Turba Philosophorum.		pipeline
+C00223	2026-12-15T11:51:20Z	clean	52	clean:spacing	therein, and becomes one therewith ; it	therein, and becomes one therewith; it	pipeline
+C00224	2026-12-15T11:51:20Z	clean	52	clean:hyphen-join	black-|ness	blackness	pipeline
+C00225	2026-12-15T11:51:20Z	clean	52	clean:hyphen-join	in-|combustible	incombustible	pipeline
+C00226	2026-12-15T11:51:20Z	clean	52	clean:hyphen-join	incom-|bustible	incombustible	pipeline
+C00227	2026-12-15T11:51:20Z	clean	53	clean:running-head	The Turba Philosophorum. 53		pipeline
+C00228	2026-12-15T11:51:20Z	clean	53	clean:hyphen-join	Accord-|ingly	Accordingly	pipeline
+C00229	2026-12-15T11:51:20Z	clean	53	clean:hyphen-join	con-|verts	converts	pipeline
+C00230	2026-12-15T11:51:20Z	clean	53	clean:hyphen-join	there-|fore	therefore	pipeline
+C00231	2026-12-15T11:51:20Z	clean	54	clean:running-head	54 The Turba Philosophorum.		pipeline
+C00232	2026-12-15T11:51:20Z	clean	55	clean:running-head	The Turba Philosophorum. 55		pipeline
+C00233	2026-12-15T11:51:20Z	clean	55	clean:spacing	is made out of the stone called Kuhul ; t	is made out of the stone called Kuhul; t	pipeline
+C00234	2026-12-15T11:51:20Z	clean	55	clean:hyphen-join	unchange-|able	unchangeable	pipeline
+C00235	2026-12-15T11:51:20Z	clean	55	clean:spacing	says : All substances were recognised by the Egyptians as	says: All substances were recognised by the Egyptians as	pipeline
+C00236	2026-12-15T11:51:20Z	clean	55	clean:spacing	accurately Kohol, is to be found in Syriac alchemy ; it	accurately Kohol, is to be found in Syriac alchemy; it	pipeline
+C00237	2026-12-15T11:51:20Z	clean	56	clean:running-head	56 The Turba Philosophorum.		pipeline
+C00238	2026-12-15T11:51:20Z	clean	56	clean:hyphen-join	be-|comes	becomes	pipeline
+C00239	2026-12-15T11:51:20Z	clean	56	clean:hyphen-join	lique-|faction	liquefaction	pipeline
+C00240	2026-12-15T11:51:20Z	clean	57	clean:running-head	The Turba Philosophorum. 59		pipeline
+C00241	2026-12-15T11:51:20Z	clean	58	clean:running-head	56 The Turba Philosophorum.		pipeline
+C00242	2026-12-15T11:51:20Z	clean	58	clean:spacing	Zimon* saith : O Turba of Philoso-	Zimon* saith: O Turba of Philoso-	pipeline
+C00243	2026-12-15T11:51:20Z	clean	58	clean:hyphen-join	ac-|complished	accomplished	pipeline
+C00244	2026-12-15T11:51:20Z	clean	58	clean:hyphen-join	prepara-|tion	preparation	pipeline
+C00245	2026-12-15T11:51:20Z	clean	58	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00246	2026-12-15T11:51:20Z	clean	59	clean:running-head	The Turba Philosophorum. 59		pipeline
+C00247	2026-12-15T11:51:20Z	clean	59	clean:spacing	plexion, and this is Winter ; the second	plexion, and this is Winter; the second	pipeline
+C00248	2026-12-15T11:51:20Z	clean	59	clean:spacing	save yourselves. The TurBa answereth :	save yourselves. The TurBa answereth:	pipeline
+C00249	2026-12-15T11:51:20Z	clean	59	clean:hyphen-join	com-|plexion	complexion	pipeline
+C00250	2026-12-15T11:51:20Z	clean	59	clean:hyphen-join	com-|mence	commence	pipeline
+C00251	2026-12-15T11:51:20Z	clean	60	clean:running-head	60 The Turba Philosophorum.		pipeline
+C00252	2026-12-15T11:51:20Z	clean	60	clean:spacing	which the wise spake ; copper and lead	which the wise spake; copper and lead	pipeline
+C00253	2026-12-15T11:51:20Z	clean	60	clean:hyphen-join	con-|founded	confounded	pipeline
+C00254	2026-12-15T11:51:20Z	clean	61	clean:running-head	The Turba Philosophorum, 6r		pipeline
+C00255	2026-12-15T11:51:20Z	clean	61	clean:spacing	and without which nothing is effected !	and without which nothing is effected!	pipeline
+C00256	2026-12-15T11:51:20Z	clean	61	clean:hyphen-join	gene-|rated	generated	pipeline
+C00257	2026-12-15T11:51:20Z	clean	61	clean:hyphen-join	philoso-|phical	philosophical	pipeline
+C00258	2026-12-15T11:51:20Z	clean	62	clean:running-head	62 The Turba Philosophorum.		pipeline
+C00259	2026-12-15T11:51:20Z	clean	63	clean:running-head	The Turba Philosophorum. 63		pipeline
+C00260	2026-12-15T11:51:20Z	clean	63	clean:spacing	perish ; and the entire body be deprived	perish; and the entire body be deprived	pipeline
+C00261	2026-12-15T11:51:20Z	clean	63	clean:hyphen-join	por-|tions	portions	pipeline
+C00262	2026-12-15T11:51:20Z	clean	63	clean:hyphen-join	per-|manent	permanent	pipeline
+C00263	2026-12-15T11:51:20Z	clean	64	clean:running-head	64 The Turba Philosophorum.		pipeline
+C00264	2026-12-15T11:51:20Z	clean	64	clean:hyphen-join	tritura-|tion	trituration	pipeline
+C00265	2026-12-15T11:51:20Z	clean	64	clean:hyphen-join	pene-|trate	penetrate	pipeline
+C00266	2026-12-15T11:51:20Z	clean	65	clean:signature	F		pipeline
+C00267	2026-12-15T11:51:20Z	clean	65	clean:running-head	The Turba Philosophorum. 65		pipeline
+C00268	2026-12-15T11:51:20Z	clean	65	clean:spacing	arcanum !	arcanum!	pipeline
+C00269	2026-12-15T11:51:20Z	clean	65	clean:hyphen-join	there-|fore	therefore	pipeline
+C00270	2026-12-15T11:51:20Z	clean	65	clean:hyphen-join	indispen-|sable	indispensable	pipeline
+C00271	2026-12-15T11:51:20Z	clean	65	clean:hyphen-join	with-|out	without	pipeline
+C00272	2026-12-15T11:51:20Z	clean	65	clean:hyphen-join	Per-|manent	Permanent	pipeline
+C00273	2026-12-15T11:51:20Z	clean	66	clean:running-head	66 The Turba Philosophorum.		pipeline
+C00274	2026-12-15T11:51:20Z	clean	66	clean:hyphen-join	philoso-|phers	philosophers	pipeline
+C00275	2026-12-15T11:51:20Z	clean	66	clean:hyphen-join	con-|junction	conjunction	pipeline
+C00276	2026-12-15T11:51:20Z	clean	66	clean:spacing	self the following distinction ; ‘‘ Take that stone which is	self the following distinction; ‘‘ Take that stone which is	pipeline
+C00277	2026-12-15T11:51:20Z	clean	66	clean:hyphen-join	him-|self	himself	pipeline
+C00278	2026-12-15T11:51:20Z	clean	67	clean:running-head	The Turba Philosophorum. 67		pipeline
+C00279	2026-12-15T11:51:20Z	clean	67	clean:spacing	with bodies ; by yet others its descrip-	with bodies; by yet others its descrip-	pipeline
+C00280	2026-12-15T11:51:20Z	clean	67	clean:hyphen-join	descrip-|tion	description	pipeline
+C00281	2026-12-15T11:51:20Z	clean	68	clean:running-head	68 The Turba Philosophorum.		pipeline
+C00282	2026-12-15T11:51:20Z	clean	68	clean:hyphen-join	arith-|metically	arithmetically	pipeline
+C00283	2026-12-15T11:51:20Z	clean	68	clean:hyphen-join	Interpreta-|tion	Interpretation	pipeline
+C00284	2026-12-15T11:51:20Z	clean	69	clean:running-head	The Turba Philosophorum. 69		pipeline
+C00285	2026-12-15T11:51:20Z	clean	69	clean:hyphen-join	per-|manent	permanent	pipeline
+C00286	2026-12-15T11:51:20Z	clean	69	clean:hyphen-join	any-|where	anywhere	pipeline
+C00287	2026-12-15T11:51:20Z	clean	70	clean:running-head	70 The Turba Philosophorum.		pipeline
+C00288	2026-12-15T11:51:20Z	clean	70	clean:hyphen-join	there-|fore	therefore	pipeline
+C00289	2026-12-15T11:51:20Z	clean	71	clean:running-head	The Turba Philosophorum. 71		pipeline
+C00290	2026-12-15T11:51:20Z	clean	71	clean:hyphen-join	arca-|num	arcanum	pipeline
+C00291	2026-12-15T11:51:20Z	clean	72	clean:running-head	72 The Turba Philosophorum.		pipeline
+C00292	2026-12-15T11:51:20Z	clean	72	clean:hyphen-join	there-|fore	therefore	pipeline
+C00293	2026-12-15T11:51:20Z	clean	72	clean:hyphen-join	mis-|reading	misreading	pipeline
+C00294	2026-12-15T11:51:20Z	clean	73	clean:running-head	The Turba Philosophorum. 73		pipeline
+C00295	2026-12-15T11:51:20Z	clean	73	clean:hyphen-join	im-|buing	imbuing	pipeline
+C00296	2026-12-15T11:51:20Z	clean	73	clean:hyphen-join	desic-|cated	desiccated	pipeline
+C00297	2026-12-15T11:51:20Z	clean	73	clean:hyphen-join	two-|thirds	twothirds	pipeline
+C00298	2026-12-15T11:51:20Z	clean	73	clean:hyphen-join	im-|bibe	imbibe	pipeline
+C00299	2026-12-15T11:51:20Z	clean	74	clean:running-head	74 The Turba Philosophorum.		pipeline
+C00300	2026-12-15T11:51:20Z	clean	74	clean:spacing	wicked !	wicked!	pipeline
+C00301	2026-12-15T11:51:20Z	clean	75	clean:running-head	The Turba Philosophorum. 95		pipeline
+C00302	2026-12-15T11:51:20Z	clean	75	clean:spacing	it obscurely ; thus some are more lucid	it obscurely; thus some are more lucid	pipeline
+C00303	2026-12-15T11:51:20Z	clean	76	clean:running-head	76 The Turba Philosophorum.		pipeline
+C00304	2026-12-15T11:51:20Z	clean	76	clean:spacing	find copper turned into quicksilver ;	find copper turned into quicksilver;	pipeline
+C00305	2026-12-15T11:51:20Z	clean	76	clean:hyphen-join	con-|gealed	congealed	pipeline
+C00306	2026-12-15T11:51:20Z	clean	76	clean:hyphen-join	Ac-|cordingly	Accordingly	pipeline
+C00307	2026-12-15T11:51:20Z	clean	76	clean:hyphen-join	mat-|ter	matter	pipeline
+C00308	2026-12-15T11:51:20Z	clean	77	clean:running-head	The Turba Philosophorum. 99		pipeline
+C00309	2026-12-15T11:51:20Z	clean	77	clean:spacing	ye will find it water whiter than milk ;	ye will find it water whiter than milk;	pipeline
+C00310	2026-12-15T11:51:20Z	clean	77	clean:spacing	deprive it of all blackness by cooking ;	deprive it of all blackness by cooking;	pipeline
+C00311	2026-12-15T11:51:20Z	clean	77	clean:hyphen-join	Theo-|philus	Theophilus	pipeline
+C00312	2026-12-15T11:51:20Z	clean	78	clean:running-head	78 The Turba Philosophorum.		pipeline
+C00313	2026-12-15T11:51:20Z	clean	78	clean:spacing	Cerus* saith : Understand, all ye Sons	Cerus* saith: Understand, all ye Sons	pipeline
+C00314	2026-12-15T11:51:20Z	clean	79	clean:running-head	The Turba Philosophorum. 79		pipeline
+C00315	2026-12-15T11:51:20Z	clean	79	clean:spacing	which is the male potency§ or strength ;	which is the male potency§ or strength;	pipeline
+C00316	2026-12-15T11:51:20Z	clean	79	clean:hyphen-join	combina-|tion	combination	pipeline
+C00317	2026-12-15T11:51:20Z	clean	80	clean:running-head	80 The Turba Philosophorum.		pipeline
+C00318	2026-12-15T11:51:20Z	clean	80	clean:spacing	days the whole is changed into earth ;	days the whole is changed into earth;	pipeline
+C00319	2026-12-15T11:51:20Z	clean	80	clean:hyphen-join	cook-|ing	cooking	pipeline
+C00320	2026-12-15T11:51:20Z	clean	80	clean:hyphen-join	disinte-|grated	disintegrated	pipeline
+C00321	2026-12-15T11:51:20Z	clean	81	clean:signature	G		pipeline
+C00322	2026-12-15T11:51:20Z	clean	81	clean:running-head	The Turba Philosophorum. 81		pipeline
+C00323	2026-12-15T11:51:20Z	clean	81	clean:hyphen-join	pome-|granates	pomegranates	pipeline
+C00324	2026-12-15T11:51:20Z	clean	82	clean:running-head	82 The Turba Philosophorum.		pipeline
+C00325	2026-12-15T11:51:20Z	clean	82	clean:spacing	The Turpa answereth : Thou hast done.	The Turpa answereth: Thou hast done.	pipeline
+C00326	2026-12-15T11:51:20Z	clean	82	clean:hyphen-join	quick-|silver	quicksilver	pipeline
+C00327	2026-12-15T11:51:20Z	clean	82	clean:spacing	{} ‘* With its body,” says the second recension ; it is a	{} ‘* With its body,” says the second recension; it is a	pipeline
+C00328	2026-12-15T11:51:20Z	clean	83	clean:running-head	The Turba Philosophorum. 83		pipeline
+C00329	2026-12-15T11:51:20Z	clean	83	clean:spacing	thy words. And they : It is said because	thy words. And they: It is said because	pipeline
+C00330	2026-12-15T11:51:20Z	clean	83	clean:spacing	he hath uttered ; however, I counsel	he hath uttered; however, I counsel	pipeline
+C00331	2026-12-15T11:51:20Z	clean	84	clean:running-head	84 The Turba Philosophorum.		pipeline
+C00332	2026-12-15T11:51:20Z	clean	84	clean:hyphen-join	chemis-|try	chemistry	pipeline
+C00333	2026-12-15T11:51:20Z	clean	85	clean:running-head	The Turba Philosophorum. 85		pipeline
+C00334	2026-12-15T11:51:20Z	clean	85	clean:hyphen-join	be-|comes	becomes	pipeline
+C00335	2026-12-15T11:51:20Z	clean	85	clean:hyphen-join	dili-|gently	diligently	pipeline
+C00336	2026-12-15T11:51:20Z	clean	85	clean:hyphen-join	ex-|tracted	extracted	pipeline
+C00337	2026-12-15T11:51:20Z	clean	86	clean:running-head	86 The Turba Philosophorum.		pipeline
+C00338	2026-12-15T11:51:20Z	clean	86	clean:hyphen-join	combina-|tion	combination	pipeline
+C00339	2026-12-15T11:51:20Z	clean	87	clean:running-head	The Turba Philosophorum. 87		pipeline
+C00340	2026-12-15T11:51:20Z	clean	87	clean:hyphen-join	con-|strains	constrains	pipeline
+C00341	2026-12-15T11:51:20Z	clean	88	clean:running-head	88 The Turba Philosophorum.		pipeline
+C00342	2026-12-15T11:51:20Z	clean	88	clean:hyphen-join	tinc-|ture	tincture	pipeline
+C00343	2026-12-15T11:51:20Z	clean	89	clean:running-head	The Turba Philosophorum. 89		pipeline
+C00344	2026-12-15T11:51:20Z	clean	89	clean:hyphen-join	re-|moves	removes	pipeline
+C00345	2026-12-15T11:51:20Z	clean	89	clean:hyphen-join	Accord-|ingly	Accordingly	pipeline
+C00346	2026-12-15T11:51:20Z	clean	89	clean:hyphen-join	cook-|ing	cooking	pipeline
+C00347	2026-12-15T11:51:20Z	clean	89	clean:hyphen-join	accord-|ing	according	pipeline
+C00348	2026-12-15T11:51:20Z	clean	89	clean:spacing	Alchemists ; Efflucidinus is a special instance in point. It	Alchemists; Efflucidinus is a special instance in point. It	pipeline
+C00349	2026-12-15T11:51:20Z	clean	90	clean:running-head	go The Turba Philosophorum.		pipeline
+C00350	2026-12-15T11:51:20Z	clean	90	clean:spacing	to posterity. Then he: Willingly ;	to posterity. Then he: Willingly;	pipeline
+C00351	2026-12-15T11:51:20Z	clean	90	clean:hyphen-join	re-|peat	repeat	pipeline
+C00352	2026-12-15T11:51:20Z	clean	91	clean:running-head	The Turba Philosophorum. gi		pipeline
+C00353	2026-12-15T11:51:20Z	clean	91	clean:hyphen-join	ac-|quires	acquires	pipeline
+C00354	2026-12-15T11:51:20Z	clean	92	clean:running-head	92 The Turba Philosophorum.		pipeline
+C00355	2026-12-15T11:51:20Z	clean	92	clean:spacing	Custos saith : I am surprised, O all ye	Custos saith: I am surprised, O all ye	pipeline
+C00356	2026-12-15T11:51:20Z	clean	92	clean:hyphen-join	em-|braced	embraced	pipeline
+C00357	2026-12-15T11:51:20Z	clean	93	clean:running-head	The Turba Philosophorum. 93		pipeline
+C00358	2026-12-15T11:51:20Z	clean	93	clean:hyphen-join	en-|vious	envious	pipeline
+C00359	2026-12-15T11:51:20Z	clean	93	clean:hyphen-join	coin-|like	coinlike	pipeline
+C00360	2026-12-15T11:51:20Z	clean	94	clean:running-head	94 The Turba Philosophorum.		pipeline
+C00361	2026-12-15T11:51:20Z	clean	94	clean:spacing	and roasted until it has become gold ?	and roasted until it has become gold?	pipeline
+C00362	2026-12-15T11:51:20Z	clean	94	clean:spacing	mals ; and so also with flying creatures.	mals; and so also with flying creatures.	pipeline
+C00363	2026-12-15T11:51:20Z	clean	94	clean:hyphen-join	ani-|mals	animals	pipeline
+C00364	2026-12-15T11:51:20Z	clean	95	clean:running-head	The Turba Philosophorum. 95		pipeline
+C00365	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	com-|pendious	compendious	pipeline
+C00366	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	pro-|lixity	prolixity	pipeline
+C00367	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	im-|proved	improved	pipeline
+C00368	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00369	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	under-|standing	understanding	pipeline
+C00370	2026-12-15T11:51:20Z	clean	95	clean:hyphen-join	un-|suitable	unsuitable	pipeline
+C00371	2026-12-15T11:51:20Z	clean	96	clean:running-head	96 The Turba Philosophorum.		pipeline
+C00372	2026-12-15T11:51:20Z	clean	96	clean:spacing	Art is produced between them ; add no	Art is produced between them; add no	pipeline
+C00373	2026-12-15T11:51:20Z	clean	96	clean:hyphen-join	un-|less	unless	pipeline
+C00374	2026-12-15T11:51:20Z	clean	96	clean:spacing	earth ; hard stone and soft stone. It is the flying slave,	earth; hard stone and soft stone. It is the flying slave,	pipeline
+C00375	2026-12-15T11:51:20Z	clean	96	clean:hyphen-join	frag-|ment	fragment	pipeline
+C00376	2026-12-15T11:51:20Z	clean	97	clean:signature	H		pipeline
+C00377	2026-12-15T11:51:20Z	clean	97	clean:running-head	The Turba Philosophorum. 97		pipeline
+C00378	2026-12-15T11:51:20Z	clean	97	clean:hyphen-join	re-|vealed	revealed	pipeline
+C00379	2026-12-15T11:51:20Z	clean	97	clean:hyphen-join	where-|upon	whereupon	pipeline
+C00380	2026-12-15T11:51:20Z	clean	98	clean:running-head	98 The Turba Philosophorum.		pipeline
+C00381	2026-12-15T11:51:20Z	clean	98	clean:spacing	error !	error!	pipeline
+C00382	2026-12-15T11:51:20Z	clean	98	clean:hyphen-join	under-|stand	understand	pipeline
+C00383	2026-12-15T11:51:20Z	clean	98	clean:hyphen-join	cer-|tainly	certainly	pipeline
+C00384	2026-12-15T11:51:20Z	clean	98	clean:hyphen-join	trace-|able	traceable	pipeline
+C00385	2026-12-15T11:51:20Z	clean	99	clean:running-head	The Turba Philosophorum. 99		pipeline
+C00386	2026-12-15T11:51:20Z	clean	99	clean:hyphen-join	ac-|cording	according	pipeline
+C00387	2026-12-15T11:51:20Z	clean	99	clean:hyphen-join	com-|posite	composite	pipeline
+C00388	2026-12-15T11:51:20Z	clean	100	clean:running-head	100 The Turba Philosophorum.		pipeline
+C00389	2026-12-15T11:51:20Z	clean	100	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00390	2026-12-15T11:51:20Z	clean	101	clean:running-head	The Turba Philosophorum. [[D0073]]		pipeline
+C00391	2026-12-15T11:51:20Z	clean	101	clean:hyphen-join	weak-|ness	weakness	pipeline
+C00392	2026-12-15T11:51:20Z	clean	102	clean:running-head	102 The Turba Philosophorum.		pipeline
+C00393	2026-12-15T11:51:20Z	clean	102	clean:hyphen-join	pos-|sessed	possessed	pipeline
+C00394	2026-12-15T11:51:20Z	clean	102	clean:hyphen-join	com-|bine	combine	pipeline
+C00395	2026-12-15T11:51:20Z	clean	102	clean:hyphen-join	cook-|ing	cooking	pipeline
+C00396	2026-12-15T11:51:20Z	clean	103	clean:running-head	The Turba Philosophorum. 103		pipeline
+C00397	2026-12-15T11:51:20Z	clean	103	clean:spacing	answereth : Show, therefore,O Bonellus,	answereth: Show, therefore,O Bonellus,	pipeline
+C00398	2026-12-15T11:51:20Z	clean	103	clean:spacing	And he: [[D0074]] will do so willingly ; it is	And he: [[D0074]] will do so willingly; it is	pipeline
+C00399	2026-12-15T11:51:20Z	clean	103	clean:hyphen-join	man-|ner	manner	pipeline
+C00400	2026-12-15T11:51:20Z	clean	103	clean:hyphen-join	multi-|plied	multiplied	pipeline
+C00401	2026-12-15T11:51:20Z	clean	103	clean:hyphen-join	Simi-|larly	Similarly	pipeline
+C00402	2026-12-15T11:51:20Z	clean	104	clean:running-head	104 The Turba Philosophorum.		pipeline
+C00403	2026-12-15T11:51:20Z	clean	104	clean:hyphen-join	pur-|pose	purpose	pipeline
+C00404	2026-12-15T11:51:20Z	clean	105	clean:running-head	The Turba Philosophorum. 105		pipeline
+C00405	2026-12-15T11:51:20Z	clean	105	clean:spacing	answereth : Thus did the Master order.	answereth: Thus did the Master order.	pipeline
+C00406	2026-12-15T11:51:20Z	clean	105	clean:spacing	the darkness therefrom ; do thou, there-	the darkness therefrom; do thou, there-	pipeline
+C00407	2026-12-15T11:51:20Z	clean	105	clean:hyphen-join	there-|fore	therefore	pipeline
+C00408	2026-12-15T11:51:20Z	clean	105	clean:hyphen-join	pos-|terity	posterity	pipeline
+C00409	2026-12-15T11:51:20Z	clean	105	clean:hyphen-join	fermenta-|tion	fermentation	pipeline
+C00410	2026-12-15T11:51:20Z	clean	105	clean:hyphen-join	deter-|mine	determine	pipeline
+C00411	2026-12-15T11:51:20Z	clean	106	clean:running-head	106 The Turba Philosophorum.		pipeline
+C00412	2026-12-15T11:51:20Z	clean	106	clean:spacing	cension substitutes : “ It seems needful to lay stress upon	cension substitutes: “ It seems needful to lay stress upon	pipeline
+C00413	2026-12-15T11:51:20Z	clean	106	clean:hyphen-join	re-|cension	recension	pipeline
+C00414	2026-12-15T11:51:20Z	clean	107	clean:running-head	The Turba Philosophorum. 107		pipeline
+C00415	2026-12-15T11:51:20Z	clean	108	clean:running-head	108 The Turba Philosophorum.		pipeline
+C00416	2026-12-15T11:51:20Z	clean	108	clean:hyphen-join	any-|thing	anything	pipeline
+C00417	2026-12-15T11:51:20Z	clean	108	clean:spacing	{| The second recension has an important variation :	{| The second recension has an important variation:	pipeline
+C00418	2026-12-15T11:51:20Z	clean	109	clean:running-head	The Turba Philosophorum. 109		pipeline
+C00419	2026-12-15T11:51:20Z	clean	109	clean:hyphen-join	glori-|fied	glorified	pipeline
+C00420	2026-12-15T11:51:20Z	clean	109	clean:hyphen-join	per-|sons	persons	pipeline
+C00421	2026-12-15T11:51:20Z	clean	109	clean:hyphen-join	con-|sequently	consequently	pipeline
+C00422	2026-12-15T11:51:20Z	clean	109	clean:hyphen-join	con-|cealed	concealed	pipeline
+C00423	2026-12-15T11:51:20Z	clean	110	clean:running-head	110 The Turba Philosophorum.		pipeline
+C00424	2026-12-15T11:51:20Z	clean	110	clean:hyphen-join	disin-|tegrate	disintegrate	pipeline
+C00425	2026-12-15T11:51:20Z	clean	110	clean:hyphen-join	not-|bodies	notbodies	pipeline
+C00426	2026-12-15T11:51:20Z	clean	110	clean:hyphen-join	ex-|ceedingly	exceedingly	pipeline
+C00427	2026-12-15T11:51:20Z	clean	110	clean:hyphen-join	con-|tinuous	continuous	pipeline
+C00428	2026-12-15T11:51:20Z	clean	111	clean:running-head	The Turba Philosophorum. III		pipeline
+C00429	2026-12-15T11:51:20Z	clean	111	clean:spacing	sufficient ; there is also required that of Nature, an action	sufficient; there is also required that of Nature, an action	pipeline
+C00430	2026-12-15T11:51:20Z	clean	111	clean:hyphen-join	magnet-|ism	magnetism	pipeline
+C00431	2026-12-15T11:51:20Z	clean	112	clean:running-head	Ii2 The Turba Philosophorum.		pipeline
+C00432	2026-12-15T11:51:20Z	clean	112	clean:hyphen-join	sublima-|tion	sublimation	pipeline
+C00433	2026-12-15T11:51:20Z	clean	112	clean:hyphen-join	there-|fore	therefore	pipeline
+C00434	2026-12-15T11:51:20Z	clean	112	clean:hyphen-join	per-|ceive	perceive	pipeline
+C00435	2026-12-15T11:51:20Z	clean	112	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00436	2026-12-15T11:51:20Z	clean	113	clean:signature	I		pipeline
+C00437	2026-12-15T11:51:20Z	clean	113	clean:running-head	The Turba Philosophorum. 13		pipeline
+C00438	2026-12-15T11:51:20Z	clean	113	clean:spacing	desirous to escape servitude ; then when	desirous to escape servitude; then when	pipeline
+C00439	2026-12-15T11:51:20Z	clean	113	clean:spacing	its spouse ; its beauty is not as it was,	its spouse; its beauty is not as it was,	pipeline
+C00440	2026-12-15T11:51:20Z	clean	113	clean:spacing	wanting perlution ; and forasmuch as in	wanting perlution; and forasmuch as in	pipeline
+C00441	2026-12-15T11:51:20Z	clean	113	clean:hyphen-join	pro-|perties	properties	pipeline
+C00442	2026-12-15T11:51:20Z	clean	114	clean:running-head	II4 The Turba Philosophorum.		pipeline
+C00443	2026-12-15T11:51:20Z	clean	115	clean:running-head	The Turba Philosophorum. 115		pipeline
+C00444	2026-12-15T11:51:20Z	clean	115	clean:hyphen-join	collec-|tion	collection	pipeline
+C00445	2026-12-15T11:51:20Z	clean	116	clean:running-head	116 The Turba Philosophorum.		pipeline
+C00446	2026-12-15T11:51:20Z	clean	116	clean:spacing	water is not water may become water ;	water is not water may become water;	pipeline
+C00447	2026-12-15T11:51:20Z	clean	116	clean:hyphen-join	be-|come	become	pipeline
+C00448	2026-12-15T11:51:20Z	clean	116	clean:hyphen-join	dis-|integrated	disintegrated	pipeline
+C00449	2026-12-15T11:51:20Z	clean	117	clean:running-head	The Turba Philosophorum. 117		pipeline
+C00450	2026-12-15T11:51:20Z	clean	117	clean:hyphen-join	be-|comes	becomes	pipeline
+C00451	2026-12-15T11:51:20Z	clean	117	clean:hyphen-join	with-|out	without	pipeline
+C00452	2026-12-15T11:51:20Z	clean	117	clean:hyphen-join	any-|thing	anything	pipeline
+C00453	2026-12-15T11:51:20Z	clean	117	clean:hyphen-join	There-|fore	Therefore	pipeline
+C00454	2026-12-15T11:51:20Z	clean	118	clean:running-head	118 The Turba Philosophorum.		pipeline
+C00455	2026-12-15T11:51:20Z	clean	119	clean:running-head	The Turba Philosophorum. 119		pipeline
+C00456	2026-12-15T11:51:20Z	clean	119	clean:hyphen-join	Philo-|sophers	Philosophers	pipeline
+C00457	2026-12-15T11:51:20Z	clean	119	clean:hyphen-join	where-|fore	wherefore	pipeline
+C00458	2026-12-15T11:51:20Z	clean	120	clean:running-head	120 The Turba Philosophorum.		pipeline
+C00459	2026-12-15T11:51:20Z	clean	120	clean:spacing	art saying ; otherwise repeat it a second	art saying; otherwise repeat it a second	pipeline
+C00460	2026-12-15T11:51:20Z	clean	120	clean:spacing	ivory, and sandarac ; the medical action of calx of gold ;	ivory, and sandarac; the medical action of calx of gold;	pipeline
+C00461	2026-12-15T11:51:20Z	clean	121	clean:running-head	The Turba Philosophorum. [[D0090]]		pipeline
+C00462	2026-12-15T11:51:20Z	clean	121	clean:spacing	copper ; place with the first part of the	copper; place with the first part of the	pipeline
+C00463	2026-12-15T11:51:20Z	clean	121	clean:hyphen-join	fur-|ther	further	pipeline
+C00464	2026-12-15T11:51:20Z	clean	122	clean:running-head	122 The Turba Philosophorum.		pipeline
+C00465	2026-12-15T11:51:20Z	clean	122	clean:hyphen-join	Notwith-|standing	Notwithstanding	pipeline
+C00466	2026-12-15T11:51:20Z	clean	123	clean:running-head	The Turba Philosophorum. 123		pipeline
+C00467	2026-12-15T11:51:20Z	clean	124	clean:running-head	124 The Turba Philosophorum.		pipeline
+C00468	2026-12-15T11:51:20Z	clean	124	clean:hyphen-join	Be-|ware	Beware	pipeline
+C00469	2026-12-15T11:51:20Z	clean	125	clean:running-head	The Turba Philosophorum. 125		pipeline
+C00470	2026-12-15T11:51:20Z	clean	125	clean:spacing	water are combined, one with another ;	water are combined, one with another;	pipeline
+C00471	2026-12-15T11:51:20Z	clean	125	clean:hyphen-join	Aga-|daimon	Agadaimon	pipeline
+C00472	2026-12-15T11:51:20Z	clean	126	clean:running-head	126 The Turba Philosophorum.		pipeline
+C00473	2026-12-15T11:51:20Z	clean	126	clean:spacing	O Effistus, and hast done excellently !	O Effistus, and hast done excellently!	pipeline
+C00474	2026-12-15T11:51:20Z	clean	126	clean:hyphen-join	an-|swereth	answereth	pipeline
+C00475	2026-12-15T11:51:20Z	clean	127	clean:running-head	The Turba Philosophorum. 127		pipeline
+C00476	2026-12-15T11:51:20Z	clean	127	clean:hyphen-join	there-|fore	therefore	pipeline
+C00477	2026-12-15T11:51:20Z	clean	127	clean:hyphen-join	indis-|pensable	indispensable	pipeline
+C00478	2026-12-15T11:51:20Z	clean	128	clean:running-head	128 The Turba Philosophorum.		pipeline
+C00479	2026-12-15T11:51:20Z	clean	128	clean:spacing	offering ? Now, the regimen is greater	offering? Now, the regimen is greater	pipeline
+C00480	2026-12-15T11:51:20Z	clean	128	clean:hyphen-join	ex-|planation	explanation	pipeline
+C00481	2026-12-15T11:51:20Z	clean	128	clean:hyphen-join	experi-|ment	experiment	pipeline
+C00482	2026-12-15T11:51:20Z	clean	129	clean:running-head	The Turba Philosophorum. 129		pipeline
+C00483	2026-12-15T11:51:20Z	clean	129	clean:hyphen-join	concern-|ing	concerning	pipeline
+C00484	2026-12-15T11:51:20Z	clean	130	clean:running-head	130 The Turba Philosophorum.		pipeline
+C00485	2026-12-15T11:51:20Z	clean	130	clean:hyphen-join	di-|vided	divided	pipeline
+C00486	2026-12-15T11:51:20Z	clean	130	clean:hyphen-join	comming-|ling	commingling	pipeline
+C00487	2026-12-15T11:51:20Z	clean	131	clean:running-head	The Turba Philosophorum. 131		pipeline
+C00488	2026-12-15T11:51:20Z	clean	131	clean:hyphen-join	forth-|with	forthwith	pipeline
+C00489	2026-12-15T11:51:20Z	clean	131	clean:hyphen-join	com-|prehend	comprehend	pipeline
+C00490	2026-12-15T11:51:20Z	clean	132	clean:running-head	132 The Turba Philosophorum.		pipeline
+C00491	2026-12-15T11:51:20Z	clean	132	clean:spacing	Zimont saith : Whatsoever thou hast	Zimont saith: Whatsoever thou hast	pipeline
+C00492	2026-12-15T11:51:20Z	clean	132	clean:hyphen-join	founda-|tion	foundation	pipeline
+C00493	2026-12-15T11:51:20Z	clean	133	clean:running-head	The Turba Philosophorum. 133		pipeline
+C00494	2026-12-15T11:51:20Z	clean	133	clean:hyphen-join	con-|verts	converts	pipeline
+C00495	2026-12-15T11:51:20Z	clean	134	clean:running-head	134 The Turba Philosophorum.		pipeline
+C00496	2026-12-15T11:51:20Z	clean	134	clean:hyphen-join	am-|biguous	ambiguous	pipeline
+C00497	2026-12-15T11:51:20Z	clean	135	clean:running-head	The Turba Philosophorum. 135		pipeline
+C00498	2026-12-15T11:51:20Z	clean	135	clean:hyphen-join	dis-|position	disposition	pipeline
+C00499	2026-12-15T11:51:20Z	clean	135	clean:hyphen-join	there-|fore	therefore	pipeline
+C00500	2026-12-15T11:51:20Z	clean	135	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00501	2026-12-15T11:51:20Z	clean	136	clean:running-head	136 The Turba Philosophorum.		pipeline
+C00502	2026-12-15T11:51:20Z	clean	136	clean:hyphen-join	sub-|lime	sublime	pipeline
+C00503	2026-12-15T11:51:20Z	clean	136	clean:hyphen-join	intro-|duced	introduced	pipeline
+C00504	2026-12-15T11:51:20Z	clean	136	clean:hyphen-join	sub-|limation	sublimation	pipeline
+C00505	2026-12-15T11:51:20Z	clean	136	clean:spacing	+ According to the second recension : “much has been	+ According to the second recension: “much has been	pipeline
+C00506	2026-12-15T11:51:20Z	clean	137	clean:running-head	The Turba Philosophorum. 137		pipeline
+C00507	2026-12-15T11:51:20Z	clean	137	clean:hyphen-join	there-|fore	therefore	pipeline
+C00508	2026-12-15T11:51:20Z	clean	138	clean:running-head	138 The Turba Philosophorum.		pipeline
+C00509	2026-12-15T11:51:20Z	clean	138	clean:spacing	by three names! [[D0106]] answereth :	by three names! [[D0106]] answereth:	pipeline
+C00510	2026-12-15T11:51:20Z	clean	138	clean:hyphen-join	popu-|lace	populace	pipeline
+C00511	2026-12-15T11:51:20Z	clean	139	clean:running-head	The Turba Philosophorum. 139		pipeline
+C00512	2026-12-15T11:51:20Z	clean	139	clean:hyphen-join	Orpi-|ment	Orpiment	pipeline
+C00513	2026-12-15T11:51:20Z	clean	139	clean:spacing	the passage. According to the second recension : “* Some-	the passage. According to the second recension: “* Some-	pipeline
+C00514	2026-12-15T11:51:20Z	clean	139	clean:hyphen-join	Some-|times	Sometimes	pipeline
+C00515	2026-12-15T11:51:20Z	clean	140	clean:running-head	140 The Turba Philosophorum.		pipeline
+C00516	2026-12-15T11:51:20Z	clean	140	clean:hyphen-join	open-|ed	opened	pipeline
+C00517	2026-12-15T11:51:20Z	clean	140	clean:hyphen-join	con-|version	conversion	pipeline
+C00518	2026-12-15T11:51:20Z	clean	141	clean:running-head	The Turba Philosophorum. 141		pipeline
+C00519	2026-12-15T11:51:20Z	clean	141	clean:hyphen-join	Philo-|sopher	Philosopher	pipeline
+C00520	2026-12-15T11:51:20Z	clean	142	clean:running-head	142 The Turba Philosophorum.		pipeline
+C00521	2026-12-15T11:51:20Z	clean	142	clean:hyphen-join	in-|corporeals	incorporeals	pipeline
+C00522	2026-12-15T11:51:20Z	clean	142	clean:hyphen-join	con-|sequently	consequently	pipeline
+C00523	2026-12-15T11:51:20Z	clean	142	clean:hyphen-join	re-|ceives	receives	pipeline
+C00524	2026-12-15T11:51:20Z	clean	142	clean:hyphen-join	over-|comes	overcomes	pipeline
+C00525	2026-12-15T11:51:20Z	clean	143	clean:running-head	The Turba Philosophorum. 143		pipeline
+C00526	2026-12-15T11:51:20Z	clean	143	clean:spacing	calumniated. And he : Rubigo is accord-	calumniated. And he: Rubigo is accord-	pipeline
+C00527	2026-12-15T11:51:20Z	clean	143	clean:hyphen-join	ficti-|tious	fictitious	pipeline
+C00528	2026-12-15T11:51:20Z	clean	143	clean:hyphen-join	accord-|ing	according	pipeline
+C00529	2026-12-15T11:51:20Z	clean	143	clean:hyphen-join	there-|fore	therefore	pipeline
+C00530	2026-12-15T11:51:20Z	clean	143	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00531	2026-12-15T11:51:20Z	clean	144	clean:running-head	144 The Turba Philosophorum.		pipeline
+C00532	2026-12-15T11:51:20Z	clean	144	clean:hyphen-join	genera-|tions	generations	pipeline
+C00533	2026-12-15T11:51:20Z	clean	145	clean:running-head	The Turba Philosophorum. 145		pipeline
+C00534	2026-12-15T11:51:20Z	clean	145	clean:hyphen-join	con-|junction	conjunction	pipeline
+C00535	2026-12-15T11:51:20Z	clean	145	clean:spacing	with yellow sulphur ; red smoke, which is orpiment; smoke	with yellow sulphur; red smoke, which is orpiment; smoke	pipeline
+C00536	2026-12-15T11:51:20Z	clean	145	clean:spacing	of extreme subtlety, of which the Latin Geber discourses ;	of extreme subtlety, of which the Latin Geber discourses;	pipeline
+C00537	2026-12-15T11:51:20Z	clean	145	clean:spacing	* Otherwise : ‘the nature rejoices therein.”	* Otherwise: ‘the nature rejoices therein.”	pipeline
+C00538	2026-12-15T11:51:20Z	clean	146	clean:running-head	146 The Turba Philosophorum.		pipeline
+C00539	2026-12-15T11:51:20Z	clean	146	clean:hyphen-join	Philo-|sophers	Philosophers	pipeline
+C00540	2026-12-15T11:51:20Z	clean	146	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00541	2026-12-15T11:51:20Z	clean	146	clean:spacing	and yellowing an igneous regeneration ; for some of these	and yellowing an igneous regeneration; for some of these	pipeline
+C00542	2026-12-15T11:51:20Z	clean	146	clean:hyphen-join	re-|generate	regenerate	pipeline
+C00543	2026-12-15T11:51:20Z	clean	147	clean:running-head	The Turba Philosophorum. 147		pipeline
+C00544	2026-12-15T11:51:20Z	clean	147	clean:hyphen-join	compo-|sition	composition	pipeline
+C00545	2026-12-15T11:51:20Z	clean	147	clean:hyphen-join	sub-|limation	sublimation	pipeline
+C00546	2026-12-15T11:51:20Z	clean	148	clean:running-head	148 The Turba Philosophorum.		pipeline
+C00547	2026-12-15T11:51:20Z	clean	148	clean:spacing	of Morien, says sententiously : The ferment of gold is	of Morien, says sententiously: The ferment of gold is	pipeline
+C00548	2026-12-15T11:51:20Z	clean	148	clean:hyphen-join	state-|ment	statement	pipeline
+C00549	2026-12-15T11:51:20Z	clean	148	clean:hyphen-join	Philo-|sophers	Philosophers	pipeline
+C00550	2026-12-15T11:51:20Z	clean	149	clean:running-head	The Turba Philosophorum. 149		pipeline
+C00551	2026-12-15T11:51:20Z	clean	149	clean:hyphen-join	Philoso-|phers	Philosophers	pipeline
+C00552	2026-12-15T11:51:20Z	clean	149	clean:hyphen-join	sub-|stitutes	substitutes	pipeline
+C00553	2026-12-15T11:51:20Z	clean	150	clean:running-head	150 The Turba Philosophorum.		pipeline
+C00554	2026-12-15T11:51:20Z	clean	150	clean:hyphen-join	genera-|tions	generations	pipeline
+C00555	2026-12-15T11:51:20Z	clean	150	clean:hyphen-join	con-|tains	contains	pipeline
+C00556	2026-12-15T11:51:20Z	clean	150	clean:hyphen-join	subli-|mation	sublimation	pipeline
+C00557	2026-12-15T11:51:20Z	clean	150	clean:hyphen-join	reduc-|tion	reduction	pipeline
+C00558	2026-12-15T11:51:20Z	clean	150	clean:hyphen-join	distilla-|tion	distillation	pipeline
+C00559	2026-12-15T11:51:20Z	clean	151	clean:running-head	The Turba Philosophorum. 151		pipeline
+C00560	2026-12-15T11:51:20Z	clean	151	clean:hyphen-join	pro-|ceed	proceed	pipeline
+C00561	2026-12-15T11:51:20Z	clean	151	clean:hyphen-join	sub-|limed	sublimed	pipeline
+C00562	2026-12-15T11:51:20Z	clean	152	clean:running-head	152 The Turba Philosophorum.		pipeline
+C00563	2026-12-15T11:51:20Z	clean	152	clean:hyphen-join	regi-|men	regimen	pipeline
+C00564	2026-12-15T11:51:20Z	clean	152	clean:hyphen-join	investi-|gators	investigators	pipeline
+C00565	2026-12-15T11:51:20Z	clean	153	clean:running-head	The Turba Philosophorum. 153		pipeline
+C00566	2026-12-15T11:51:20Z	clean	153	clean:hyphen-join	de-|scription	description	pipeline
+C00567	2026-12-15T11:51:20Z	clean	153	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00568	2026-12-15T11:51:20Z	clean	153	clean:hyphen-join	be-|hoves	behoves	pipeline
+C00569	2026-12-15T11:51:20Z	clean	154	clean:running-head	154 The Turba Philosophorum.		pipeline
+C00570	2026-12-15T11:51:20Z	clean	154	clean:hyphen-join	not-|bodies	notbodies	pipeline
+C00571	2026-12-15T11:51:20Z	clean	154	clean:hyphen-join	sul-|phur	sulphur	pipeline
+C00572	2026-12-15T11:51:20Z	clean	154	clean:spacing	* Otherwise : ‘‘ which flower of copper they have called	* Otherwise: ‘‘ which flower of copper they have called	pipeline
+C00573	2026-12-15T11:51:20Z	clean	155	clean:running-head	The Turba Philosophorum. 155		pipeline
+C00574	2026-12-15T11:51:20Z	clean	155	clean:hyphen-join	any-|thing	anything	pipeline
+C00575	2026-12-15T11:51:20Z	clean	156	clean:running-head	156 The Turba Philosophorum.		pipeline
+C00576	2026-12-15T11:51:20Z	clean	156	clean:spacing	whitened ; then truly the Philosophers	whitened; then truly the Philosophers	pipeline
+C00577	2026-12-15T11:51:20Z	clean	156	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00578	2026-12-15T11:51:20Z	clean	157	clean:running-head	The Turba Philosophorum. 157		pipeline
+C00579	2026-12-15T11:51:20Z	clean	157	clean:hyphen-join	Multiplica-|tion	Multiplication	pipeline
+C00580	2026-12-15T11:51:20Z	clean	157	clean:hyphen-join	Pseudo-|Democritus	PseudoDemocritus	pipeline
+C00581	2026-12-15T11:51:20Z	clean	157	clean:hyphen-join	Chryso-|corallos	Chrysocorallos	pipeline
+C00582	2026-12-15T11:51:20Z	clean	157	clean:hyphen-join	Chryso-|coral	Chrysocoral	pipeline
+C00583	2026-12-15T11:51:20Z	clean	158	clean:running-head	158 The Turba Philosophorum.		pipeline
+C00584	2026-12-15T11:51:20Z	clean	158	clean:spacing	marble ; this the envious call Ethelia,	marble; this the envious call Ethelia,	pipeline
+C00585	2026-12-15T11:51:20Z	clean	158	clean:hyphen-join	quick-|silver	quicksilver	pipeline
+C00586	2026-12-15T11:51:20Z	clean	158	clean:hyphen-join	Philo-|sophers	Philosophers	pipeline
+C00587	2026-12-15T11:51:20Z	clean	158	clean:hyphen-join	substi-|tuted	substituted	pipeline
+C00588	2026-12-15T11:51:20Z	clean	159	clean:running-head	The Turba Philosophorum. 159		pipeline
+C00589	2026-12-15T11:51:20Z	clean	159	clean:hyphen-join	other-|wise	otherwise	pipeline
+C00590	2026-12-15T11:51:20Z	clean	159	clean:hyphen-join	quick-|silver	quicksilver	pipeline
+C00591	2026-12-15T11:51:20Z	clean	160	clean:running-head	160 The Turba Philosophorum.		pipeline
+C00592	2026-12-15T11:51:20Z	clean	160	clean:spacing	flowers in a gentle fire and with earth ;	flowers in a gentle fire and with earth;	pipeline
+C00593	2026-12-15T11:51:20Z	clean	160	clean:hyphen-join	there-|fore	therefore	pipeline
+C00594	2026-12-15T11:51:20Z	clean	161	clean:signature	M		pipeline
+C00595	2026-12-15T11:51:20Z	clean	161	clean:running-head	The Turba Philosophorum. 161		pipeline
+C00596	2026-12-15T11:51:20Z	clean	161	clean:spacing	envy ? Hence we deal in many ways	envy? Hence we deal in many ways	pipeline
+C00597	2026-12-15T11:51:20Z	clean	162	clean:running-head	162 The Turba Philosophorum.		pipeline
+C00598	2026-12-15T11:51:20Z	clean	162	clean:hyphen-join	pre-|vents	prevents	pipeline
+C00599	2026-12-15T11:51:20Z	clean	162	clean:hyphen-join	Philo-|sophers	Philosophers	pipeline
+C00600	2026-12-15T11:51:20Z	clean	162	clean:hyphen-join	con-|cerning	concerning	pipeline
+C00601	2026-12-15T11:51:20Z	clean	162	clean:hyphen-join	There-|fore	Therefore	pipeline
+C00602	2026-12-15T11:51:20Z	clean	163	clean:running-head	The Turba Philosophorum. 163		pipeline
+C00603	2026-12-15T11:51:20Z	clean	163	clean:hyphen-join	ex-|plain	explain	pipeline
+C00604	2026-12-15T11:51:20Z	clean	163	clean:hyphen-join	ponder-|ous	ponderous	pipeline
+C00605	2026-12-15T11:51:20Z	clean	163	clean:hyphen-join	under-|stood	understood	pipeline
+C00606	2026-12-15T11:51:20Z	clean	164	clean:running-head	164 The Turba Philosophorum.		pipeline
+C00607	2026-12-15T11:51:20Z	clean	164	clean:hyphen-join	de-|sired	desired	pipeline
+C00608	2026-12-15T11:51:20Z	clean	165	clean:running-head	The Turba Philosophorum. 165		pipeline
+C00609	2026-12-15T11:51:20Z	clean	166	clean:running-head	166 The Turba Philosophorum.		pipeline
+C00610	2026-12-15T11:51:20Z	clean	166	clean:hyphen-join	gene-|rated	generated	pipeline
+C00611	2026-12-15T11:51:20Z	clean	166	clean:hyphen-join	there-|fore	therefore	pipeline
+C00612	2026-12-15T11:51:20Z	clean	167	clean:running-head	The Turba Philosophorum. 167		pipeline
+C00613	2026-12-15T11:51:20Z	clean	168	clean:running-head	168 The Turba Philosophorum.		pipeline
+C00614	2026-12-15T11:51:20Z	clean	168	clean:hyphen-join	pos-|terity	posterity	pipeline
+C00615	2026-12-15T11:51:20Z	clean	168	clean:spacing	} Otherwise the spirit ; it is probably a misreading.	} Otherwise the spirit; it is probably a misreading.	pipeline
+C00616	2026-12-15T11:51:20Z	clean	169	clean:running-head	The Turba Philosophorum. 169		pipeline
+C00617	2026-12-15T11:51:20Z	clean	170	clean:running-head	170 The Turba Philosophorum.		pipeline
+C00618	2026-12-15T11:51:20Z	clean	170	clean:hyphen-join	there-|fore	therefore	pipeline
+C00619	2026-12-15T11:51:20Z	clean	170	clean:hyphen-join	there-|with	therewith	pipeline
+C00620	2026-12-15T11:51:20Z	clean	171	clean:running-head	The Turba Philosophorum. 171		pipeline
+C00621	2026-12-15T11:51:20Z	clean	171	clean:hyphen-join	After-|wards	Afterwards	pipeline
+C00622	2026-12-15T11:51:20Z	clean	172	clean:running-head	172 The Turba Philosophorum.		pipeline
+C00623	2026-12-15T11:51:20Z	clean	172	clean:spacing	conjoined nor cooked in the chimney ;	conjoined nor cooked in the chimney;	pipeline
+C00624	2026-12-15T11:51:20Z	clean	172	clean:hyphen-join	am-|biguously	ambiguously	pipeline
+C00625	2026-12-15T11:51:20Z	clean	172	clean:hyphen-join	be-|cause	because	pipeline
+C00626	2026-12-15T11:51:20Z	clean	172	clean:hyphen-join	dili-|gently	diligently	pipeline
+C00627	2026-12-15T11:51:20Z	clean	173	clean:running-head	The Turba Philosophorum. 173		pipeline
+C00628	2026-12-15T11:51:20Z	clean	173	clean:spacing	already liquefied ; while on the lid of	already liquefied; while on the lid of	pipeline
+C00629	2026-12-15T11:51:20Z	clean	173	clean:hyphen-join	con-|nection	connection	pipeline
+C00630	2026-12-15T11:51:20Z	clean	173	clean:hyphen-join	oc-|cidental	occidental	pipeline
+C00631	2026-12-15T11:51:20Z	clean	174	clean:running-head	174 The Turba Philosophorum.		pipeline
+C00632	2026-12-15T11:51:20Z	clean	174	clean:hyphen-join	death-|dealer	deathdealer	pipeline
+C00633	2026-12-15T11:51:20Z	clean	174	clean:hyphen-join	con-|gealed	congealed	pipeline
+C00634	2026-12-15T11:51:20Z	clean	175	clean:running-head	The Turba Philosophorum. [[D0131]]		pipeline
+C00635	2026-12-15T11:51:20Z	clean	175	clean:hyphen-join	appro-|priately	appropriately	pipeline
+C00636	2026-12-15T11:51:20Z	clean	175	clean:hyphen-join	disposi-|tion	disposition	pipeline
+C00637	2026-12-15T11:51:20Z	clean	176	clean:running-head	176 The Turba Philosophorum.		pipeline
+C00638	2026-12-15T11:51:20Z	clean	176	clean:hyphen-join	perfec-|tion	perfection	pipeline
+C00639	2026-12-15T11:51:20Z	clean	176	clean:hyphen-join	say-|ings	sayings	pipeline
+C00640	2026-12-15T11:51:20Z	clean	177	clean:signature	N		pipeline
+C00641	2026-12-15T11:51:20Z	clean	177	clean:running-head	The Turba Philosophorum. 177		pipeline
+C00642	2026-12-15T11:51:20Z	clean	177	clean:spacing	The Tursa answereth : O Theophilus,	The Tursa answereth: O Theophilus,	pipeline
+C00643	2026-12-15T11:51:20Z	clean	177	clean:hyphen-join	be-|comes	becomes	pipeline
+C00644	2026-12-15T11:51:20Z	clean	177	clean:hyphen-join	com-|plete	complete	pipeline
+C00645	2026-12-15T11:51:20Z	clean	178	clean:running-head	178 The Turba Philosophorum.		pipeline
+C00646	2026-12-15T11:51:20Z	clean	179	clean:running-head	The Turba Philosophorum. 179		pipeline
+C00647	2026-12-15T11:51:20Z	clean	179	clean:hyphen-join	behold-|ing	beholding	pipeline
+C00648	2026-12-15T11:51:20Z	clean	179	clean:hyphen-join	dis-|ciples	disciples	pipeline
+C00649	2026-12-15T11:51:20Z	clean	180	clean:running-head	180 The Turba Philosophorum.		pipeline
+C00650	2026-12-15T11:51:20Z	clean	181	clean:running-head	The Turba Philosophorum. 181		pipeline
+C00651	2026-12-15T11:51:20Z	clean	181	clean:hyphen-join	con-|venient	convenient	pipeline
+C00652	2026-12-15T11:51:20Z	clean	181	clean:hyphen-join	where-|fore	wherefore	pipeline
+C00653	2026-12-15T11:51:20Z	clean	181	clean:hyphen-join	un-|translatable	untranslatable	pipeline
+C00654	2026-12-15T11:51:20Z	clean	182	clean:running-head	182 The Turba Philosophorum.		pipeline
+C00655	2026-12-15T11:51:20Z	clean	182	clean:hyphen-join	con-|joined	conjoined	pipeline
+C00656	2026-12-15T11:51:20Z	clean	183	clean:running-head	The Turba Philosophorum. 183		pipeline
+C00657	2026-12-15T11:51:20Z	clean	183	clean:hyphen-join	there-|fore	therefore	pipeline
+C00658	2026-12-15T11:51:20Z	clean	183	clean:hyphen-join	pro-|cess	process	pipeline
+C00659	2026-12-15T11:51:20Z	clean	183	clean:hyphen-join	recog-|nised	recognised	pipeline
+C00660	2026-12-15T11:51:20Z	clean	184	clean:running-head	184 The Turba Philosophorum.		pipeline
+C00661	2026-12-15T11:51:20Z	clean	185	clean:running-head	The Turba Philosophorum. 185		pipeline
+C00662	2026-12-15T11:51:20Z	clean	185	clean:hyphen-join	separa-|ted	separated	pipeline
+C00663	2026-12-15T11:51:20Z	clean	186	clean:running-head	186 The Turba Philosophorum.		pipeline
+C00664	2026-12-15T11:51:20Z	clean	186	clean:hyphen-join	pos-|terity	posterity	pipeline
+C00665	2026-12-15T11:51:20Z	clean	186	clean:hyphen-join	coagu-|lated	coagulated	pipeline
+C00666	2026-12-15T11:51:20Z	clean	187	clean:running-head	The Turba Philosophorum. 187		pipeline
+C00667	2026-12-15T11:51:20Z	clean	187	clean:hyphen-join	to-|gether	together	pipeline
+C00668	2026-12-15T11:51:20Z	clean	188	clean:running-head	188 The Turba Philosophorum.		pipeline
+C00669	2026-12-15T11:51:20Z	clean	188	clean:hyphen-join	in-|vestigators	investigators	pipeline
+C00670	2026-12-15T11:51:20Z	clean	188	clean:hyphen-join	every-|thing	everything	pipeline
+C00671	2026-12-15T11:51:20Z	clean	189	clean:running-head	The Turba Philosophorum. 189		pipeline
+C00672	2026-12-15T11:51:20Z	clean	189	clean:hyphen-join	combus-|tion	combustion	pipeline
+C00673	2026-12-15T11:51:20Z	clean	190	clean:running-head	[[D0143]] The Turba Philosophorum.		pipeline
+C00674	2026-12-15T11:51:20Z	clean	190	clean:hyphen-join	Philoso-|pher	Philosopher	pipeline
+C00675	2026-12-15T11:51:20Z	clean	190	clean:hyphen-join	com-|posite	composite	pipeline
+C00676	2026-12-15T11:51:20Z	clean	190	clean:hyphen-join	non-|liquid	nonliquid	pipeline
+C00677	2026-12-15T11:51:20Z	clean	191	clean:running-head	The Turba Philosophorum. [[D0144]]		pipeline
+C00678	2026-12-15T11:51:20Z	clean	191	clean:hyphen-join	regi-|men	regimen	pipeline
+C00679	2026-12-15T11:51:20Z	clean	191	clean:hyphen-join	Mag-|nesia	Magnesia	pipeline
+C00680	2026-12-15T11:51:20Z	clean	192	clean:running-head	192 The Turba Philosophorum.		pipeline
+C00681	2026-12-15T11:51:20Z	clean	192	clean:hyphen-join	Philo-|sopher	Philosopher	pipeline
+C00682	2026-12-15T11:51:20Z	clean	193	clean:running-head	The Turba Philosophorum. 193		pipeline
+C00683	2026-12-15T11:51:20Z	clean	193	clean:hyphen-join	Where-|fore	Wherefore	pipeline
+C00684	2026-12-15T11:51:20Z	clean	194	clean:running-head	194 The Turba Philosophorum.		pipeline
+C00685	2026-12-15T11:51:20Z	clean	194	clean:spacing	ounces ; pound with white vinegar, and	ounces; pound with white vinegar, and	pipeline
+C00686	2026-12-15T11:51:20Z	clean	194	clean:hyphen-join	in-|vestigators	investigators	pipeline
+C00687	2026-12-15T11:51:20Z	clean	194	clean:hyphen-join	there-|fore	therefore	pipeline
+C00688	2026-12-15T11:51:20Z	clean	194	clean:hyphen-join	per-|formed	performed	pipeline
+C00689	2026-12-15T11:51:20Z	clean	195	clean:running-head	The Turba Philosophorum. 195		pipeline
+C00690	2026-12-15T11:51:20Z	clean	195	clean:hyphen-join	con-|gealed	congealed	pipeline
+C00691	2026-12-15T11:51:20Z	clean	195	clean:hyphen-join	per-|fecting	perfecting	pipeline
+C00692	2026-12-15T11:51:20Z	clean	195	clean:hyphen-join	dis-|position	disposition	pipeline
+C00693	2026-12-15T11:51:20Z	clean	195	clean:hyphen-join	good-|ness	goodness	pipeline
+C00694	2026-12-15T11:51:20Z	clean	196	clean:running-head	196 The Turba Philosophorum.		pipeline
+C00695	2026-12-15T11:51:20Z	clean	196	clean:hyphen-join	be-|hoves	behoves	pipeline
+C00696	2026-12-15T11:51:20Z	clean	197	clean:running-head	The Turba Philosophorum. 197		pipeline
+C00697	2026-12-15T11:51:20Z	clean	197	clean:hyphen-join	ex-|tracted	extracted	pipeline
+C00698	2026-12-15T11:51:20Z	clean	198	clean:running-head	198 The Turba Philosophorum.		pipeline
+C00699	2026-12-15T11:51:20Z	clean	198	clean:hyphen-join	investi-|gators	investigators	pipeline
+C00700	2026-12-15T11:51:20Z	clean	198	clean:hyphen-join	enu-|merated	enumerated	pipeline
+C00701	2026-12-15T11:51:20Z	clean	199	clean:running-head	The Turba Philosophorum. 199		pipeline
+C00702	2026-12-15T11:51:20Z	clean	200	clean:running-head	200 The Turba Philosophorum.		pipeline
+C00703	2026-12-15T11:51:20Z	clean	200	clean:spacing	hath described this sulphureous water !	hath described this sulphureous water!	pipeline
+C00704	2026-12-15T11:51:20Z	clean	200	clean:hyphen-join	tinge-|ing	tingeing	pipeline
+C00705	2026-12-15T11:51:20Z	clean	200	clean:hyphen-join	compo-|sition	composition	pipeline
+C00706	2026-12-15T11:51:20Z	clean	201	clean:running-head	The Turba Philosophorum. 201		pipeline
+C00707	2026-12-15T11:51:20Z	clean	201	clean:hyphen-join	com-|position	composition	pipeline
+C00708	2026-12-15T11:51:20Z	clean	201	clean:hyphen-join	two-|fold	twofold	pipeline
+C00709	2026-12-15T11:51:20Z	clean	201	clean:hyphen-join	orpi-|ment	orpiment	pipeline
+C00710	2026-12-15T11:51:20Z	clean	201	clean:spacing	rostrum or rostellum of the alembic ?	rostrum or rostellum of the alembic?	pipeline
+C00711	2026-12-15T11:51:20Z	clean	201	clean:hyphen-join	com-|bination	combination	pipeline
+C00712	2026-12-15T11:51:20Z	clean	201	clean:hyphen-join	per-|fectly	perfectly	pipeline
+C00713	2026-12-15T11:51:20Z	clean	202	clean:running-head	202 The Turba Philosophorum.		pipeline
+C00714	2026-12-15T11:51:20Z	clean	203	clean:running-head	The Turba Philosophorum. 203		pipeline
+C00715	2026-12-15T11:51:20Z	clean	203	clean:spacing	read in the sayings of the philosophers :	read in the sayings of the philosophers:	pipeline
+C00716	2026-12-15T11:51:20Z	clean	204	clean:running-head	204 The Turba Philosophorum.		pipeline
+C00717	2026-12-15T11:51:20Z	clean	205	clean:running-head	The Turba Philosophorum. 205		pipeline
+C00718	2026-12-15T11:51:20Z	clean	205	clean:hyphen-join	how-|ever	however	pipeline
+C00719	2026-12-15T11:51:20Z	clean	206	clean:running-head	206 The Turba Philosophorum.		pipeline
+C00720	2026-12-15T11:51:20Z	clean	206	clean:spacing	black ; separate the soul and the water	black; separate the soul and the water	pipeline
+C00721	2026-12-15T11:51:20Z	clean	207	clean:running-head	The Turba Philosophorum. 207		pipeline
+C00722	2026-12-15T11:51:20Z	clean	207	clean:hyphen-join	coagu-|lated	coagulated	pipeline
+C00723	2026-12-15T11:51:21Z	structure	1	structure:footnote-mark	"	*	pipeline
+C00724	2026-12-15T11:51:21Z	structure	1	structure:footnote	*	^[An ancient gloss describes Arisieus as the son of …]	pipeline
+C00725	2026-12-15T11:51:21Z	structure	2	structure:footnote-mark	"	*	pipeline
+C00726	2026-12-15T11:51:21Z	structure	2	structure:footnote	*	^[The Greex alchemists of the Byzantine Collection m…]	pipeline
+C00727	2026-12-15T11:51:21Z	structure	2	structure:footnote	t	^[The French version of Salmon has the following dis…]	pipeline
+C00728	2026-12-15T11:51:21Z	structure	3	structure:footnote-continued		Occult Philosophy. But Pythagoras commanded his scholar, Exi	pipeline
+C00729	2026-12-15T11:51:21Z	structure	3	structure:footnote	*	^[The same French Translation interprets this obscur…]	pipeline
+C00730	2026-12-15T11:51:21Z	structure	6	structure:footnote-mark	[[D0007]]	*	pipeline
+C00731	2026-12-15T11:51:21Z	structure	6	structure:footnote	*	^[SIMUar Comparison [[D0008]] the [[D0009]] of Crate…]	pipeline
+C00732	2026-12-15T11:51:21Z	structure	7	structure:footnote-mark	[[D0011]]	*	pipeline
+C00733	2026-12-15T11:51:21Z	structure	7	structure:footnote	*	^[[[D0011]] original is pretas [[D0012]] ratio, but …]	pipeline
+C00734	2026-12-15T11:51:21Z	structure	7	clean:hyphen-page	con-|stituted	constituted	pipeline
+C00735	2026-12-15T11:51:21Z	structure	9	structure:footnote	*	^[* You have been told... that the ancients discours…]	pipeline
+C00736	2026-12-15T11:51:21Z	structure	11	structure:footnote	*	^[The allegory of the philosophical egg can be trace…]	pipeline
+C00737	2026-12-15T11:51:21Z	structure	14	structure:footnote-mark	“	*	pipeline
+C00738	2026-12-15T11:51:21Z	structure	14	structure:footnote	*	^[Whether the age indicated is that of the Indian an…]	pipeline
+C00739	2026-12-15T11:51:21Z	structure	15	structure:footnote-continued		Democritus, who, accordingly, [[D0018]] merely as & promisin	pipeline
+C00740	2026-12-15T11:51:21Z	structure	17	structure:footnote	*	^[The shortened version of the second Recension offe…]	pipeline
+C00741	2026-12-15T11:51:21Z	structure	18	structure:footnote-continued		follows :—‘‘ Two natures alone are described by Lucas, one o	pipeline
+C00742	2026-12-15T11:51:21Z	structure	19	structure:footnote-mark	“	*	pipeline
+C00743	2026-12-15T11:51:21Z	structure	19	structure:footnote	*	^[In the Book of [[D0021]] one of the genuine Arabia…]	pipeline
+C00744	2026-12-15T11:51:21Z	structure	21	structure:footnote	*	^[The treatise of Olympiodorus On the Sacred Art obs…]	pipeline
+C00745	2026-12-15T11:51:21Z	structure	21	clean:hyphen-page	crea-|tures	creatures	pipeline
+C00746	2026-12-15T11:51:21Z	structure	22	structure:footnote-continued		terms him virgin earth, igneous earth, carnal earth, and san	pipeline
+C00747	2026-12-15T11:51:21Z	structure	22	structure:footnote	*	^[The nature of the angels, and the question whether…]	pipeline
+C00748	2026-12-15T11:51:21Z	structure	23	structure:footnote-continued		the fallen angels; it is to them that the tradition of the a	pipeline
+C00749	2026-12-15T11:51:21Z	structure	25	structure:footnote	*	^[The necessity of concealing the Art is one of the …]	pipeline
+C00750	2026-12-15T11:51:21Z	structure	27	structure:footnote-continued		meditate very carefully. And the	pipeline
+C00751	2026-12-15T11:51:21Z	structure	28	structure:footnote	*	^[At this point there appears to be a sudden transit…]	pipeline
+C00752	2026-12-15T11:51:21Z	structure	28	structure:footnote	t	^[The philosophical copper is a subject of continual…]	pipeline
+C00753	2026-12-15T11:51:21Z	structure	29	structure:footnote	*	^[M. Berthelot has pointed out that the use of the t…]	pipeline
+C00754	2026-12-15T11:51:21Z	structure	29	structure:footnote	t	^[Numerous preparations for whitening and reddening …]	pipeline
+C00755	2026-12-15T11:51:21Z	structure	30	structure:footnote	*	^[In this instance the term appears to be used as th…]	pipeline
+C00756	2026-12-15T11:51:21Z	structure	30	structure:footnote	t	^[Pelagus, cited by Olympiodorus in the Treatise on …]	pipeline
+C00757	2026-12-15T11:51:21Z	structure	30	structure:footnote	§	^[The reference is apparently to the closing of the …]	pipeline
+C00758	2026-12-15T11:51:21Z	structure	34	structure:footnote	*	^[Mercury, according to the Greek Epistle of synesiu…]	pipeline
+C00759	2026-12-15T11:51:21Z	structure	34	structure:footnote	f	^[The Magnesia of Alchemy is not common Magnesia, an…]	pipeline
+C00760	2026-12-15T11:51:21Z	structure	34	structure:footnote	}	^[The formulz which are so frequently repeated in th…]	pipeline
+C00761	2026-12-15T11:51:21Z	structure	35	structure:footnote-continued		overcomes nature: Nature contains Nature: Nature is ruled by	pipeline
+C00762	2026-12-15T11:51:21Z	structure	35	structure:footnote	*	^[These alchemical Grand Antiphons in O are either l…]	pipeline
+C00763	2026-12-15T11:51:21Z	structure	36	structure:footnote	*	^[sulphur, Mercury, and salt figure in ail [[D0029]]…]	pipeline
+C00764	2026-12-15T11:51:21Z	structure	37	structure:footnote-mark	“	*	pipeline
+C00765	2026-12-15T11:51:21Z	structure	37	structure:footnote	*	^[& further insight into the artificial character of…]	pipeline
+C00766	2026-12-15T11:51:21Z	structure	37	structure:footnote	t	^[It should be noted in this connection that the att…]	pipeline
+C00767	2026-12-15T11:51:21Z	structure	38	structure:footnote-mark	~	*	pipeline
+C00768	2026-12-15T11:51:21Z	structure	38	structure:footnote	*	^[£he second recension reads: “Ye shall impose upon …]	pipeline
+C00769	2026-12-15T11:51:21Z	structure	38	structure:footnote	t	^[The alternative reading is: ‘‘ Therefore Nature al…]	pipeline
+C00770	2026-12-15T11:51:21Z	structure	39	structure:footnote	*	^[The alternative reading 1s: ‘‘ until it shall beco…]	pipeline
+C00771	2026-12-15T11:51:21Z	structure	39	clean:hyphen-page	What-|soever	Whatsoever	pipeline
+C00772	2026-12-15T11:51:21Z	structure	40	structure:footnote-mark	[[D0032]]	*	pipeline
+C00773	2026-12-15T11:51:21Z	structure	40	structure:footnote	*	^[[[D0032]] endeavoured honestly to explain all the …]	pipeline
+C00774	2026-12-15T11:51:21Z	structure	42	structure:footnote-mark	“	*	pipeline
+C00775	2026-12-15T11:51:21Z	structure	42	structure:footnote	*	^[The shorter recension reads: ** concerning the har…]	pipeline
+C00776	2026-12-15T11:51:21Z	structure	42	structure:footnote	t	^[According to the second recension, the subject in …]	pipeline
+C00777	2026-12-15T11:51:21Z	structure	43	structure:footnote	*	^[Zosimus explains that the uncommunicated mystery w…]	pipeline
+C00778	2026-12-15T11:51:21Z	structure	44	structure:footnote	*	^[The second recension adds: “that is, after the man…]	pipeline
+C00779	2026-12-15T11:51:21Z	structure	44	structure:footnote	t	^[The second recension has a preferable reading: “ Y…]	pipeline
+C00780	2026-12-15T11:51:21Z	structure	46	structure:footnote-mark	D0035 …*	*	pipeline
+C00781	2026-12-15T11:51:21Z	structure	46	structure:footnote	*	^[In the second recension the name is Assuberes.…]	pipeline
+C00782	2026-12-15T11:51:21Z	structure	46	structure:footnote	t	^[A Formula of the Greek Alchemists: Sulphurs are ma…]	pipeline
+C00783	2026-12-15T11:51:21Z	structure	47	structure:footnote	*	^[This process, worded in the language of the Tyrian…]	pipeline
+C00784	2026-12-15T11:51:21Z	structure	48	structure:footnote-continued		Mystic Questions of Democritus. In this, also, urine plays a	pipeline
+C00785	2026-12-15T11:51:21Z	structure	48	structure:footnote	*	^[The use of sea water is specified in one of the De…]	pipeline
+C00786	2026-12-15T11:51:21Z	structure	48	structure:footnote	t	^[The second recension reads: “ until it shall becom…]	pipeline
+C00787	2026-12-15T11:51:21Z	structure	49	structure:footnote	*	^[The second recension reads: ‘ with water of snow.”…]	pipeline
+C00788	2026-12-15T11:51:21Z	structure	50	structure:footnote-mark	”	*	pipeline
+C00789	2026-12-15T11:51:21Z	structure	50	structure:footnote	*	^[The second recension substitutes Luna for Lana, [[…]	pipeline
+C00790	2026-12-15T11:51:21Z	structure	50	structure:footnote	t	^[The one nature, the one matter, the one way, are a…]	pipeline
+C00791	2026-12-15T11:51:21Z	structure	51	structure:footnote-continued		work, Says the [[D0040]] of [[D0041]] “ Lhe UNE furnishes bl	pipeline
+C00792	2026-12-15T11:51:21Z	structure	51	structure:footnote	*	^[The Greek Assembly of the Philosophers explains th…]	pipeline
+C00793	2026-12-15T11:51:21Z	structure	52	structure:footnote-continued		means clear. M. Berthelot supposes a reference to the Mercur	pipeline
+C00794	2026-12-15T11:51:21Z	structure	52	structure:footnote	*	^[The Greek Alchemists give the following recipe for…]	pipeline
+C00795	2026-12-15T11:51:21Z	structure	53	structure:footnote-continued		in the case of the incombustible sulphur. This is the divine	pipeline
+C00796	2026-12-15T11:51:21Z	structure	54	structure:footnote-mark	~	*	pipeline
+C00797	2026-12-15T11:51:21Z	structure	54	structure:footnote	*	^[£ne second recension reads: “ Have ye not seen, sa…]	pipeline
+C00798	2026-12-15T11:51:21Z	structure	55	structure:footnote-mark	~	*	pipeline
+C00799	2026-12-15T11:51:21Z	structure	55	structure:footnote	*	^[M, Berthelot tells us that lead was regarded by th…]	pipeline
+C00800	2026-12-15T11:51:21Z	structure	56	structure:footnote-mark	“	*	pipeline
+C00801	2026-12-15T11:51:21Z	structure	56	structure:footnote	*	^[The second recension reads: * Aiterwards pound it …]	pipeline
+C00802	2026-12-15T11:51:21Z	structure	57	structure:footnote	*	^[M. Berthelot indentifies orpiment with the arsenic…]	pipeline
+C00803	2026-12-15T11:51:21Z	structure	58	structure:footnote	*	^[Otherwise Zenon, according to the second recension…]	pipeline
+C00804	2026-12-15T11:51:21Z	structure	59	structure:footnote-mark	"	*	pipeline
+C00805	2026-12-15T11:51:21Z	structure	59	structure:footnote	*	^[4 commentary introduced tnto the text of Zosimus o…]	pipeline
+C00806	2026-12-15T11:51:21Z	structure	60	structure:footnote	*	^[The various substances which alchemists confounded…]	pipeline
+C00807	2026-12-15T11:51:21Z	structure	61	structure:footnote	*	^[It appears from Zosimus on ihe [[D0046]] of the Wo…]	pipeline
+C00808	2026-12-15T11:51:21Z	structure	62	clean:hyphen-page	dimi-|nished	diminished	pipeline
+C00809	2026-12-15T11:51:21Z	structure	64	structure:footnote-mark	“	*	pipeline
+C00810	2026-12-15T11:51:21Z	structure	64	structure:footnote	*	^[The reference to the Masters, which occurs twice i…]	pipeline
+C00811	2026-12-15T11:51:21Z	structure	65	structure:footnote	*	^[The second recension adds; “and the spirit into bo…]	pipeline
+C00812	2026-12-15T11:51:21Z	structure	65	clean:hyphen-page	Per-|manent	Permanent	pipeline
+C00813	2026-12-15T11:51:21Z	structure	66	structure:footnote	*	^[The whole of this Dictum recalls a passage in Zosi…]	pipeline
+C00814	2026-12-15T11:51:21Z	structure	67	structure:footnote	*	^[The second recension reads: ‘‘ Green Lion.”…]	pipeline
+C00815	2026-12-15T11:51:21Z	structure	67	structure:footnote	t	^[Sputum Lung does not seem to be a term which found…]	pipeline
+C00816	2026-12-15T11:51:21Z	structure	68	structure:footnote-continued		wanting in the Lexicons. It is very curious to note that Rul	pipeline
+C00817	2026-12-15T11:51:21Z	structure	68	clean:hyphen-page	distin-|guished	distinguished	pipeline
+C00818	2026-12-15T11:51:21Z	structure	69	structure:footnote-mark	“	*	pipeline
+C00819	2026-12-15T11:51:21Z	structure	69	structure:footnote	*	^[The Turba Philosophorum does not betray anywhere t…]	pipeline
+C00820	2026-12-15T11:51:21Z	structure	69	structure:footnote	t	^[The second recension reads: ‘clean water.”…]	pipeline
+C00821	2026-12-15T11:51:21Z	structure	70	structure:footnote-continued		The Greek word. signifies, says an annotation of M. Berthelo	pipeline
+C00822	2026-12-15T11:51:21Z	structure	70	structure:footnote	*	^[A quotation from Mary (the first) in Zosimus On th…]	pipeline
+C00823	2026-12-15T11:51:21Z	structure	70	structure:footnote	t	^[This oriental term is referred to by M. Berthelot …]	pipeline
+C00824	2026-12-15T11:51:21Z	structure	70	clean:hyphen-page	gene-|rated	generated	pipeline
+C00825	2026-12-15T11:51:21Z	structure	71	structure:footnote-mark	~	*	pipeline
+C00826	2026-12-15T11:51:21Z	structure	71	structure:footnote	*	^[[[D0050]] Chemistry of Moses gives the tollowing p…]	pipeline
+C00827	2026-12-15T11:51:21Z	structure	71	structure:footnote	t	^[It does not appear that the conception of the Phil…]	pipeline
+C00828	2026-12-15T11:51:21Z	structure	71	clean:hyphen-page	intel-|ligibly	intelligibly	pipeline
+C00829	2026-12-15T11:51:21Z	structure	72	structure:footnote-mark	[[D0052]]	*	pipeline
+C00830	2026-12-15T11:51:21Z	structure	72	structure:footnote	*	^[[[D0052]] authenticity of this sign is extremely d…]	pipeline
+C00831	2026-12-15T11:51:21Z	structure	73	structure:footnote	*	^[The original is untransiatable; the conjectural em…]	pipeline
+C00832	2026-12-15T11:51:21Z	structure	73	structure:footnote	t	^[The reading of the second recension has been subst…]	pipeline
+C00833	2026-12-15T11:51:21Z	structure	75	structure:footnote	*	^[This unintelligible passage is better rendered in …]	pipeline
+C00834	2026-12-15T11:51:21Z	structure	76	structure:footnote-continued		until it shall have absorbed both, and do this seven times.”	pipeline
+C00835	2026-12-15T11:51:21Z	structure	76	structure:footnote	*	^[Boritis, according to Rulandus, is the White Stone…]	pipeline
+C00836	2026-12-15T11:51:21Z	structure	77	structure:footnote	*	^[The second recension reads:—‘ Take quicksilver mix…]	pipeline
+C00837	2026-12-15T11:51:21Z	structure	78	structure:footnote	*	^[The name substituted by the second recension is Be…]	pipeline
+C00838	2026-12-15T11:51:21Z	structure	78	clean:hyphen-page	de-|filement	defilement	pipeline
+C00839	2026-12-15T11:51:21Z	structure	79	structure:footnote	*	^[The second recension adds :—‘‘ Between the copper …]	pipeline
+C00840	2026-12-15T11:51:21Z	structure	79	structure:footnote	f	^[The definition may not beimportant, but it is, per…]	pipeline
+C00841	2026-12-15T11:51:21Z	structure	79	structure:footnote	§	^[‘* The proper end of the whole art,” says Horus, “…]	pipeline
+C00842	2026-12-15T11:51:21Z	structure	80	structure:footnote-continued		things are male and female. Hence Horus says in a certain pl	pipeline
+C00843	2026-12-15T11:51:21Z	structure	81	structure:footnote	*	^[The name in the second recension is Boratis.…]	pipeline
+C00844	2026-12-15T11:51:21Z	structure	82	structure:footnote-mark	“	*	pipeline
+C00845	2026-12-15T11:51:21Z	structure	82	structure:footnote	*	^[Otherwise: “ Rule frequently, as [[D0057]] said.”…]	pipeline
+C00846	2026-12-15T11:51:21Z	structure	83	structure:footnote	*	^[The second recension reads:—“ Let the whole be coa…]	pipeline
+C00847	2026-12-15T11:51:21Z	structure	83	structure:footnote	t	^[The second recension merely says :—‘‘ Place it onc…]	pipeline
+C00848	2026-12-15T11:51:21Z	structure	84	structure:footnote-mark	“	*	pipeline
+C00849	2026-12-15T11:51:21Z	structure	84	structure:footnote	*	^[The Byzantine fragment upon the [[D0062]] Egg cont…]	pipeline
+C00850	2026-12-15T11:51:21Z	structure	85	structure:footnote-mark	[[D0064]]	*	pipeline
+C00851	2026-12-15T11:51:21Z	structure	85	structure:footnote	*	^[[[D0064]] the second recension, “one which does no…]	pipeline
+C00852	2026-12-15T11:51:21Z	structure	85	structure:footnote	t	^[Alternatively, “all bodies,” which seems a prefera…]	pipeline
+C00853	2026-12-15T11:51:21Z	structure	86	structure:footnote	*	^[This distinction between the soul and the [[D0065]…]	pipeline
+C00854	2026-12-15T11:51:21Z	structure	86	structure:footnote	t	^[In his treatise On Virtue and Interpretation, Zosi…]	pipeline
+C00855	2026-12-15T11:51:21Z	structure	86	clean:hyphen-page	with-|out	without	pipeline
+C00856	2026-12-15T11:51:21Z	structure	87	structure:footnote	*	^[The second recension reads: ‘The condensed and the…]	pipeline
+C00857	2026-12-15T11:51:21Z	structure	88	structure:footnote	*	^[The preferable reading is: ‘“‘Crocus like unto ser…]	pipeline
+C00858	2026-12-15T11:51:21Z	structure	88	structure:footnote	t	^[The second recension substitutes: ‘ Beware lest yo…]	pipeline
+C00859	2026-12-15T11:51:21Z	structure	89	structure:footnote	*	^[The name in the second recension is Chambar.…]	pipeline
+C00860	2026-12-15T11:51:21Z	structure	89	structure:footnote	t	^[Antimony, in the second recension. The most bizarr…]	pipeline
+C00861	2026-12-15T11:51:21Z	structure	90	structure:footnote-continued		alchemists, in Zosimus, and especially in his Detailed Expos	pipeline
+C00862	2026-12-15T11:51:21Z	structure	91	structure:footnote-mark	“	*	pipeline
+C00863	2026-12-15T11:51:21Z	structure	91	structure:footnote	*	^[Otherwise: “a small quantity.”…]	pipeline
+C00864	2026-12-15T11:51:21Z	structure	91	structure:footnote	t	^[The second recension substitutes ‘ sand.”…]	pipeline
+C00865	2026-12-15T11:51:21Z	structure	92	structure:footnote	*	^[The second recension reads: “ the male.”…]	pipeline
+C00866	2026-12-15T11:51:21Z	structure	92	structure:footnote	t	^[That is, ‘“‘intenser in congelation,” according to…]	pipeline
+C00867	2026-12-15T11:51:21Z	structure	92	clean:hyphen-page	conjunc-|tion	conjunction	pipeline
+C00868	2026-12-15T11:51:21Z	structure	93	structure:footnote	*	^[The distinction between the Wise and the Envious i…]	pipeline
+C00869	2026-12-15T11:51:21Z	structure	94	structure:footnote	*	^[This reference is omitted from the second recensio…]	pipeline
+C00870	2026-12-15T11:51:21Z	structure	95	structure:footnote	*	^[«When thou hast attained, my child, to the underst…]	pipeline
+C00871	2026-12-15T11:51:21Z	structure	96	structure:footnote	*	^[The allegory of the Servus fugitivus abounds in la…]	pipeline
+C00872	2026-12-15T11:51:21Z	structure	96	structure:footnote	t	^[The second recension reads: “A true son is begotte…]	pipeline
+C00873	2026-12-15T11:51:21Z	structure	97	structure:footnote-mark	[[D0069]]	*	pipeline
+C00874	2026-12-15T11:51:21Z	structure	97	structure:footnote	*	^[[[D0069]] to [[D0070]] the King is the spiritual w…]	pipeline
+C00875	2026-12-15T11:51:21Z	structure	98	structure:footnote-continued		concerned: always with royal personages. Compare the Sponsus	pipeline
+C00876	2026-12-15T11:51:21Z	structure	99	structure:footnote-mark	“	*	pipeline
+C00877	2026-12-15T11:51:21Z	structure	99	structure:footnote	*	^[The ilexicographers of alchemy who followed Ruland…]	pipeline
+C00878	2026-12-15T11:51:21Z	structure	99	structure:footnote	t	^[According to the second recension, Corsufle is the…]	pipeline
+C00879	2026-12-15T11:51:21Z	structure	101	structure:footnote	*	^[The text is corrupt and unintelligible. The second…]	pipeline
+C00880	2026-12-15T11:51:21Z	structure	104	structure:footnote	*	^[The comparison of the progress of the work to the …]	pipeline
+C00881	2026-12-15T11:51:21Z	structure	105	structure:footnote-continued		these, in Comarius, who says that the test of fire nourishes	pipeline
+C00882	2026-12-15T11:51:21Z	structure	105	structure:footnote	*	^[M. Berthelot traces the original notion of the fer…]	pipeline
+C00883	2026-12-15T11:51:21Z	structure	106	structure:footnote-continued		means of the like, in the metallic body to be tinged. As a t	pipeline
+C00884	2026-12-15T11:51:21Z	structure	106	structure:footnote	*	^[For this somewhat bizarre reading the second recen…]	pipeline
+C00885	2026-12-15T11:51:21Z	structure	107	structure:footnote-mark	[[D0077]]	*	pipeline
+C00886	2026-12-15T11:51:21Z	structure	107	structure:footnote	*	^[[[D0077]] was dinerent in the days of Zosimus, who…]	pipeline
+C00887	2026-12-15T11:51:21Z	structure	108	structure:footnote-continued		and for this reason the priests who were acquainted with the	pipeline
+C00888	2026-12-15T11:51:21Z	structure	108	structure:footnote	*	^[In the second recension the name is rendered…]	pipeline
+C00889	2026-12-15T11:51:21Z	structure	109	structure:footnote	*	^[This passage recalls many statements to the same e…]	pipeline
+C00890	2026-12-15T11:51:21Z	structure	109	structure:footnote	t	^[The second recension reads: “that useful and abjec…]	pipeline
+C00891	2026-12-15T11:51:21Z	structure	110	structure:footnote	*	^[The second recension reads: “ When Ethelia is poun…]	pipeline
+C00892	2026-12-15T11:51:21Z	structure	110	structure:footnote	t	^[Some Latin alchemists say that the Magnum Opus is …]	pipeline
+C00893	2026-12-15T11:51:21Z	structure	111	structure:footnote-continued		diversity of opinion has risen up among interpreters in cons	pipeline
+C00894	2026-12-15T11:51:21Z	structure	112	structure:footnote	*	^[“ Of the eiders, says the second recension.…]	pipeline
+C00895	2026-12-15T11:51:21Z	structure	112	structure:footnote	t	^[The second recension substitutes ‘‘The Philosopher…]	pipeline
+C00896	2026-12-15T11:51:21Z	structure	114	structure:footnote-mark	D0085 …*	*	pipeline
+C00897	2026-12-15T11:51:21Z	structure	114	structure:footnote	*	^[The name in the second recension is Assotes.…]	pipeline
+C00898	2026-12-15T11:51:21Z	structure	115	structure:footnote-mark	~	*	pipeline
+C00899	2026-12-15T11:51:21Z	structure	115	structure:footnote	*	^[[[D0086]] 1s included among the makers of gold in …]	pipeline
+C00900	2026-12-15T11:51:21Z	structure	116	structure:footnote-continued		mentary of Agathodaimon upon the Oracle of Orpheus is extant	pipeline
+C00901	2026-12-15T11:51:21Z	structure	116	structure:footnote	*	^[* The second recension reads: “unless ye turn both…]	pipeline
+C00902	2026-12-15T11:51:21Z	structure	118	structure:footnote-mark	“	*	pipeline
+C00903	2026-12-15T11:51:21Z	structure	118	structure:footnote	*	^[There is an exceedingly curious reference to honey…]	pipeline
+C00904	2026-12-15T11:51:21Z	structure	118	clean:hyphen-page	de-|struction	destruction	pipeline
+C00905	2026-12-15T11:51:21Z	structure	119	structure:footnote-continued		yellow.” M. [[D0088]] mercury, which in the special connecti	pipeline
+C00906	2026-12-15T11:51:21Z	structure	119	structure:footnote	 *	^[The following explanation is given by M. Berthelot…]	pipeline
+C00907	2026-12-15T11:51:21Z	structure	120	structure:footnote-continued		which had exceedingly diverse meaning among the ancients. Th	pipeline
+C00908	2026-12-15T11:51:21Z	structure	121	structure:footnote-mark	~	*	pipeline
+C00909	2026-12-15T11:51:21Z	structure	121	structure:footnote	*	^[he whole mystery 1s in the [[D0091]] says Zosimus,…]	pipeline
+C00910	2026-12-15T11:51:21Z	structure	121	clean:hyphen-page	in-|vestigators	investigators	pipeline
+C00911	2026-12-15T11:51:21Z	structure	123	structure:footnote-mark	“	*	pipeline
+C00912	2026-12-15T11:51:21Z	structure	123	structure:footnote	 *	^[the Greek alchemists assumed a special virtue in d…]	pipeline
+C00913	2026-12-15T11:51:21Z	structure	123	structure:footnote	t	^[Or, according to the second recension, “in making …]	pipeline
+C00914	2026-12-15T11:51:21Z	structure	123	clean:hyphen-page	con-|cealed	concealed	pipeline
+C00915	2026-12-15T11:51:21Z	structure	124	structure:footnote-continued		T Otherwise, “the body and soul which are in the vessel shal	pipeline
+C00916	2026-12-15T11:51:21Z	structure	125	structure:footnote	*	^[The Greek equivalent of Decoction identifies the p…]	pipeline
+C00917	2026-12-15T11:51:21Z	structure	125	structure:footnote	t	^[The second recension substitutes: ‘for which cause…]	pipeline
+C00918	2026-12-15T11:51:21Z	structure	127	structure:footnote-mark	“	*	pipeline
+C00919	2026-12-15T11:51:21Z	structure	127	structure:footnote	*	^[the speaker in the second recension 1s [[D0096]] A…]	pipeline
+C00920	2026-12-15T11:51:21Z	structure	127	structure:footnote	t	^[The like exhortation is met with everywhere in the…]	pipeline
+C00921	2026-12-15T11:51:21Z	structure	128	structure:footnote-mark	“	*	pipeline
+C00922	2026-12-15T11:51:21Z	structure	128	structure:footnote	*	^[The tear of God has always been regarded as essent…]	pipeline
+C00923	2026-12-15T11:51:21Z	structure	129	structure:footnote-continued		said—pound, cook, reiterate, and be 4	pipeline
+C00924	2026-12-15T11:51:21Z	structure	131	structure:footnote	*	^[Latin alchemists made use of the symbolism of Tyri…]	pipeline
+C00925	2026-12-15T11:51:21Z	structure	131	structure:footnote	t	^[The second recension reads: “then shall ye compreh…]	pipeline
+C00926	2026-12-15T11:51:21Z	structure	132	structure:footnote	*	^[The second recension reads: ‘‘ It is necessary to …]	pipeline
+C00927	2026-12-15T11:51:21Z	structure	132	structure:footnote	t	^[In the second recension the name is Cadmon.…]	pipeline
+C00928	2026-12-15T11:51:21Z	structure	133	structure:footnote	*	^[The term rotundum used in this curious manner is t…]	pipeline
+C00929	2026-12-15T11:51:21Z	structure	135	structure:footnote-mark	“	*	pipeline
+C00930	2026-12-15T11:51:21Z	structure	135	structure:footnote	*	^[the Latin alchemists regarded vapour as the [[D010…]	pipeline
+C00931	2026-12-15T11:51:21Z	structure	136	structure:footnote	*	^[The second recension reads: “‘sulphur of nature,~ …]	pipeline
+C00932	2026-12-15T11:51:21Z	structure	136	structure:footnote	t	^[According to the second recension: “much has been …]	pipeline
+C00933	2026-12-15T11:51:21Z	structure	137	structure:footnote-mark	“	*	pipeline
+C00934	2026-12-15T11:51:21Z	structure	137	structure:footnote	*	^[Otherwise; ‘‘ not fleeing from the fire.”…]	pipeline
+C00935	2026-12-15T11:51:21Z	structure	138	structure:footnote	*	^[According to the second recension, “they tinge a f…]	pipeline
+C00936	2026-12-15T11:51:21Z	structure	139	structure:footnote	*	^[Some abbreviations in the printed editions obscure…]	pipeline
+C00937	2026-12-15T11:51:21Z	structure	140	structure:footnote-continued		it is needful to understand that Quicksilver Cambar is Magne	pipeline
+C00938	2026-12-15T11:51:21Z	structure	140	structure:footnote	*	^[The reading of the second recension is clearer, na…]	pipeline
+C00939	2026-12-15T11:51:21Z	structure	141	structure:footnote-mark	“	*	pipeline
+C00940	2026-12-15T11:51:21Z	structure	141	structure:footnote	*	^[in the second recension the passage reads thus:…]	pipeline
+C00941	2026-12-15T11:51:21Z	structure	143	structure:footnote	*	^[While this term properly signifies the rust or oxi…]	pipeline
+C00942	2026-12-15T11:51:21Z	structure	144	structure:footnote-continued		antimony, were all more or less confounded under the names o	pipeline
+C00943	2026-12-15T11:51:21Z	structure	144	structure:footnote	*	^[It is not, perhaps, surprising that what was above…]	pipeline
+C00944	2026-12-15T11:51:21Z	structure	145	structure:footnote-continued		with yellow sulphur; red smoke, which is orpiment; smoke of 	pipeline
+C00945	2026-12-15T11:51:21Z	structure	145	structure:footnote	*	^[Otherwise: ‘the nature rejoices therein.”…]	pipeline
+C00946	2026-12-15T11:51:21Z	structure	146	structure:footnote-mark	“	*	pipeline
+C00947	2026-12-15T11:51:21Z	structure	146	structure:footnote	*	^[“Tnere are other denominations,” says synesius in …]	pipeline
+C00948	2026-12-15T11:51:21Z	structure	147	structure:footnote	*	^[Or, “with sulphur and the water [[D0114]]…]	pipeline
+C00949	2026-12-15T11:51:21Z	structure	147	clean:hyphen-page	com-|posed	composed	pipeline
+C00950	2026-12-15T11:51:21Z	structure	148	structure:footnote-mark	~	*	pipeline
+C00951	2026-12-15T11:51:21Z	structure	148	structure:footnote	*	^[he ancient Latin treatise which passes as the work…]	pipeline
+C00952	2026-12-15T11:51:21Z	structure	149	structure:footnote-continued		alone, but is composed of several things which make up one s	pipeline
+C00953	2026-12-15T11:51:21Z	structure	149	structure:footnote	*	^[For this last sentence the second recension substi…]	pipeline
+C00954	2026-12-15T11:51:21Z	structure	150	structure:footnote-mark	“	*	pipeline
+C00955	2026-12-15T11:51:21Z	structure	150	structure:footnote	*	^[The Greek term which the alchemists of the Byzanti…]	pipeline
+C00956	2026-12-15T11:51:21Z	structure	151	structure:footnote-mark	“	*	pipeline
+C00957	2026-12-15T11:51:21Z	structure	151	structure:footnote	*	^[According to the second recension: ‘there 18 anoth…]	pipeline
+C00958	2026-12-15T11:51:21Z	structure	151	structure:footnote	t	^[The reading in the second recension is unintelligi…]	pipeline
+C00959	2026-12-15T11:51:21Z	structure	152	structure:footnote-continued		from colophon, and not known to the ancients under this desi	pipeline
+C00960	2026-12-15T11:51:21Z	structure	152	structure:footnote	*	^[Throughout the second recension, “ Philosophers ” …]	pipeline
+C00961	2026-12-15T11:51:21Z	structure	153	structure:footnote	*	^[In the second recension the name is Morfoleus.…]	pipeline
+C00962	2026-12-15T11:51:21Z	structure	153	structure:footnote	t	^[Otherwise, ‘‘ the humidity.”…]	pipeline
+C00963	2026-12-15T11:51:21Z	structure	154	structure:footnote	*	^[Otherwise: ‘‘ which flower of copper they have cal…]	pipeline
+C00964	2026-12-15T11:51:21Z	structure	155	structure:footnote-mark	~	*	pipeline
+C00965	2026-12-15T11:51:21Z	structure	155	structure:footnote	*	^[Water of sulphur occurs among the ingredients of a…]	pipeline
+C00966	2026-12-15T11:51:21Z	structure	156	structure:footnote-continued		process occurs: “ Water or sulphur obtained by means of calx	pipeline
+C00967	2026-12-15T11:51:21Z	structure	156	structure:footnote	*	^[The second recension reads: ‘‘ Water of Ethelia.”…]	pipeline
+C00968	2026-12-15T11:51:21Z	structure	157	structure:footnote	*	^[According to the second recension: “Before it reac…]	pipeline
+C00969	2026-12-15T11:51:21Z	structure	158	structure:footnote	*	^[The reading a0 hominibus for ab omnibus is substit…]	pipeline
+C00970	2026-12-15T11:51:21Z	structure	158	clean:hyphen-page	Philo-|sophers	Philosophers	pipeline
+C00971	2026-12-15T11:51:21Z	structure	159	structure:footnote	*	^[The second recension substitutes “fixes bodies,” b…]	pipeline
+C00972	2026-12-15T11:51:21Z	structure	160	structure:footnote	*	^[M. Berthelot explains that the substance referred …]	pipeline
+C00973	2026-12-15T11:51:21Z	structure	161	clean:hyphen-page	concern-|ing	concerning	pipeline
+C00974	2026-12-15T11:51:21Z	structure	163	structure:footnote	*	^[Two meanings are given to this term in the Lexicon…]	pipeline
+C00975	2026-12-15T11:51:21Z	structure	164	structure:footnote	*	^[According to the second recension: “The whole perf…]	pipeline
+C00976	2026-12-15T11:51:21Z	structure	166	structure:footnote	*	^[According to the second recension: ‘* The spirit i…]	pipeline
+C00977	2026-12-15T11:51:21Z	structure	166	structure:footnote	t	^[The second recension merely says that the power in…]	pipeline
+C00978	2026-12-15T11:51:21Z	structure	167	structure:footnote	*	^[The reading of the second recension has been partl…]	pipeline
+C00979	2026-12-15T11:51:21Z	structure	168	structure:footnote-mark	"	*	pipeline
+C00980	2026-12-15T11:51:21Z	structure	168	structure:footnote	*	^[In the second recension the name is Astratus.…]	pipeline
+C00981	2026-12-15T11:51:21Z	structure	168	structure:footnote	t	^[Otherwise the spirit; it is probably a misreading.…]	pipeline
+C00982	2026-12-15T11:51:21Z	structure	168	structure:footnote	t	^[This one of the two passages which seem to indicat…]	pipeline
+C00983	2026-12-15T11:51:21Z	structure	169	structure:footnote	*	^[According to the second recension: ‘take a part of…]	pipeline
+C00984	2026-12-15T11:51:21Z	structure	171	structure:footnote-mark	~	*	pipeline
+C00985	2026-12-15T11:51:21Z	structure	171	structure:footnote	*	^[[[D0128]] second [[D0129]] speech 1s put into the …]	pipeline
+C00986	2026-12-15T11:51:21Z	structure	173	structure:footnote-mark	”	*	pipeline
+C00987	2026-12-15T11:51:21Z	structure	173	structure:footnote	*	^[Among the Greek technical treatises there Is one e…]	pipeline
+C00988	2026-12-15T11:51:21Z	structure	173	structure:footnote	t	^[The number three is indicated by the second recens…]	pipeline
+C00989	2026-12-15T11:51:21Z	structure	173	structure:footnote	}	^[The second recension says that it is disjoined.…]	pipeline
+C00990	2026-12-15T11:51:21Z	structure	174	structure:footnote	*	^[“which Cambar and its spirit bears in the belly th…]	pipeline
+C00991	2026-12-15T11:51:21Z	structure	174	structure:footnote	t	^[According to the second recension, the sand is ‘* …]	pipeline
+C00992	2026-12-15T11:51:21Z	structure	175	structure:footnote	*	^[In the second recension this person is referred to…]	pipeline
+C00993	2026-12-15T11:51:21Z	structure	176	structure:footnote-continued		cealed this disposition, yet spoke the	pipeline
+C00994	2026-12-15T11:51:21Z	structure	177	structure:footnote	*	^[The reference in the second recension is to the ol…]	pipeline
+C00995	2026-12-15T11:51:21Z	structure	177	structure:footnote	t	^[According to the second recension: “The more the t…]	pipeline
+C00996	2026-12-15T11:51:21Z	structure	177	clean:hyphen-page	con-|truth	contruth	pipeline
+C00997	2026-12-15T11:51:21Z	structure	178	structure:footnote	*	^[The compiler of the Turba seems to have introduced…]	pipeline
+C00998	2026-12-15T11:51:21Z	structure	179	structure:footnote-mark	D0132 …*	*	pipeline
+C00999	2026-12-15T11:51:21Z	structure	179	structure:footnote	*	^[In the second recension the name is Bodillus.…]	pipeline
+C01000	2026-12-15T11:51:21Z	structure	180	structure:footnote-mark	“	*	pipeline
+C01001	2026-12-15T11:51:21Z	structure	180	structure:footnote	*	^[Otherwise: “Know that nothing is generated without…]	pipeline
+C01002	2026-12-15T11:51:21Z	structure	180	structure:footnote	t	^[This absurd confusion is not found in the second r…]	pipeline
+C01003	2026-12-15T11:51:21Z	structure	180	clean:hyphen-page	con-|junction	conjunction	pipeline
+C01004	2026-12-15T11:51:21Z	structure	181	structure:footnote	*	^[This passage is so corrupt as to be almost untrans…]	pipeline
+C01005	2026-12-15T11:51:21Z	structure	182	structure:footnote	*	^[The concave stone does not seem to be a term which…]	pipeline
+C01006	2026-12-15T11:51:21Z	structure	182	structure:footnote	t	^[This entire passage is considerably shortened in t…]	pipeline
+C01007	2026-12-15T11:51:21Z	structure	183	structure:footnote-mark	~	*	pipeline
+C01008	2026-12-15T11:51:21Z	structure	183	structure:footnote	*	^[Alchemy does not seem to have generally recognised…]	pipeline
+C01009	2026-12-15T11:51:21Z	structure	184	structure:footnote-continued		tincture, penetration, and fixation, just as a body has math	pipeline
+C01010	2026-12-15T11:51:21Z	structure	184	structure:footnote	*	^[According to the second recension: ‘ Certain Philo…]	pipeline
+C01011	2026-12-15T11:51:21Z	structure	185	structure:footnote-continued		mentally there is but one name, to	pipeline
+C01012	2026-12-15T11:51:21Z	structure	186	structure:footnote-mark	D0140 …*	*	pipeline
+C01013	2026-12-15T11:51:21Z	structure	186	structure:footnote	*	^[In the second recension, this speech is put into t…]	pipeline
+C01014	2026-12-15T11:51:21Z	structure	186	clean:hyphen-page	funda-|wit	fundawit	pipeline
+C01015	2026-12-15T11:51:21Z	structure	187	structure:footnote	*	^[According to the second recension: ‘‘ That which b…]	pipeline
+C01016	2026-12-15T11:51:21Z	structure	187	structure:footnote	t	^[This dictum is omitted altogether by the second re…]	pipeline
+C01017	2026-12-15T11:51:21Z	structure	188	structure:footnote-mark	”	*	pipeline
+C01018	2026-12-15T11:51:21Z	structure	188	structure:footnote	*	^[Literally ‘‘irom the sea.”…]	pipeline
+C01019	2026-12-15T11:51:21Z	structure	188	structure:footnote	t	^[On the principle of Zosimus: “ Be not dissuaded by…]	pipeline
+C01020	2026-12-15T11:51:21Z	structure	190	structure:footnote-mark	~	*	pipeline
+C01021	2026-12-15T11:51:21Z	structure	190	structure:footnote	*	^[According to the second recension: ‘ The nonliquid…]	pipeline
+C01022	2026-12-15T11:51:21Z	structure	191	structure:footnote	*	^[This dictum is omitted in the second recension, an…]	pipeline
+C01023	2026-12-15T11:51:21Z	structure	192	structure:footnote-mark	“	*	pipeline
+C01024	2026-12-15T11:51:21Z	structure	192	structure:footnote	*	^[The following variation occurs in the opening of t…]	pipeline
+C01025	2026-12-15T11:51:21Z	structure	194	structure:footnote	*	^[This is the second of the two passages mentioned i…]	pipeline
+C01026	2026-12-15T11:51:21Z	structure	195	structure:footnote-continued		ter is entirely black, know that	pipeline
+C01027	2026-12-15T11:51:21Z	structure	196	structure:footnote	*	^[The second recension affirms that it does behove y…]	pipeline
+C01028	2026-12-15T11:51:21Z	structure	196	clean:hyphen-page	mat-|whiteness	matwhiteness	pipeline
+C01029	2026-12-15T11:51:21Z	structure	197	structure:footnote	*	^[According to the second recension: ‘It converts th…]	pipeline
+C01030	2026-12-15T11:51:21Z	structure	197	structure:footnote	t	^[The second recension somewhat reverses this, readi…]	pipeline
+C01031	2026-12-15T11:51:21Z	structure	198	structure:footnote	*	^[In the second recension the name is Mandinus.…]	pipeline
+C01032	2026-12-15T11:51:21Z	structure	199	structure:footnote	*	^[In the second recension this dictum is ascribed to…]	pipeline
+C01033	2026-12-15T11:51:21Z	structure	200	structure:footnote-mark	D0150 …*	*	pipeline
+C01034	2026-12-15T11:51:21Z	structure	200	structure:footnote	*	^[The second recension refers this dictum to Philoti…]	pipeline
+C01035	2026-12-15T11:51:21Z	structure	201	structure:footnote	*	^[Sericon is one Of the names of Minium, according t…]	pipeline
+C01036	2026-12-15T11:51:21Z	structure	201	structure:footnote	+	^[Later alchemical writers define Gold of Coral as t…]	pipeline
+C01037	2026-12-15T11:51:21Z	structure	202	structure:footnote-continued		" Greek, in common with all other alchemists, have recognise	pipeline
+C01038	2026-12-15T11:51:21Z	structure	202	clean:hyphen-page	re-|vealed	revealed	pipeline
+C01039	2026-12-15T11:51:21Z	structure	204	structure:footnote-mark	“	*	pipeline
+C01040	2026-12-15T11:51:21Z	structure	204	structure:footnote	*	^[Democritus at the beginning of the assembly is eff…]	pipeline
+C01041	2026-12-15T11:51:21Z	structure	204	structure:footnote	t	^[It will be well in this place to enumerate the ter…]	pipeline
+C01042	2026-12-15T11:51:21Z	structure	206	structure:footnote	*	^[This constitutes the last Dictum in the second rec…]	pipeline
+C01043	2026-12-15T11:51:21Z	structure	i	structure:heading	PREFACE.	Preface	pipeline
+C01044	2026-12-15T11:51:21Z	structure	1	structure:heading	[[D0003]] Tursa [[D0004]] [[D0005]] FROM AN ANCIENT Manuscript Copex, / MORE PERFECT THAN ANY EDITION / PUBLISHED HERETOFORE,	The Turba Philosophorum	pipeline
+C01045	2026-12-15T11:51:21Z	structure	1	structure:heading	The Epistle of Arisleus, prefixed to the Words of the Sages, concerning the purport of this Book, for the Benefit of Posterity, and the same being as here follows :—	The Epistle of Arisleus, prefixed to the Words of the Sages, concerning the purport of this Book, for the Benefit of Posterity, and the same being as here follows	pipeline
+C01046	2026-12-15T11:51:21Z	structure	3	structure:heading	The First Dictum.	The First Dictum	pipeline
+C01047	2026-12-15T11:51:21Z	structure	6	structure:heading	The Second Dictum.	The Second Dictum	pipeline
+C01048	2026-12-15T11:51:21Z	structure	7	structure:heading	The Third Dictum.	The Third Dictum	pipeline
+C01049	2026-12-15T11:51:21Z	structure	10	structure:heading	The Fourth Dictum.	The Fourth Dictum	pipeline
+C01050	2026-12-15T11:51:21Z	structure	12	structure:heading	The Fifth Dictum.	The Fifth Dictum	pipeline
+C01051	2026-12-15T11:51:21Z	structure	13	structure:heading	The Sixth Dictum.	The Sixth Dictum	pipeline
+C01052	2026-12-15T11:51:21Z	structure	14	structure:heading	The Seventh Dictum.	The Seventh Dictum	pipeline
+C01053	2026-12-15T11:51:21Z	structure	18	structure:heading	The Eighth Dictum.	The Eighth Dictum	pipeline
+C01054	2026-12-15T11:51:21Z	structure	25	structure:heading	The Ninth Dictum.	The Ninth Dictum	pipeline
+C01055	2026-12-15T11:51:21Z	structure	30	structure:heading	The Tenth Dictum.	The Tenth Dictum	pipeline
+C01056	2026-12-15T11:51:21Z	structure	32	structure:heading	The Eleventh Dictum.	The Eleventh Dictum	pipeline
+C01057	2026-12-15T11:51:21Z	structure	37	structure:heading	The Twelfth Dictum.	The Twelfth Dictum	pipeline
+C01058	2026-12-15T11:51:21Z	structure	41	structure:heading	The Thirteenth Dictum.	The Thirteenth Dictum	pipeline
+C01059	2026-12-15T11:51:21Z	structure	46	structure:heading	The Fourteenth Dictum.	The Fourteenth Dictum	pipeline
+C01060	2026-12-15T11:51:21Z	structure	50	structure:heading	The Fifteenth Dictum.	The Fifteenth Dictum	pipeline
+C01061	2026-12-15T11:51:21Z	structure	54	structure:heading	The Sixteenth Dictum.	The Sixteenth Dictum	pipeline
+C01062	2026-12-15T11:51:21Z	structure	58	structure:heading	The Seventeenth Dictum.	The Seventeenth Dictum	pipeline
+C01063	2026-12-15T11:51:21Z	structure	61	structure:heading	The Eighteenth Dictum.	The Eighteenth Dictum	pipeline
+C01064	2026-12-15T11:51:21Z	structure	64	structure:heading	The Nineteenth Dictum.	The Nineteenth Dictum	pipeline
+C01065	2026-12-15T11:51:21Z	structure	66	structure:heading	The Twentieth Dictum.	The Twentieth Dictum	pipeline
+C01066	2026-12-15T11:51:21Z	structure	68	structure:heading	The Twenty-first Dictum.	The Twenty-first Dictum	pipeline
+C01067	2026-12-15T11:51:21Z	structure	74	structure:heading	The Twenty-Second Dictum.	The Twenty-Second Dictum	pipeline
+C01068	2026-12-15T11:51:21Z	structure	78	structure:heading	The Twenty-third Dictum.	The Twenty-third Dictum	pipeline
+C01069	2026-12-15T11:51:21Z	structure	81	structure:heading	The Twenty-fourth Dictum.	The Twenty-fourth Dictum	pipeline
+C01070	2026-12-15T11:51:21Z	structure	83	structure:heading	The Twenty-fifth Dictum.	The Twenty-fifth Dictum	pipeline
+C01071	2026-12-15T11:51:21Z	structure	87	structure:heading	The Twenty-Sixth Dictum.	The Twenty-Sixth Dictum	pipeline
+C01072	2026-12-15T11:51:21Z	structure	89	structure:heading	The Twenty-Seventh Dictum.	The Twenty-Seventh Dictum	pipeline
+C01073	2026-12-15T11:51:21Z	structure	92	structure:heading	The Twenty-eighth Dictum.	The Twenty-eighth Dictum	pipeline
+C01074	2026-12-15T11:51:21Z	structure	94	structure:heading	The Twenty-Ninth Dictum.	The Twenty-Ninth Dictum	pipeline
+C01075	2026-12-15T11:51:21Z	structure	98	structure:heading	The Thirtieth Dictum.	The Thirtieth Dictum	pipeline
+C01076	2026-12-15T11:51:21Z	structure	100	structure:heading	The Thirty-First Dictum.	The Thirty-First Dictum	pipeline
+C01077	2026-12-15T11:51:21Z	structure	100	structure:heading	The Thirty-Second Dictum.	The Thirty-Second Dictum	pipeline
+C01078	2026-12-15T11:51:21Z	structure	104	structure:heading	The Thirty-Third Dictum.	The Thirty-Third Dictum	pipeline
+C01079	2026-12-15T11:51:21Z	structure	106	structure:heading	The Thirty-Fourth Dictum.	The Thirty-Fourth Dictum	pipeline
+C01080	2026-12-15T11:51:21Z	structure	108	structure:heading	The Thirty-Fifth Dictum.	The Thirty-Fifth Dictum	pipeline
+C01081	2026-12-15T11:51:21Z	structure	114	structure:heading	The Thirty-Sixth Dictum.	The Thirty-Sixth Dictum	pipeline
+C01082	2026-12-15T11:51:21Z	structure	118	structure:heading	The Thirty-Seventh Dictum.	The Thirty-Seventh Dictum	pipeline
+C01083	2026-12-15T11:51:21Z	structure	124	structure:heading	The Thirty-Eighth Dictum.	The Thirty-Eighth Dictum	pipeline
+C01084	2026-12-15T11:51:21Z	structure	127	structure:heading	The Thirty-Ninth Dictum.	The Thirty-Ninth Dictum	pipeline
+C01085	2026-12-15T11:51:21Z	structure	131	structure:heading	The Fortieth Dictum.	The Fortieth Dictum	pipeline
+C01086	2026-12-15T11:51:21Z	structure	132	structure:heading	The Forty-Fivst Dictum.	The Forty-First Dictum	pipeline
+C01087	2026-12-15T11:51:21Z	structure	134	structure:heading	The Forty-Second Dictum.	The Forty-Second Dictum	pipeline
+C01088	2026-12-15T11:51:21Z	structure	136	structure:heading	The Forty-Third Dictum.	The Forty-Third Dictum	pipeline
+C01089	2026-12-15T11:51:21Z	structure	138	structure:heading	The Forty-Fourth Dictum.	The Forty-Fourth Dictum	pipeline
+C01090	2026-12-15T11:51:21Z	structure	139	structure:heading	The Forty-Fifth Dictum.	The Forty-Fifth Dictum	pipeline
+C01091	2026-12-15T11:51:21Z	structure	142	structure:heading	The Forty-Sixth Dictum.	The Forty-Sixth Dictum	pipeline
+C01092	2026-12-15T11:51:21Z	structure	143	structure:heading	The Forty-Seventh Dictum.	The Forty-Seventh Dictum	pipeline
+C01093	2026-12-15T11:51:21Z	structure	145	structure:heading	The Forty-Eighth Dictum.	The Forty-Eighth Dictum	pipeline
+C01094	2026-12-15T11:51:21Z	structure	147	structure:heading	The Forty-Ninth Dictum.	The Forty-Ninth Dictum	pipeline
+C01095	2026-12-15T11:51:21Z	structure	150	structure:heading	The Fiftieth Dictum.	The Fiftieth Dictum	pipeline
+C01096	2026-12-15T11:51:21Z	structure	153	structure:heading	The Fifty-First Dictum.	The Fifty-First Dictum	pipeline
+C01097	2026-12-15T11:51:21Z	structure	156	structure:heading	The Fifty-Second Dictum.	The Fifty-Second Dictum	pipeline
+C01098	2026-12-15T11:51:21Z	structure	160	structure:heading	The Fifty-Third Dictum.	The Fifty-Third Dictum	pipeline
+C01099	2026-12-15T11:51:21Z	structure	163	structure:heading	The Fifty-Fourth Dictum.	The Fifty-Fourth Dictum	pipeline
+C01100	2026-12-15T11:51:21Z	structure	165	structure:heading	The Fifty-Fifth Dictum.	The Fifty-Fifth Dictum	pipeline
+C01101	2026-12-15T11:51:21Z	structure	166	structure:heading	The Fifty-Sixth Dictum.	The Fifty-Sixth Dictum	pipeline
+C01102	2026-12-15T11:51:21Z	structure	168	structure:heading	The Fifty-Seventh Dictum.	The Fifty-Seventh Dictum	pipeline
+C01103	2026-12-15T11:51:21Z	structure	171	structure:heading	The Fifty-Eighth Dictum.	The Fifty-Eighth Dictum	pipeline
+C01104	2026-12-15T11:51:21Z	structure	176	structure:heading	The Fifty-Ninth Dictum,	The Fifty-Ninth Dictum	pipeline
+C01105	2026-12-15T11:51:21Z	structure	179	structure:heading	The Sixtieth Dictum.	The Sixtieth Dictum	pipeline
+C01106	2026-12-15T11:51:21Z	structure	181	structure:heading	The [[D0133]] Dictum.	The Sixty-First Dictum	pipeline
+C01107	2026-12-15T11:51:21Z	structure	184	structure:heading	The Sixty-Second Dictum.	The Sixty-Second Dictum	pipeline
+C01108	2026-12-15T11:51:21Z	structure	186	structure:heading	The Sixty-Third Dictum.	The Sixty-Third Dictum	pipeline
+C01109	2026-12-15T11:51:21Z	structure	187	structure:heading	The Sixty-Fourth Dictum.^[This dictum is omitted altogether by the second recension.]	The Sixty-Fourth Dictum	pipeline
+C01110	2026-12-15T11:51:21Z	structure	188	structure:heading	The Sixty-Fifth Dictum.	The Sixty-Fifth Dictum	pipeline
+C01111	2026-12-15T11:51:21Z	structure	191	structure:heading	The Sixty-Sixth Dictum.^[This dictum is omitted in the second recension, and that which follows is put into the mouth of Emiganus,]	The Sixty-Sixth Dictum	pipeline
+C01112	2026-12-15T11:51:21Z	structure	192	structure:heading	The Sixty-Seventh Dictum.	The Sixty-Seventh Dictum	pipeline
+C01113	2026-12-15T11:51:21Z	structure	194	structure:heading	The Sixty-Eighth Dictum.	The Sixty-Eighth Dictum	pipeline
+C01114	2026-12-15T11:51:21Z	structure	195	structure:heading	The Sixty-Ninth Dictum.	The Sixty-Ninth Dictum	pipeline
+C01115	2026-12-15T11:51:21Z	structure	198	structure:heading	The Seventieth Dictum.	The Seventieth Dictum	pipeline
+C01116	2026-12-15T11:51:21Z	structure	199	structure:heading	The Seventy-First Dictum.	The Seventy-First Dictum	pipeline
+C01117	2026-12-15T11:51:21Z	structure	200	structure:heading	The Seventy-Second Dictum.	The Seventy-Second Dictum	pipeline
+C01118	2026-12-15T11:51:21Z	witness	iii	witness:dictionary	Auriferee	Auriferae	witness
+C01119	2026-12-15T11:51:21Z	witness	iv	witness:dictionary	Epwarp	Edward	witness
+C01120	2026-12-15T11:51:34Z	witness	1	witness:dictionary	Arisieus	Arisleus	witness
+C01121	2026-12-15T11:51:34Z	witness	1	witness:dictionary	withthe	with the	witness
+C01122	2026-12-15T11:51:34Z	witness	5	witness:dictionary	upa	up a	witness
+C01123	2026-12-15T11:51:34Z	witness	6	witness:dictionary	itis	it is	witness
+C01124	2026-12-15T11:51:34Z	witness	6	witness:dictionary	thereot	thereof	witness
+C01125	2026-12-15T11:51:34Z	witness	14	witness:dictionary	episade	episode	witness
+C01126	2026-12-15T11:51:34Z	witness	15	witness:dictionary	PyrHacoras	Pythagoras	witness
+C01127	2026-12-15T11:51:34Z	witness	17	witness:dictionary	isa	is a	witness
+C01128	2026-12-15T11:51:34Z	witness	20	witness:dictionary	whilé	while	witness
+C01129	2026-12-15T11:51:34Z	witness	20	witness:dictionary	re~- joice	rejoice	witness
+C01130	2026-12-15T11:51:34Z	witness	20	witness:dictionary	TursBa	Turba	witness
+C01131	2026-12-15T11:51:34Z	witness	21	witness:dictionary	Turpa	Turba	witness
+C01132	2026-12-15T11:51:34Z	witness	27	witness:dictionary	wellknown.	well known.	witness
+C01133	2026-12-15T11:51:34Z	witness	28	witness:dictionary	medizval	mediaeval	witness
+C01134	2026-12-15T11:51:34Z	witness	29	witness:dictionary	twentyfirst	twenty first	witness
+C01135	2026-12-15T11:51:34Z	witness	47	witness:dictionary	Nutural	Natural	witness
+C01136	2026-12-15T11:51:34Z	witness	49	witness:dictionary	thata	that a	witness
+C01137	2026-12-15T11:51:34Z	witness	54	witness:dictionary	itis.	it is.	witness
+C01138	2026-12-15T11:51:34Z	witness	57	witness:dictionary	Poun,	Pound,	witness
+C01139	2026-12-15T11:51:34Z	witness	61	witness:dictionary	Munpvus	Mundus	witness
+C01140	2026-12-15T11:51:34Z	witness	61	witness:speck	_		witness
+C01141	2026-12-15T11:51:34Z	witness	62	witness:dictionary	hasalready	has already	witness
+C01142	2026-12-15T11:51:34Z	witness	64	witness:dictionary	Darparis	Dardaris	witness
+C01143	2026-12-15T11:51:34Z	witness	66	witness:dictionary	Ido	I do	witness
+C01144	2026-12-15T11:51:34Z	witness	69	witness:dictionary	trom	from	witness
+C01145	2026-12-15T11:51:34Z	witness	71	witness:dictionary	tollowing	following	witness
+C01146	2026-12-15T11:51:34Z	witness	73	witness:dictionary	twothirds	two thirds	witness
+C01147	2026-12-15T11:51:34Z	witness	75	witness:dictionary	Turpa	Turba	witness
+C01148	2026-12-15T11:51:34Z	witness	75	witness:speck	|		witness
+C01149	2026-12-15T11:51:34Z	witness	79	witness:dictionary	beimportant,	be important,	witness
+C01150	2026-12-15T11:51:34Z	witness	79	witness:dictionary	wellto	well to	witness
+C01151	2026-12-15T11:51:34Z	witness	81	witness:speck	©		witness
+C01152	2026-12-15T11:51:34Z	witness	96	witness:dictionary	Servus	Serous	witness
+C01153	2026-12-15T11:51:34Z	witness	96	witness:dictionary	réle	role	witness
+C01154	2026-12-15T11:51:34Z	witness	98	witness:dictionary	Bacsren	Bacsen	witness
+C01155	2026-12-15T11:51:34Z	witness	100	witness:dictionary	Turpa	Turba	witness
+C01156	2026-12-15T11:51:34Z	witness	104	witness:dictionary	untilit	until it	witness
+C01157	2026-12-15T11:51:34Z	witness	104	witness:dictionary	becomea	become a	witness
+C01158	2026-12-15T11:51:34Z	witness	107	witness:dictionary	dinerent	different	witness
+C01159	2026-12-15T11:51:34Z	witness	110	witness:dictionary	notbodies,	not bodies,	witness
+C01160	2026-12-15T11:51:34Z	witness	113	witness:dictionary	:t,	:it,	witness
+C01161	2026-12-15T11:51:34Z	witness	114	witness:dictionary	Tursa	Turba	witness
+C01162	2026-12-15T11:51:34Z	witness	114	witness:dictionary	Turpa	Turba	witness
+C01163	2026-12-15T11:51:34Z	witness	122	witness:dictionary	I[xir	Ixir	witness
+C01164	2026-12-15T11:51:34Z	witness	124	witness:dictionary	Erristus	Effistus	witness
+C01165	2026-12-15T11:51:34Z	witness	124	witness:dictionary	Tursa	Turba	witness
+C01166	2026-12-15T11:51:34Z	witness	124	witness:dictionary	may bemore	maybe more	witness
+C01167	2026-12-15T11:51:34Z	witness	124	witness:dictionary	per- ' manent	permanent	witness
+C01168	2026-12-15T11:51:34Z	witness	125	witness:dictionary	Turpa	Turba	witness
+C01169	2026-12-15T11:51:34Z	witness	131	witness:dictionary	Jarcus	Jargus	witness
+C01170	2026-12-15T11:51:34Z	witness	136	witness:dictionary	Darparis	Dardaris	witness
+C01171	2026-12-15T11:51:34Z	witness	139	witness:dictionary	Prato	Plato	witness
+C01172	2026-12-15T11:51:34Z	witness	141	witness:speck	_		witness
+C01173	2026-12-15T11:51:34Z	witness	148	witness:dictionary	PyTHacoras	Pythagoras	witness
+C01174	2026-12-15T11:51:34Z	witness	149	witness:dictionary	Turpa	Turba	witness
+C01175	2026-12-15T11:51:34Z	witness	151	witness:dictionary	Seethen	See then	witness
+C01176	2026-12-15T11:51:34Z	witness	154	witness:dictionary	notbodies,	not bodies,	witness
+C01177	2026-12-15T11:51:34Z	witness	160	witness:dictionary	Turpa	Turba	witness
+C01178	2026-12-15T11:51:34Z	witness	161	witness:speck	_		witness
+C01179	2026-12-15T11:51:34Z	witness	164	witness:dictionary	Tursa	Turba	witness
+C01180	2026-12-15T11:51:34Z	witness	165	witness:dictionary	ofits	of its	witness
+C01181	2026-12-15T11:51:34Z	witness	174	witness:dictionary	deathdealer	death dealer	witness
+C01182	2026-12-15T11:51:34Z	witness	176	witness:speck	_		witness
+C01183	2026-12-15T11:51:34Z	witness	176	witness:dictionary	Tursa:	Turba:	witness
+C01184	2026-12-15T11:51:34Z	witness	179	witness:dictionary	ofa	of a	witness
+C01185	2026-12-15T11:51:34Z	witness	181	witness:dictionary	Moszs	Moses	witness
+C01186	2026-12-15T11:51:34Z	witness	185	witness:speck	|		witness
+C01187	2026-12-15T11:51:34Z	witness	187	witness:dictionary	passesaway,	passes away,	witness
+C01188	2026-12-15T11:51:34Z	witness	191	witness:dictionary	jor	or	witness
+C01189	2026-12-15T11:51:34Z	witness	194	witness:dictionary	isaccomplished.	is accomplished.	witness
+C01190	2026-12-15T11:51:34Z	witness	195	witness:dictionary	Fiorus	Florus	witness
+C01191	2026-12-15T11:51:34Z	witness	197	witness:dictionary	Tursa	Turba	witness
+C01192	2026-12-15T11:51:34Z	witness	207	witness:dictionary	itis	it is	witness
+C01193	2026-12-15T11:54:02Z	ai	29	ai:footnote (note mark lost or misread in OCR; placed from the page image (";" was the ‡; "scaks" read "soaks"))	Tincture; results	Tincture^[The Greek Lexicon of Chrysopeia distinguishes two species of tincture, that which so permeates and soaks into a substance as to change its nature, and that which produces a superficial colouring.] results	claude
+C01194	2026-12-15T11:54:02Z	ai	30	ai:footnote (note mark lost or misread in OCR; placed from the page image ("!" was the ‡))	permanent Water,! and	permanent Water,^[The Book of El-Habib says that the virtue of eternal water is that of a spiritual blood. It is identified with [[D0026]] water, azure water, and water of sulphur. It is also primal sulphur. When boiled, it transforms the male (arsenic) into silver, and afterwards into gold. It is also said that copper is water of silver, which, after preparation, becomes eternal water. Interpreting later writers, Rulandus says that it is the philosophical solution of two perfect bodies, and he enumerates the contradictory names which have been assigned to it in alchemy.] and	claude
+C01195	2026-12-15T11:54:02Z	ai	31	ai:footnote (note mark lost or misread in OCR; placed from the page image ("”" was the *; "bloodcolour" is hyphenated at a line end in print: check))	Burnt Copper,” which	Burnt Copper,^[A short excursus On the Diversity of Burnt Copper is preserved among the writings of Zosimus, where it is noted that many persons prepare it by means of sulphur, and a process with sulphurated iron is quoted with high approbation from Democritus. Burnt copper is elsewhere defined by the same author as “the metal rendered blood-colour (in view of whitening) and tinged within and without.”] which	claude
+C01196	2026-12-15T11:54:02Z	ai	38	ai:footnote (note mark lost or misread in OCR; placed from the page image (the ‡ is in dispute D0030))	[[D0030]] Whatsoever	[[D0030]]^[Hermes, as quoted by Olympiodorus, defines smoke as intermediary between the warm and the dry.] Whatsoever	claude
+C01197	2026-12-15T11:54:02Z	ai	44	ai:footnote (note mark lost or misread in OCR; placed from the page image; continued on p. 45 ("Chrysopeta" read "Chrysopeia" as on p. 29))	same gum, which	same gum,^[The second recension says: “Gum of Scotia,” most [np. 45] probably a misprint for Scoria. Rulandus identifies philosophical gum with Ferment, Mercury, &c. The term is much used in alchemy, and is found in Zosimus, but without explanatory context. The Turba Philosophorum is not very clear on the subject of the philosophical gum, but it is as clear as the Greek Alchemists, for the Lexicon of Chrysopeia defines gum as the yolk of the egg, speaking philosophically and not literally; but the treatise on the Nomenclature of the Egg says that the white of egg is gum, among other things, speaking also philosophically, and without regard to the Lexicon.] which	claude
+C01198	2026-12-15T11:54:02Z	ai	46	ai:footnote (note mark lost or misread in OCR; placed from the page image ("!" was the ‡); continued on p. 47; check "remedy:" and the quote marks against print)	venom! penetrat	venom^[The theriac and poison of the stone are favourite subjects of discourse among early Latin Alchemists, like Petrus Bonus and, indeed, the sovereign remedy seems with all authors to have had a destructive as well as [np. 47] a constructive aspect. A Syriac treatise, fixed by M. Berthelot as belonging to the tenth or eleventh century, says that “the elixir resembles a poison, because of its violence and subtlety,” and Arabian alchemy contains many references to the venenum ignis. The Greek equivalent is ios, and this is recurring continually in the Byzantine Alchemical collection.] penetrat	claude
+C01199	2026-12-15T11:54:02Z	ai	55	ai:footnote (note mark lost or misread in OCR; placed from the page image ("t" was the †))	Kuhul; t let	Kuhul;^[The significance of the term Kuhul, or more accurately Kohol, is to be found in Syriac alchemy; it is the equivalent of alcool and sulphurated antimony in the form of an impalpable powder. Kuhul, or Koheul, is explained by Rulandus to be the Lead of the Philosophers. The Alcohol mentioned by M. Berthelot seems to be different from Alcool of wine, and is, in fact, the pure Part of any body separated from that which is impure.] let	claude
+C01200	2026-12-15T11:54:02Z	ai	67	ai:footnote (rest of the † note from p. 68, which OCR split off as a separate note)	In fact, says Hermes,]	In fact, says Hermes, “you will find it with me and with Agathodaimon.” M. Berthelot supposes this passage to allegorise upon the volatilisation of mercury. But the expression in the Turba recalls the passage of Synesius. Note also the mythology of Selenite, Lapis Arabicus, Aphroselinum, &c., supposed not only to reflect the likeness of the Moon, but to be “made from dew by the foam of the Moon.”—Rulandus.]	claude
+C01201	2026-12-15T11:54:02Z	ai	67	ai:reading (æ misread as "g" in both OCR passes)	Sputum Lung	Sputum Lunæ	claude
+C01202	2026-12-15T11:54:02Z	ai	79	ai:footnote (note mark lost or misread in OCR; placed from the page image (second "?" was the ‡))	quicksilver ?? The	quicksilver ?^[According to the alternative version:—“The nature of the one does not agree with the nature of the other.”] The	claude
+C01203	2026-12-15T11:54:02Z	ai	85	ai:footnote (note mark lost or misread in OCR; placed from the page image)	it colours. And	it colours.^[The second recension says that “it holds and colours all spirits, because Ethelia tinges all things when once it has been itself tinged.”] And	claude
+C01204	2026-12-15T11:54:02Z	ai	88	ai:footnote (note mark lost or misread in OCR; placed from the page image)	coins: its	coins:^[The second recension reads:—“And the soul shall remain, a tincture extracted out of many things, and imposed upon coins.”] its	claude
+C01205	2026-12-15T11:54:02Z	ai	91	ai:footnote (OCR joined the * and † notes and put the ‡ note at "envious"; split and re-placed from the page image (the † mark is dispute D0067))	remainder^[Otherwise: “a small quantity.” [[D0067]] The opprobrious term is omitted by the second recension, and the reference seems to be to the division of the water indicated in an earlier part of the colloquy.] of the water which the envious^[The second recension substitutes ‘ sand.”] ordered	remainder^[Otherwise: “a small quantity.”] of the water which the envious[[D0067]]^[The opprobrious term is omitted by the second recension, and the reference seems to be to the division of the water indicated in an earlier part of the colloquy.] ordered	claude
+C01206	2026-12-15T11:54:02Z	ai	91	ai:footnote (note mark lost or misread in OCR; placed from the page image ("!" was the ‡))	imbibe them! several	imbibe them^[The second recension substitutes “sand.”] several	claude
+C01207	2026-12-15T11:54:02Z	ai	91	ai:footnote (note mark lost or misread in OCR; placed from the page image)	appear unto you.§ Know	appear unto you.^[Otherwise: “until the hidden colours shall appear.”] Know	claude
+C01208	2026-12-15T11:54:02Z	ai	91	ai:footnote (note mark lost or misread in OCR; placed from the page image (‖ lost))	relinquished the work. Observe	relinquished the work.^[A common anecdote of the alchemists, reproduced with many variations, and even in Hermetic poems, such as Norton’s Ordinal of Alchemy.] Observe	claude
+C01209	2026-12-15T11:54:02Z	ai	109	ai:footnote (note mark lost or misread in OCR; placed from the page image)	human body. But	human body.^[Otherwise: “Therein is the spirit which you seek, which tinges, vivifies, gives health and life to bodies.”] But	claude
+C01210	2026-12-15T11:54:02Z	ai	126	ai:footnote (note mark lost or misread in OCR; placed from the page image ("”" was the *))	become warm.” The	become warm.^[The second recension reads: “bodies become spirits, and the spirits are made hot, and they tinge.”] The	claude
+C01211	2026-12-15T11:54:02Z	ai	141	ai:footnote (OCR split this note in two; joined from the page image)	^[in the second recension the passage reads thus:]	^[In the second recension the passage reads thus: “Concerning these the Philosophers also said: They fled not with flying things, and yet were they made flying.”]	claude
+C01212	2026-12-15T11:54:02Z	ai	147	ai:footnote (note mark lost or misread in OCR; placed from the page image ("f" was the †))	Magnesia; f b	Magnesia;^[The second recension reads: “It is nothing but vapour and water, while the regimen is nothing but the sublimation of quicksilver and its union with the body of magnesia.” [[D0115]]] b	claude
+C01213	2026-12-15T11:54:02Z	ai	160	ai:footnote (note mark lost or misread in OCR; placed from the page image ("t" was the †))	Exumenust saith	Exumenus^[For this name the second recension substitutes Obsemeganus.] saith	claude
+C01214	2026-12-15T11:54:02Z	ai	165	ai:footnote (note placed after the name (mark in dispute D0124); "ritneon" read "Pitheon" from the page image)	[[D0124]] saith	[[D0124]]^[The name in the second recension is Pitheon.] saith	claude
+C01215	2026-12-15T11:54:02Z	ai	174	ai:footnote (note placed at its mark (dispute D0130))	[[D0130]] and the	[[D0130]]^[Omitted in the second recension.] and the	claude
+C01216	2026-12-15T11:54:02Z	ai	174	ai:footnote (note mark lost or misread in OCR; placed from the page image ("’" was the §))	congealed,’ and that	congealed,^[For this nonsensical passage the second recension substitutes: “That which is cooked by the heat of the Sun is congealed.”] and that	claude
+C01217	2026-12-15T11:54:19Z	ai	9	ai:reading (note mark and opening quote misread)	^[* You have been told... that	^[“You have been told . . . that	claude
+C01218	2026-12-15T11:54:19Z	ai	36	ai:reading (note mark ate the capital; "ail" is "all")	^[sulphur, Mercury, and salt figure in ail	^[Sulphur, Mercury, and Salt figure in all	claude
+C01219	2026-12-15T11:54:19Z	ai	37	ai:reading ("A" misread as "&")	^[& further insight	^[A further insight	claude
+C01220	2026-12-15T11:54:19Z	ai	38	ai:reading ("T" misread)	^[£he second recension	^[The second recension	claude
+C01221	2026-12-15T11:54:19Z	ai	54	ai:reading ("Th" misread)	^[£ne second recension	^[The second recension	claude
+C01222	2026-12-15T11:54:19Z	ai	59	ai:reading ("A" and "i" misread)	^[4 commentary introduced tnto	^[A commentary introduced into	claude
+C01223	2026-12-15T11:54:19Z	ai	79	ai:reading (note mark and opening quote misread)	^[‘* The proper end	^[“The proper end	claude
+C01224	2026-12-15T11:54:19Z	ai	95	ai:reading (opening quote misread)	^[«When thou	^[“When thou	claude
+C01225	2026-12-15T11:54:19Z	ai	116	ai:reading (stray note mark)	^[* The second recension reads: “u	^[The second recension reads: “u	claude
+C01226	2026-12-15T11:54:19Z	ai	121	ai:reading (opening quote and "T" lost; "1s" is "is")	^[he whole mystery 1s in	^[“The whole mystery is in	claude
+C01227	2026-12-15T11:54:19Z	ai	123	ai:reading (capital T lost after the note mark)	^[the Greek alchemists	^[The Greek alchemists	claude
+C01228	2026-12-15T11:54:19Z	ai	127	ai:reading (capital T lost; "1s" is "is")	^[the speaker in the second recension 1s	^[The speaker in the second recension is	claude
+C01229	2026-12-15T11:54:19Z	ai	135	ai:reading (capital T lost after the note mark)	^[the Latin alchemists	^[The Latin alchemists	claude
+C01230	2026-12-15T11:54:19Z	ai	148	ai:reading ("T" lost after the note mark)	^[he ancient Latin	^[The ancient Latin	claude
+C01231	2026-12-15T11:56:39Z	ai	25	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	 [np. 27] meditate very carefully. And the]	]	claude
+C01232	2026-12-15T11:56:39Z	ai	27	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	Over these let us	Over these let us meditate very carefully. And the	claude
+C01233	2026-12-15T11:56:39Z	ai	128	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	 [np. 129] said—pound, cook, reiterate, and be 4]	]	claude
+C01234	2026-12-15T11:56:39Z	ai	129	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	divided the work when he	divided the work when he said—pound, cook, reiterate, and be	claude
+C01235	2026-12-15T11:56:39Z	ai	175	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	 [np. 176] cealed this disposition, yet spoke the]	]	claude
+C01236	2026-12-15T11:56:39Z	ai	176	ai:layout (body line read into the notes band by the layout step; moved back from the page image (word divided con-cealed))	while they have contruth	while they have concealed this disposition, yet spoke the truth	claude
+C01237	2026-12-15T11:56:39Z	ai	184	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	 [np. 185] mentally there is but one name, to]	]	claude
+C01238	2026-12-15T11:56:39Z	ai	185	ai:layout (body line read into the notes band by the layout step; moved back from the page image (word divided funda-mentally))	and yet fundawit,	and yet fundamentally there is but one name, to wit,	claude
+C01239	2026-12-15T11:56:39Z	ai	194	ai:layout (body line read into the notes band by the layout step; moved back from the page image)	 [np. 195] ter is entirely black, know that]	]	claude
+C01240	2026-12-15T11:56:39Z	ai	195	ai:layout (body line read into the notes band by the layout step; moved back from the page image (word divided mat-ter))	When ye see that the matwhiteness	When ye see that the matter is entirely black, know that whiteness	claude
+C01241	2026-12-15T11:56:39Z	ai	123	ai:footnote (p. 124 † note was joined to the p. 123 note)	 [np. 124] T Otherwise, “the body and soul which are in the vessel shall quickly perish.”]	]	claude
+C01242	2026-12-15T11:56:39Z	ai	124	ai:footnote (note placed at its mark ("t" was the †))	in the vessel.t\n	in the vessel.^[Otherwise, “the body and soul which are in the vessel shall quickly perish.”]\n	claude
+C01243	2026-12-15T11:56:39Z	ai	201	ai:footnote (OCR joined three notes (the † on p. 201 and both notes of p. 202); split and re-placed from the page images ("}" was the †))	fixed a the red stage. [[D0151]] The significance of this phrase is, of course, perfectly inscrutable, but is there any reference to the rostrum or rostellum of the alembic? [np. 202] " Greek, in common with all other alchemists, have recognised the necessity for ‘‘a certain lapse of time and [[D0152]] favourable moment.”’ See, Olympiodorus On the Sacred Art. [[D0153]] Compare the motto of Paracelsus: Alterius non sit qui suus esse potest.] Gold of the Beak.}	fixed a the red stage.] Gold of the Beak.^[[[D0151]] The significance of this phrase is, of course, perfectly inscrutable, but is there any reference to the rostrum or rostellum of the alembic?]	claude
+C01244	2026-12-15T11:56:39Z	ai	202	ai:footnote (note placed at its mark ("”" was the *))	the numbers of its days,” and	the numbers of its days,^[Greek, in common with all other alchemists, have recognised the necessity for “a certain lapse of time and [[D0152]] favourable moment.” See Olympiodorus On the Sacred Art.] and	claude
+C01245	2026-12-15T11:56:39Z	ai	202	ai:footnote (note placed at its mark ("t" was the †))	belong unto himself,t and	belong unto himself,^[[[D0153]] Compare the motto of Paracelsus: Alterius non sit qui suus esse potest.] and	claude
+C01246	2026-12-15T11:56:39Z	ai	202	ai:reading (speck after "it" read as an apostrophe)	when it’ is raw	when it is raw	claude
+C01247	2026-12-15T11:56:39Z	ai	69	ai:reading (the Greek word itself is missing in the print (only a speck); OCR read the speck as ".")	The Greek word. signifies	The Greek word signifies	claude
+C01248	2026-12-15T11:56:39Z	ai	i	ai:ornament (ornamental rule under the heading, not text)	[p. i] —_——0—\n	[p. i] 	claude
+C01249	2026-12-15T11:56:39Z	ai	1	ai:reading (drop capital A lost; name in capitals)	[p. 1] RISLEUS,	[p. 1] Arisleus,	claude
+C01250	2026-12-15T11:56:39Z	ai	6	ai:reading (note mark and "A" lost; "similar comparison" misread)	SIMUar Comparison [[D0008]]	A similar comparison [[D0008]]	claude
+C01251	2026-12-15T11:56:39Z	ai	50	ai:reading ("The One" (small capitals) misread)	“ Lhe UNE furnishes	“The One furnishes	claude
+C01252	2026-12-15T11:56:39Z	ai	72	ai:reading (Saturn sign ♄ lost in OCR)	fixed exalted alum, or ;	fixed exalted alum, or ♄;	claude
+C01253	2026-12-15T11:56:39Z	ai	192	ai:reading ("r" misread as "v" (italic))	[[D0145]] veplies:	[[D0145]] replies:	claude
+C01254	2026-12-15T11:56:39Z	ai	124	ai:reading (words run together in print spacing; "Effistus" in small capitals misread)	maybe more bold andcertain. Erristus saith	may be more bold and certain. Effistus saith	claude
+C01255	2026-12-15T11:56:39Z	ai	iv	ai:reading (small capitals)	ARTHUR Edward WAITE.	Arthur Edward Waite.	claude
+C01256	2026-12-15T11:56:39Z	ai	iii	ai:reading (print has the æ ligature)	Artis Auriferae Tractatus	Artis Auriferæ Tractatus	claude
+C01257	2026-12-15T11:56:39Z	ai	28	ai:reading (print has the æ ligature)	Latin mediaeval writers	Latin mediæval writers	claude
+C01258	2026-12-15T11:56:39Z	ai	96	ai:reading (misread; print has "Servus Fugitivus" (italics))	the Serous fugitivus	the Servus Fugitivus	claude
+C01259	2026-12-15T11:56:39Z	ai	96	ai:reading (print has the circumflex)	The fugitive role of	The fugitive rôle of	claude
+C01260	2026-12-15T11:56:39Z	ai	29	ai:hyphen (word divided at a line end with a hyphen; a compound)	the twenty first paragraph	the twenty-first paragraph	claude
+C01261	2026-12-15T11:56:39Z	ai	73	ai:hyphen (word divided at a line end with a hyphen; written two-thirds on p. 125)	the other two thirds be finished	the other two-thirds be finished	claude
+C01262	2026-12-15T11:56:39Z	ai	174	ai:hyphen (word divided at a line end with a hyphen; kept as a compound (check))	the dew of the death dealer is	the dew of the death-dealer is	claude
+C01263	2026-12-15T11:56:39Z	ai	157	ai:hyphen (word divided at a line end with a hyphen ("ricipe" is as printed))	ricipe of PseudoDemocritus	ricipe of Pseudo-Democritus	claude
+C01264	2026-12-15T11:56:39Z	ai	14	ai:reading (second half of the divided title folded into dispute D0016 (proposal now gives the whole title))	[[D0016]] SOPHORUM represents	[[D0016]] represents	claude
+C01265	2026-12-15T11:56:40Z	ai	8	ai:small-caps (name or word in small capitals misread with mixed case)	n saith the TurBa: —Thou 	n saith the Turba: —Thou 	claude
+C01266	2026-12-15T11:56:40Z	ai	14	ai:small-caps (name or word in small capitals misread with mixed case)	arning. The TurBa answere	arning. The Turba answere	claude
+C01267	2026-12-15T11:56:40Z	ai	19	ai:small-caps (name or word in small capitals misread with mixed case)	rlds.”] The TurBa saith:—	rlds.”] The Turba saith:—	claude
+C01268	2026-12-15T11:56:40Z	ai	20	ai:small-caps (name or word in small capitals misread with mixed case)	nd air. The TurBa saith: 	nd air. The Turba saith: 	claude
+C01269	2026-12-15T11:56:40Z	ai	23	ai:small-caps (name or word in small capitals misread with mixed case)	ep. And the TurBa:— Maste	ep. And the Turba:— Maste	claude
+C01270	2026-12-15T11:56:40Z	ai	25	ai:small-caps (name or word in small capitals misread with mixed case)	hereat the ‘TurBa saith:—	hereat the ‘Turba saith:—	claude
+C01271	2026-12-15T11:56:40Z	ai	59	ai:small-caps (name or word in small capitals misread with mixed case)	selves. The TurBa answere	selves. The Turba answere	claude
+C01272	2026-12-15T11:56:40Z	ai	61	ai:small-caps (name or word in small capitals misread with mixed case)	aith to the TurBa: The se	aith to the Turba: The se	claude
+C01273	2026-12-15T11:56:40Z	ai	74	ai:small-caps (name or word in small capitals misread with mixed case)	. Saith the TurBa: Let yo	. Saith the Turba: Let yo	claude
+C01274	2026-12-15T11:56:40Z	ai	87	ai:small-caps (name or word in small capitals misread with mixed case)	u todo! The TurBa answere	u todo! The Turba answere	claude
+C01275	2026-12-15T11:56:40Z	ai	93	ai:small-caps (name or word in small capitals misread with mixed case)	us. But the TurBa answere	us. But the Turba answere	claude
+C01276	2026-12-15T11:56:40Z	ai	94	ai:small-caps (name or word in small capitals misread with mixed case)	. Saith the TurBa: Why do	. Saith the Turba: Why do	claude
+C01277	2026-12-15T11:56:40Z	ai	118	ai:small-caps (name or word in small capitals misread with mixed case)	gnesia. The TurBa answere	gnesia. The Turba answere	claude
+C01278	2026-12-15T11:56:40Z	ai	134	ai:small-caps (name or word in small capitals misread with mixed case)	 water! The TurBa answere	 water! The Turba answere	claude
+C01279	2026-12-15T11:56:40Z	ai	137	ai:small-caps (name or word in small capitals misread with mixed case)	lphurs. The TurBa saith: 	lphurs. The Turba saith: 	claude
+C01280	2026-12-15T11:56:40Z	ai	162	ai:small-caps (name or word in small capitals misread with mixed case)	m them. The TurBa answere	m them. The Turba answere	claude
+C01281	2026-12-15T11:56:40Z	ai	163	ai:small-caps (name or word in small capitals misread with mixed case)	he sea. The TurBa answere	he sea. The Turba answere	claude
+C01282	2026-12-15T11:56:40Z	ai	17	ai:small-caps (name or word in small capitals misread with mixed case)	atures. The TuRBA answere	atures. The Turba answere	claude
+C01283	2026-12-15T11:56:40Z	ai	74	ai:small-caps (name or word in small capitals misread with mixed case)	ond Dictum\n\nTHEOPHILUS saith: 	ond Dictum\n\nTheophilus saith: 	claude
+C01284	2026-12-15T11:56:40Z	ai	176	ai:small-caps (name or word in small capitals misread with mixed case)	nth Dictum\n\nTHEOPHILUS saith: 	nth Dictum\n\nTheophilus saith: 	claude
+C01285	2026-12-15T11:56:40Z	ai	87	ai:small-caps (name or word in small capitals misread with mixed case)	xth Dictum\n\nZENON saith: 	xth Dictum\n\nZenon saith: 	claude
+C01286	2026-12-15T11:56:40Z	ai	66	ai:small-caps (name or word in small capitals misread with mixed case)	h him. Then PytHacoras saith :	h him. Then Pythagoras saith :	claude
+C01287	2026-12-15T11:56:40Z	ai	51	ai:small-caps (name or word in small capitals misread with mixed case)	rcomes all! PyrHacoras saith :	rcomes all! Pythagoras saith :	claude
+C01288	2026-12-15T11:56:40Z	ai	97	ai:small-caps (name or word in small capitals misread with mixed case)	not endure! BacseEn saith: 	not endure! Bacsen saith: 	claude
+C01289	2026-12-15T11:56:40Z	ai	14	ai:small-caps (name or word in small capitals misread with mixed case)	 Then saith ArisLeus :—O Dem	 Then saith Arisleus :—O Dem	claude
+C01290	2026-12-15T11:56:40Z	ai	7	ai:small-caps (name or word in small capitals misread with mixed case)	ird Dictum\n\nAnaxaGoras saith :	ird Dictum\n\nAnaxagoras saith :	claude
+C01291	2026-12-15T11:56:40Z	ai	12	ai:small-caps (name or word in small capitals misread with mixed case)	fth Dictum\n\nARISLEUS saith :	fth Dictum\n\nArisleus saith :	claude
+C01292	2026-12-15T11:56:40Z	ai	163	ai:small-caps (name or word in small capitals misread with mixed case)	rth Dictum\n\nANAxAGORAS Saith: Take t	rth Dictum\n\nAnaxagoras saith: Take t	claude
+C01293	2026-12-15T11:56:43Z	ai	13	ai:small-caps (name in small capitals; "saith" is lower case in print)	PARMENIDES Saith :	Parmenides saith :	claude
+C01294	2026-12-15T11:56:43Z	ai	30	ai:small-caps (name in small capitals misread with mixed case)	ARIsLEus saith	Arisleus saith	claude
+C01295	2026-12-15T11:56:43Z	ai	25	ai:reading (speck read as a quote mark)	Whereat the ‘Turba saith	Whereat the Turba saith	claude
+C01296	2026-12-15T11:57:34Z	ai	6	ai:small-caps (name in small capitals misread)	d Dictum\n\nExumprus saith	d Dictum\n\nExumdrus saith	claude
+C01297	2026-12-15T11:57:34Z	ai	156	ai:small-caps (name in small capitals misread)	d Dictum\n\nIxumprus saith	d Dictum\n\nIxumdrus saith	claude
+C01298	2026-12-15T11:57:34Z	ai	10	ai:small-caps (name in small capitals misread)	. 10] But Panvotrus saith	. 10] But Pandolfus saith	claude
+C01299	2026-12-15T11:57:34Z	ai	68	ai:small-caps (name in small capitals misread)	t Dictum\n\nPanpotrus saith	t Dictum\n\nPandolfus saith	claude
+C01300	2026-12-15T11:57:34Z	ai	143	ai:small-caps (name in small capitals misread)	h Dictum\n\nMonpus saith	h Dictum\n\nMundus saith	claude
+C01301	2026-12-15T11:57:34Z	ai	198	ai:small-caps (name in small capitals misread)	h Dictum\n\nMunvus^[In t	h Dictum\n\nMundus^[In t	claude
+C01302	2026-12-15T11:57:34Z	ai	89	ai:small-caps (name in small capitals misread)	h Dictum\n\nGrecorius^[The 	h Dictum\n\nGregorius^[The 	claude
+C01303	2026-12-15T11:57:34Z	ai	191	ai:small-caps (name in small capitals misread)	iganus,]\n\nExemicanus saith	iganus,]\n\nExemiganus saith	claude
+C01304	2026-12-15T11:57:34Z	ai	153	ai:small-caps (name in small capitals misread)	 Horrotcos^[In t	 Horfolcos^[In t	claude
+C01305	2026-12-15T11:57:34Z	ai	188	ai:small-caps (name in small capitals misread)	h Dictum\n\nHorrotcus saith	h Dictum\n\nHorfolcus saith	claude
+C01306	2026-12-15T11:57:34Z	ai	156	ai:reading (OCR misreading or words run together)	lently, O MHorfolcus, conc	lently, O Horfolcus, conc	claude
+C01307	2026-12-15T11:57:34Z	ai	139	ai:small-caps (name in small capitals misread)	f Cambar? Darparis answe	f Cambar? Dardaris answe	claude
+C01308	2026-12-15T11:57:34Z	ai	66	ai:small-caps (name in small capitals misread)	 Betus saith	 Belus saith	claude
+C01309	2026-12-15T11:57:34Z	ai	206	ai:small-caps (name in small capitals misread)	version,] Acmon saith	version,] Agmon saith	claude
+C01310	2026-12-15T11:57:34Z	ai	171	ai:small-caps (name in small capitals misread)	h Dictum\n\nBatcus^[[[D0	h Dictum\n\nBalgus^[[[D0	claude
+C01311	2026-12-15T11:57:34Z	ai	10	ai:small-caps (name in small capitals misread)	ther. The Tura saith	ther. The Turba saith	claude
+C01312	2026-12-15T11:57:34Z	ai	43	ai:small-caps (name in small capitals misread)	it.]\n\nThe Tura answe	it.]\n\nThe Turba answe	claude
+C01313	2026-12-15T11:57:34Z	ai	79	ai:small-caps (name in small capitals misread)	 you! The Tura answe	 you! The Turba answe	claude
+C01314	2026-12-15T11:57:34Z	ai	104	ai:small-caps (name in small capitals misread)	blic. The Tura\n 	blic. The Turba\n 	claude
+C01315	2026-12-15T11:57:34Z	ai	143	ai:small-caps (name in small capitals misread)	lone. The Tura answe	lone. The Turba answe	claude
+C01316	2026-12-15T11:57:34Z	ai	5	ai:small-caps (name in small capitals misread)	oud.\n\nThe Turpa saith	oud.\n\nThe Turba saith	claude
+C01317	2026-12-15T11:57:34Z	ai	28	ai:small-caps (name in small capitals misread)	 Turpa:—Mast	 Turba:—Mast	claude
+C01318	2026-12-15T11:57:34Z	ai	46	ai:small-caps (name in small capitals misread)	 &c.] The Turpa answe	 &c.] The Turba answe	claude
+C01319	2026-12-15T11:57:34Z	ai	82	ai:small-caps (name in small capitals misread)	ori.] The Turpa answe	ori.] The Turba answe	claude
+C01320	2026-12-15T11:57:34Z	ai	107	ai:small-caps (name in small capitals misread)	ufle. The Turpa saith	ufle. The Turba saith	claude
+C01321	2026-12-15T11:57:34Z	ai	112	ai:small-caps (name in small capitals misread)	. And the Turpa: The 	. And the Turba: The 	claude
+C01322	2026-12-15T11:57:34Z	ai	151	ai:small-caps (name in small capitals misread)	! And the Turpa: Do t	! And the Turba: Do t	claude
+C01323	2026-12-15T11:57:34Z	ai	165	ai:small-caps (name in small capitals misread)	same! The Turpa answe	same! The Turba answe	claude
+C01324	2026-12-15T11:57:34Z	ai	16	ai:small-caps (name in small capitals misread)	ouch. The Tursa answe	ouch. The Turba answe	claude
+C01325	2026-12-15T11:57:34Z	ai	70	ai:small-caps (name in small capitals misread)	aled. The Tursa answe	aled. The Turba answe	claude
+C01326	2026-12-15T11:57:34Z	ai	100	ai:small-caps (name in small capitals misread)	body. The Tursa answe	body. The Turba answe	claude
+C01327	2026-12-15T11:57:34Z	ai	108	ai:small-caps (name in small capitals misread)	? And the Tursa: Sinc	? And the Turba: Sinc	claude
+C01328	2026-12-15T11:57:34Z	ai	153	ai:small-caps (name in small capitals misread)	Saith the Tursa: Spea	Saith the Turba: Spea	claude
+C01329	2026-12-15T11:57:34Z	ai	177	ai:small-caps (name in small capitals misread)	tion. The Tursa answe	tion. The Turba answe	claude
+C01330	2026-12-15T11:57:34Z	ai	192	ai:reading (OCR misreading, checked against the page image)	And they: Doso. And 	And they: Do so. And 	claude
+C01331	2026-12-15T11:57:34Z	ai	56	ai:reading (OCR misreading or words run together)	 reads: * Aiterwards pound	 reads: * Afterwards pound	claude
+C01332	2026-12-15T11:57:34Z	ai	83	ai:reading (OCR misreading or words run together)	r to him. Andhe: I kn	r to him. And he: I kn	claude
+C01333	2026-12-15T11:57:34Z	ai	151	ai:reading (OCR misreading or words run together)	ndolphus! Andhe: The 	ndolphus! And he: The 	claude
+C01334	2026-12-15T11:57:34Z	ai	171	ai:reading (OCR misreading or words run together)	 do good. Andthey: Thou	 do good. And they: Thou	claude
+C01335	2026-12-15T11:57:34Z	ai	2	ai:reading (OCR misreading or words run together)	ras,^[The Greex alche	ras,^[The Greek alche	claude
+C01336	2026-12-15T11:57:34Z	ai	51	ai:reading (OCR misreading or words run together)	e knewit! Iswear to yo	e knewit! I swear to yo	claude
+C01337	2026-12-15T11:57:34Z	ai	146	ai:reading (OCR misreading or words run together)	ot one.^[“Tnere are o	ot one.^[“There are o	claude
+C01338	2026-12-15T11:57:34Z	ai	48	ai:reading (OCR misreading or words run together)	l itshall becomedry.^[The	l itshall become dry.^[The	claude
+C01339	2026-12-15T11:57:34Z	ai	66	ai:reading (OCR misreading or words run together)	ht not to betermed disci	ht not to be termed disci	claude
+C01340	2026-12-15T11:57:34Z	ai	72	ai:reading (OCR misreading or words run together)	extremely doubtiul, and 	extremely doubtful, and 	claude
+C01341	2026-12-15T11:57:34Z	ai	112	ai:reading (OCR misreading, checked against the page image)	[“ Of the eiders, says	[“ Of the elders, says	claude
+C01342	2026-12-15T11:57:34Z	ai	121	ai:reading (OCR misreading, checked against the page image)	ns except feeces.^[“Th	ns except fæces.^[“Th	claude
+C01343	2026-12-15T11:57:34Z	ai	34	ai:reading (OCR misreading, checked against the page image)	ure.^[The formulz which	ure.^[The formulæ which	claude
+C01344	2026-12-15T11:57:34Z	ai	61	ai:reading (OCR misreading or words run together)	osimus on ihe [[D00	osimus on the [[D00	claude
+C01345	2026-12-15T11:57:34Z	ai	99	ai:reading (OCR misreading or words run together)	ufle^[The ilexicographers of al	ufle^[The lexicographers of al	claude
+C01346	2026-12-15T11:57:34Z	ai	76	ai:reading (OCR misreading or words run together)	ntains in itselt) the 	ntains in itself) the 	claude
+C01347	2026-12-15T11:57:34Z	ai	48	ai:reading (OCR misreading or words run together)	s.] until itshall becom	s.] until it shall becom	claude
+C01348	2026-12-15T11:57:34Z	ai	121	ai:reading (OCR misreading or words run together)	e to your putpose. But 	e to your purpose. But 	claude
+C01349	2026-12-15T11:57:34Z	ai	83	ai:reading (OCR misreading or words run together)	[[D0061]] satth: May 	[[D0061]] saith: May 	claude
+C01350	2026-12-15T11:57:34Z	ai	45	ai:reading (OCR misreading, checked against the page image)	 scoriz, and 	 scoriæ, and 	claude
+C01351	2026-12-15T11:57:34Z	ai	58	ai:reading (OCR misreading, checked against the page image)	 theether, plac	 together, plac	claude
+C01352	2026-12-15T11:57:34Z	ai	22	ai:reading (OCR misreading or words run together)	ferred as toa prima	ferred as to a prima	claude
+C01353	2026-12-15T11:57:34Z	ai	87	ai:reading (OCR misreading or words run together)	dered you todo! The 	dered you to do! The 	claude
+C01354	2026-12-15T11:57:34Z	ai	36	ai:reading (OCR misreading or words run together)	nges them toitsowncolour. And 	nges them to its own colour. And 	claude
+C01355	2026-12-15T11:57:34Z	ai	109	ai:reading (OCR misreading or words run together)	ists, as, tor examp	ists, as, for examp	claude
+C01356	2026-12-15T11:57:34Z	ai	51	ai:reading (OCR misreading or words run together)	 Art, for whichye would	 Art, for which ye would	claude
+C01357	2026-12-15T11:57:34Z	ai	73	ai:reading (OCR misreading or words run together)	iginal is untransiatable; the 	iginal is untranslatable; the 	claude
+C01358	2026-12-15T11:57:34Z	ai	31	ai:reading (OCR misreading, checked against the page image)	 water of Etheliz until	 water of Etheliæ until	claude
+C01359	2026-12-15T11:57:34Z	ai	31	ai:reading (OCR misreading, checked against the page image)	comes red Etheliz. Use 	comes red Etheliæ. Use 	claude
+C01360	2026-12-15T11:57:38Z	ai	51	ai:reading (OCR misreading or words run together)	ye knewit!	ye knew it!	claude
+C01361	2026-12-15T11:57:38Z	ai	30	ai:reading (OCR misreading, checked against the page image)	waters or Etheliz,	waters or Etheliæ,	claude
+C01362	2026-12-15T11:57:45Z	ai	206	ai:heading (Centred heading "Conclusion." (italics) was run into the paragraph; made a level-2 heading like the Dicta)	Conclusion.^[This constitutes the last Dictum in the second recension, and is omitted from the longer version,] Agmon saith	## Conclusion^[This constitutes the last Dictum in the second recension, and is omitted from the longer version.]\n\nAgmon saith	claude
+C01363	2026-12-15T11:57:48Z	house	25	house:quotes	‘‘An	“An	quotes
+C01364	2026-12-15T11:57:48Z	house	44	house:quotes	coagulated.”’	coagulated.”	quotes
+C01365	2026-12-15T11:57:48Z	house	49	house:quotes	snow.”’	snow.”	quotes
+C01366	2026-12-15T11:57:48Z	house	66	house:quotes	aphroselinon.’’	aphroselinon.”	quotes
+C01367	2026-12-15T11:57:48Z	house	88	house:quotes	‘“‘Crocus	“‘Crocus	quotes
+C01368	2026-12-15T11:57:48Z	house	92	house:quotes	‘“‘intenser	“‘intenser	quotes
+C01369	2026-12-15T11:57:48Z	house	109	house:quotes	‘‘for	“for	quotes
+C01370	2026-12-15T11:57:48Z	house	112	house:quotes	‘‘The	“The	quotes
+C01371	2026-12-15T11:57:48Z	house	112	house:quotes	Philosophers,”’	Philosophers,”	quotes
+C01372	2026-12-15T11:57:48Z	house	133	house:quotes	‘‘our	“our	quotes
+C01373	2026-12-15T11:57:48Z	house	136	house:quotes	“‘sulphur	“sulphur	quotes
+C01374	2026-12-15T11:57:48Z	house	138	house:quotes	vulgar.”’]	vulgar.”]	quotes
+C01375	2026-12-15T11:57:48Z	house	150	house:quotes	‘“which	“which	quotes
+C01376	2026-12-15T11:57:48Z	house	182	house:quotes	sense.”’]	sense.”]	quotes
+C01377	2026-12-15T11:57:48Z	house	184	house:quotes	etc.”’]	etc.”]	quotes
+C01378	2026-12-15T11:57:48Z	house	188	house:quotes	‘‘irom	“irom	quotes
+C01379	2026-12-15T11:58:03Z	house	iii	house:quotes	“‘ 	“	quotes
+C01380	2026-12-15T11:58:03Z	house	iii	house:quotes	“ 	“	quotes
+C01381	2026-12-15T11:58:03Z	house	iii	house:quotes	“ 	“	quotes
+C01382	2026-12-15T11:58:03Z	house	iv	house:quotes	‘‘ 	“	quotes
+C01383	2026-12-15T11:58:03Z	house	iv	house:quotes	 ”	”	quotes
+C01384	2026-12-15T11:58:03Z	house	2	house:quotes	‘‘ 	“	quotes
+C01385	2026-12-15T11:58:03Z	house	2	house:quotes	“ 	“	quotes
+C01386	2026-12-15T11:58:03Z	house	3	house:quotes	‘‘ 	“	quotes
+C01387	2026-12-15T11:58:03Z	house	13	house:quotes	“ 	“	quotes
+C01388	2026-12-15T11:58:03Z	house	14	house:quotes	‘“ 	“	quotes
+C01389	2026-12-15T11:58:03Z	house	17	house:quotes	‘‘ 	“	quotes
+C01390	2026-12-15T11:58:03Z	house	19	house:quotes	‘‘ 	“	quotes
+C01391	2026-12-15T11:58:03Z	house	35	house:quotes	“‘ 	“	quotes
+C01392	2026-12-15T11:58:03Z	house	38	house:quotes	‘‘ 	“	quotes
+C01393	2026-12-15T11:58:03Z	house	39	house:quotes	‘‘ 	“	quotes
+C01394	2026-12-15T11:58:03Z	house	44	house:quotes	“ 	“	quotes
+C01395	2026-12-15T11:58:03Z	house	48	house:quotes	“ 	“	quotes
+C01396	2026-12-15T11:58:03Z	house	54	house:quotes	“ 	“	quotes
+C01397	2026-12-15T11:58:03Z	house	66	house:quotes	‘‘ 	“	quotes
+C01398	2026-12-15T11:58:03Z	house	67	house:quotes	‘‘ 	“	quotes
+C01399	2026-12-15T11:58:03Z	house	67	house:quotes	“ 	“	quotes
+C01400	2026-12-15T11:58:03Z	house	71	house:quotes	‘‘ 	“	quotes
+C01401	2026-12-15T11:58:03Z	house	79	house:quotes	‘‘ 	“	quotes
+C01402	2026-12-15T11:58:03Z	house	82	house:quotes	“ 	“	quotes
+C01403	2026-12-15T11:58:03Z	house	83	house:quotes	“ 	“	quotes
+C01404	2026-12-15T11:58:03Z	house	83	house:quotes	‘‘ 	“	quotes
+C01405	2026-12-15T11:58:03Z	house	84	house:quotes	“ 	“	quotes
+C01406	2026-12-15T11:58:03Z	house	84	house:quotes	‘‘ 	“	quotes
+C01407	2026-12-15T11:58:03Z	house	89	house:quotes	‘‘ 	“	quotes
+C01408	2026-12-15T11:58:03Z	house	92	house:quotes	“ 	“	quotes
+C01409	2026-12-15T11:58:03Z	house	101	house:quotes	“‘ 	“	quotes
+C01410	2026-12-15T11:58:03Z	house	105	house:quotes	‘‘ 	“	quotes
+C01411	2026-12-15T11:58:03Z	house	106	house:quotes	“ 	“	quotes
+C01412	2026-12-15T11:58:03Z	house	108	house:quotes	“ 	“	quotes
+C01413	2026-12-15T11:58:03Z	house	110	house:quotes	“ 	“	quotes
+C01414	2026-12-15T11:58:03Z	house	110	house:quotes	‘“ 	“	quotes
+C01415	2026-12-15T11:58:03Z	house	110	house:quotes	“ 	“	quotes
+C01416	2026-12-15T11:58:03Z	house	112	house:quotes	“ 	“	quotes
+C01417	2026-12-15T11:58:03Z	house	118	house:quotes	“ 	“	quotes
+C01418	2026-12-15T11:58:03Z	house	123	house:quotes	‘‘ 	“	quotes
+C01419	2026-12-15T11:58:03Z	house	127	house:quotes	‘‘ 	“	quotes
+C01420	2026-12-15T11:58:03Z	house	128	house:quotes	‘“ 	“	quotes
+C01421	2026-12-15T11:58:03Z	house	132	house:quotes	‘‘ 	“	quotes
+C01422	2026-12-15T11:58:03Z	house	135	house:quotes	‘‘ 	“	quotes
+C01423	2026-12-15T11:58:03Z	house	137	house:quotes	‘‘ 	“	quotes
+C01424	2026-12-15T11:58:03Z	house	138	house:quotes	‘‘ 	“	quotes
+C01425	2026-12-15T11:58:03Z	house	140	house:quotes	‘‘ 	“	quotes
+C01426	2026-12-15T11:58:03Z	house	144	house:quotes	“ 	“	quotes
+C01427	2026-12-15T11:58:03Z	house	149	house:quotes	‘‘ 	“	quotes
+C01428	2026-12-15T11:58:03Z	house	152	house:quotes	“ 	“	quotes
+C01429	2026-12-15T11:58:03Z	house	152	house:quotes	 ”	”	quotes
+C01430	2026-12-15T11:58:03Z	house	152	house:quotes	“ 	“	quotes
+C01431	2026-12-15T11:58:03Z	house	153	house:quotes	‘‘ 	“	quotes
+C01432	2026-12-15T11:58:03Z	house	154	house:quotes	‘‘ 	“	quotes
+C01433	2026-12-15T11:58:03Z	house	155	house:quotes	“ 	“	quotes
+C01434	2026-12-15T11:58:03Z	house	156	house:quotes	‘‘ 	“	quotes
+C01435	2026-12-15T11:58:03Z	house	157	house:quotes	‘‘ 	“	quotes
+C01436	2026-12-15T11:58:03Z	house	173	house:quotes	‘‘ 	“	quotes
+C01437	2026-12-15T11:58:03Z	house	187	house:quotes	‘‘ 	“	quotes
+C01438	2026-12-15T11:58:03Z	house	188	house:quotes	“ 	“	quotes
+C01439	2026-12-15T11:58:03Z	house	192	house:quotes	‘“ 	“	quotes
+C01440	2026-12-15T11:58:03Z	house	197	house:quotes	‘‘ 	“	quotes
+C01441	2026-12-15T11:58:03Z	house	88	house:quotes	“‘Crocus	“Crocus	quotes
+C01442	2026-12-15T11:58:03Z	house	92	house:quotes	“‘intenser	“intenser	quotes
+C01443	2026-12-15T11:59:12Z	ai	25	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0025 is its mark))	 [[D0025]] The reader will not fail to observe the artless way in which this passage betrays the whole dialogue as a literary composition.		claude
+C01444	2026-12-15T11:59:12Z	ai	25	ai:footnote (note placed at its mark ("+" in the OCR) from the page image)	foolish,+ nor	foolish,^[[[D0025]] The reader will not fail to observe the artless way in which this passage betrays the whole dialogue as a literary composition.] nor	claude
+C01445	2026-12-15T11:59:12Z	ai	49	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0038 is its mark))	 [[D0038]] The alternative reading is: water of talc. 5		claude
+C01446	2026-12-15T11:59:12Z	ai	49	ai:footnote (note placed at its mark ("t~" in the OCR) from the page image)	calx ;t~cook	calx;^[[[D0038]] The alternative reading is: water of talc. 5] cook	claude
+C01447	2026-12-15T11:59:12Z	ai	60	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0045 is its mark))	 [[D0045]] The second recension reads: ‘becomes a mighty spirit among spirits.”		claude
+C01448	2026-12-15T11:59:12Z	ai	60	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	spirits.t So	spirits.^[[[D0045]] The second recension reads: ‘becomes a mighty spirit among spirits.”] So	claude
+C01449	2026-12-15T11:59:12Z	ai	69	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0048 is its mark))	 [[D0048]] The symbolism of the venom of the philosophers is also found in Zosimus, commenting upon Democritus. [np. 70] The Greek word signifies, says an annotation of M. Berthelot, the rouille of metals, the specific virtue of bodies, and the venom of serpents. According to Zosimus, it is the spirit separated from the substance of a body.— On Virtue and Interpretation.		claude
+C01450	2026-12-15T11:59:12Z	ai	69	ai:footnote (note placed at its mark ("}" in the OCR) from the page image)	venom} is	venom^[[[D0048]] The symbolism of the venom of the philosophers is also found in Zosimus, commenting upon Democritus. [np. 70] The Greek word signifies, says an annotation of M. Berthelot, the rouille of metals, the specific virtue of bodies, and the venom of serpents. According to Zosimus, it is the spirit separated from the substance of a body.— On Virtue and Interpretation.] is	claude
+C01451	2026-12-15T11:59:12Z	ai	82	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0058 is its mark))	 [[D0058]] The Greek alchemists claim to have accomplished the fixation of Mercury by means of the Body of Magnesia, by which Zosimus understands molybdochalchos. An unassigned fragment of the Byzantine collection has the following poetical reference to the fixation of Mercury :— “Mercury is obtained in like manner with artificial cinnabar, a rare substance, that is, one met with rarely. I refer to cinnabar obtained by the dry way and a suitable roasting. It is that above all which is termed dried and easily volatilised, employed in the testing of souls. Having become an etherised spirit, it darts towards the upper hemisphere; it descends and ascends, avoiding the action of the fire, until, quitting its [[D0059]] of fugitive, it reaches a state of wisdom. Until it has attained this condition, it is difficult to retain, and is [[D0060]] of the All. {} ‘* With its body,” says the second recension; it is a printer’s choice between compari and corpori.		claude
+C01452	2026-12-15T11:59:12Z	ai	82	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	quicksilver,t must	quicksilver,^[[[D0058]] The Greek alchemists claim to have accomplished the fixation of Mercury by means of the Body of Magnesia, by which Zosimus understands molybdochalchos. An unassigned fragment of the Byzantine collection has the following poetical reference to the fixation of Mercury :— “Mercury is obtained in like manner with artificial cinnabar, a rare substance, that is, one met with rarely. I refer to cinnabar obtained by the dry way and a suitable roasting. It is that above all which is termed dried and easily volatilised, employed in the testing of souls. Having become an etherised spirit, it darts towards the upper hemisphere; it descends and ascends, avoiding the action of the fire, until, quitting its [[D0059]] of fugitive, it reaches a state of wisdom. Until it has attained this condition, it is difficult to retain, and is [[D0060]] of the All. {} ‘* With its body,” says the second recension; it is a printer’s choice between compari and corpori.] must	claude
+C01453	2026-12-15T11:59:12Z	ai	84	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0063 is its mark))	 [[D0063]] Zosimus, commenting upon Mary, concludes that the Body of Magnesia is molybdochalchos, or black lead. [See note on p. 82.] The confusion of old chemistry on the subject of the last substance is well known.		claude
+C01454	2026-12-15T11:59:12Z	ai	84	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	Magnesia,t	Magnesia,^[[[D0063]] Zosimus, commenting upon Mary, concludes that the Body of Magnesia is molybdochalchos, or black lead. [See note on p. 82.] The confusion of old chemistry on the subject of the last substance is well known.]	claude
+C01455	2026-12-15T11:59:12Z	ai	89	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0066 is its mark))	 [[D0066]] The comparison of the Stone in its splendour to gleaming marble is found, among other of the Greek [np. 90] alchemists, in Zosimus, and especially in his Detailed Exposition of the Work, where, however, he is quoting Democritus. ‘ Mark the Philosopher, seized with a divine transport, on the subject of this white sulphur: If the preparation become like unto marble, then is there a great mystery.” And again, having cited Stephanus, he proceeds: “Now, that which tinges tinctures and tinged substances, the same is divine water, the great mystery, which is like unto marble.”		claude
+C01456	2026-12-15T11:59:12Z	ai	89	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	splendour.t	splendour.^[[[D0066]] The comparison of the Stone in its splendour to gleaming marble is found, among other of the Greek [np. 90] alchemists, in Zosimus, and especially in his Detailed Exposition of the Work, where, however, he is quoting Democritus. ‘ Mark the Philosopher, seized with a divine transport, on the subject of this white sulphur: If the preparation become like unto marble, then is there a great mystery.” And again, having cited Stephanus, he proceeds: “Now, that which tinges tinctures and tinged substances, the same is divine water, the great mystery, which is like unto marble.”]	claude
+C01457	2026-12-15T11:59:12Z	ai	110	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0082 is its mark))	 [[D0082]] The counsel of Olympiodorus is similar: “The fire must burn with moderation and gentleness, lest the vapour should escape in smoke and be lost,” And, again: “* Know that this Art is not practised by means of a fierce fire.”		claude
+C01458	2026-12-15T11:59:12Z	ai	110	ai:footnote (note placed at its mark ("!" in the OCR) from the page image)	hands,!	hands,^[[[D0082]] The counsel of Olympiodorus is similar: “The fire must burn with moderation and gentleness, lest the vapour should escape in smoke and be lost,” And, again: “* Know that this Art is not practised by means of a fierce fire.”]	claude
+C01459	2026-12-15T11:59:12Z	ai	133	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0099 is its mark))	 [[D0099]] There is a variation in the second recension: ‘I signify to future generations that the rotundum which converts copper into four is from one thing.”		claude
+C01460	2026-12-15T11:59:12Z	ai	133	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	one thing.t\n	one thing.^[[[D0099]] There is a variation in the second recension: ‘I signify to future generations that the rotundum which converts copper into four is from one thing.”]\n	claude
+C01461	2026-12-15T11:59:12Z	ai	138	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0107 is its mark))	 [[D0107]] According to the second recension, they are not tinged, “except copper, which then tinges the coins of the vulgar.”		claude
+C01462	2026-12-15T11:59:12Z	ai	138	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	populace.t	populace.^[[[D0107]] According to the second recension, they are not tinged, “except copper, which then tinges the coins of the vulgar.”]	claude
+C01463	2026-12-15T11:59:12Z	ai	148	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0117 is its mark))	 [[D0117]] According to the second recension: ‘the clean water which is from sulphur is not derived from sulphur [np. 149] alone, but is composed of several things which make up one sulphur.”		claude
+C01464	2026-12-15T11:59:12Z	ai	148	ai:footnote (note placed at its mark ("t" in the OCR) from the page image)	sulphurs.t	sulphurs.^[[[D0117]] According to the second recension: ‘the clean water which is from sulphur is not derived from sulphur [np. 149] alone, but is composed of several things which make up one sulphur.”]	claude
+C01465	2026-12-15T11:59:12Z	ai	153	ai:footnote (OCR joined this note to the one before it; moved to its own mark (dispute D0122 is its mark))	 [[D0122]] According to the second recension: ‘' when the fire is increased and the vessel sealed effectually, lest the body of the copper and its flying spirit be extracted.”		claude
+C01466	2026-12-15T11:59:12Z	ai	153	ai:footnote (note placed at its mark ("}" in the OCR) from the page image)	extracted,}	extracted,^[[[D0122]] According to the second recension: ‘' when the fire is increased and the vessel sealed effectually, lest the body of the copper and its flying spirit be extracted.”]	claude
+C01467	2026-12-15T11:59:25Z	ai	82	ai:footnote (OCR joined the ‡ note to the one before it; moved to its mark ("{" in the OCR))	 {} ‘* With its body,” says the second recension; it is a printer’s choice between compari and corpori.] must mix it with its equal.{	] must mix it with its equal.^[“With its body,” says the second recension; it is a printer’s choice between compari and corpori.]	claude
+C01468	2026-12-15T11:59:25Z	ai	108	ai:footnote (OCR joined the † note to the * note; moved to its mark (dispute D0080))	Zeunon. {| The second recension has an important variation: “The words of the Egyptians have led us into error.”]	Zeunon.]	claude
+C01469	2026-12-15T11:59:25Z	ai	108	ai:footnote (note placed at its mark (dispute D0080) from the page image)	the sayings of the [[D0080]] because	the sayings of the [[D0080]]^[The second recension has an important variation: “The words of the Egyptians have led us into error.”] because	claude
+C01470	2026-12-15T11:59:25Z	ai	49	ai:layout (printer’s signature "E" at the foot of the page read into the note)	water of talc. 5]	water of talc.]	claude
+C01471	2026-12-15T11:59:25Z	ai	182	ai:footnote (OCR joined the † note to the * note; moved to its mark ("Alociz"))	candidus. [[D0135]] A severe critic, having failed to trace this term, might suggest a slight emendation, and read [[D0136]] [[D0137]] many words and no sense.”]	candidus.]	claude
+C01472	2026-12-15T11:59:25Z	ai	182	ai:footnote († note (Alogiæ) belongs here; the ‡ note moves to "bird.")	powder of Alociz,^[This entire passage is considerably shortened in the second recension, which simply observes that out of the powder mentioned at the beginning, instruments adapted to the egg are composed, but that at the same time the envious have omitted to name the egg, etc.]	powder of Alociz,^[[[D0135]] A severe critic, having failed to trace this term, might suggest a slight emendation, and read [[D0136]] [[D0137]] many words and no sense.”]	claude
+C01473	2026-12-15T11:59:25Z	ai	182	ai:footnote (‡ note placed at its mark ("bird.‡"), from the page image)	nor of what bird. And know ye	nor of what bird.^[This entire passage is considerably shortened in the second recension, which simply observes that out of the powder mentioned at the beginning, instruments adapted to the egg are composed, but that at the same time the envious have omitted to name the egg, etc.] And know ye	claude
