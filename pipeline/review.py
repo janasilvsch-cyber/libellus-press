@@ -179,12 +179,13 @@ def split_parts(ch: dict, target: int) -> list[dict]:
     cur: list = []
     heads: list[str] = []
     for pnum, chunk in ch["pages"]:
-        h2 = re.findall(r"(?m)^## (.*)$", chunk)
+        # heading text only: no footnote, nor the paragraph a page chunk may run on into
+        h2 = [re.split(r"\^\[|\s{2,}|\n", h)[0].strip() for h in re.findall(r"(?m)^## (.*)$", chunk)]
         if h2 and len(cur) >= target:
             parts.append({"pages": cur, "heads": heads})
             cur, heads = [], []
         cur.append((pnum, chunk))
-        heads += h2
+        heads += [h if len(h) <= 40 else h.split(",")[0] for h in h2]  # short form of a long title
     if cur:
         if parts and len(cur) < target // 3:  # a short tail joins the part before
             parts[-1]["pages"] += cur
