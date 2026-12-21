@@ -10,11 +10,17 @@ not start a sentence, a paragraph or a quotation, and that title.toml [case]
 does not protect. Each change is logged (rule house:case) with the word as
 printed and the page, so it can be checked and reversed.
 
+Words printed in capitals (THE ALL IS MIND) get the same treatment, logged as
+house:caps: lower-case, except a [case] keep word (THE ALL -> the All), the
+first word of a sentence, and the names of the principles (THE PRINCIPLE OF
+GENDER -> The Principle of Gender). [case] caps_map gives a fixed form for a
+phrase ("THREE INITIATES" = "Three Initiates").
+
 Never touched:
   * headings (lines starting with #), [p. N] markers and [[D0001]] dispute markers
   * a word at the start of a paragraph or sentence (after . ! ? : or an em dash),
     or at the start of a quotation or parenthesis
-  * words in capitals (THE ALL) and words with inner capitals (SuperMan)
+  * words with inner capitals (SuperMan), and roman numerals (VII.)
   * the pronoun I and single letters
   * words in [case] keep (proper names: Hermes, Egypt, Kybalion, God ...)
   * text matched by a [case] keep_phrases regex ("The Kybalion", "Principle of \\w+")
@@ -82,6 +88,31 @@ def lower_word(w: str) -> str:
     return "-".join(p[:1].lower() + p[1:] for p in w.split("-"))
 
 
+ROMAN_RE = re.compile(r"[IVXLC]+")
+
+
+def from_caps(body: str, m: re.Match, w: str, keep: set, caps_map: dict, title_pos: set) -> str | None:
+    """Modern form of a word printed in capitals (THE ALL -> the All), or None to leave it."""
+    if ROMAN_RE.fullmatch(w):
+        return None  # chapter and list numbers: II., VII.
+    # Phrases with a fixed modern form (title.toml [case] caps_map), e.g. a signature.
+    for caps, cased in caps_map.items():
+        cw, nw = caps.split(), cased.split()
+        for k, part in enumerate(cw):
+            if part == w:
+                a = m.start()
+                # Walk back k words and check the whole phrase is here.
+                pre = re.findall(r"[A-Z’'-]+", body[max(0, a - 80):a])[-k:] if k else []
+                post = re.findall(r"[A-Z’'-]+", body[m.end():m.end() + 80])[:len(cw) - k - 1]
+                if pre + [w] + post == cw:
+                    return nw[k]
+    base = re.sub(r"(’S|'S)$", "", w)
+    cap = (base.lower() in keep or base.split("-")[0].lower() in keep or m.start() in title_pos
+           or starts_sentence(body, m.start()))
+    low = w.lower()
+    return "-".join(p[:1].upper() + p[1:] for p in low.split("-")) if cap else low
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("title")
@@ -95,6 +126,7 @@ def main() -> None:
     cfg = t.cfg.get("case", {})
     keep = {w.lower() for w in cfg.get("keep", [])}
     phrases = cfg.get("keep_phrases", [])
+    caps_map = cfg.get("caps_map", {})
 
     parts = re.split(r"(?m)^(# .*)$", t.master.read_text(encoding="utf-8"))
     log = None if args.dry_run else ChangeLog(t)
@@ -108,6 +140,10 @@ def main() -> None:
         idx = 2 + 2 * k
         body = parts[idx]
         spans = protected_spans(body, phrases)
+        # Words in capitals that keep a capital letter: the names of the principles.
+        title_pos = set()
+        for pm in re.finditer(r"\bPRINCIPLES? OF [A-Z]+(?: AND [A-Z]+)?", body):
+            title_pos |= {w.start() for w in WORD.finditer(body, pm.start(), pm.end()) if w.group() not in ("OF", "AND")}
         out, last = [], 0
         for m in WORD.finditer(body):
             w = m.group()
@@ -116,7 +152,20 @@ def main() -> None:
             if any(a <= m.start() < b for a, b in spans):
                 continue
             if re.fullmatch(r"[A-Z’'-]+", w):
-                continue  # capitals: THE ALL, display text
+                new = from_caps(body, m, w, keep, caps_map, title_pos)
+                if new is None or new == w:
+                    continue
+                rule = "house:caps"
+                pg = re.findall(r"\[p\. ([^\]]+)\]", body[:m.start()])
+                page = pg[-1] if pg else "?"
+                n += 1
+                counts[w] += 1
+                sample.setdefault(w, f"p. {page}: …{MARKER.sub('', body[max(0, m.start() - 50):m.end() + 40]).strip()}…".replace("\n", " "))
+                if log:
+                    log.add("house", page, rule, w, new, who="case")
+                out.append(body[last:m.start()] + new)
+                last = m.end()
+                continue
             base = re.sub(r"(’s|'s|’)$", "", w)
             if base.lower() in keep or base.split("-")[0].lower() in keep:
                 continue
