@@ -1,6 +1,6 @@
 ---
 name: run-pipeline
-description: Run one or more stages of the libellus-press text pipeline (ocr, collate, clean, structure, witness, quotes, review, sync, build) on a title, check the result, and report. Use when asked to OCR a scan, rebuild master.md, make a review PDF, sync Jack's markup, or build the print PDF and EPUB.
+description: Run one or more stages of the libellus-press text pipeline (ocr, collate, clean, structure, witness, quotes, case, review, sync, build) on a title, check the result, and report. Use when asked to OCR a scan, rebuild master.md, make a review PDF, sync Jack's markup, or build the print PDF and EPUB.
 argument-hint: "<title folder or code> [stage ...]"
 ---
 
@@ -29,7 +29,7 @@ Run from the root of the `libellus-press` repo. If you are elsewhere, find it
 | 3c | witness | `python3 pipeline/witness.py <title> <other-ocr.txt> [--from-chapter N] [--dry-run] [--report F] [--anchor --drop REGEX --label NAME] [--proposals-only]` | third-witness fixes of non-words, hints into disputes. `--anchor` finds each chapter in a witness laid out differently (an e-text); `--proposals-only` only writes hints |
 | 3e | hand fixes | `python3 pipeline/fix.py <title> --page N --old … --new … --why …` or `--batch fixes.tsv` | logged corrections read from the page image (lost headings, footnotes whose mark OCR missed, catchwords). Never closes a dispute |
 | 3d | quotes | `python3 pipeline/quotes.py <title> [--from-chapter N] [--dry-run]` | curly double quotes, closed em dashes, logged |
-| 3e | case | `python3 pipeline/case.py <title> [--dry-run] [--report caps.md]` | lower-cases mid-sentence capitals on common words; proper names in title.toml `[case] keep`; logged as house:case; safe to re-run after a sync |
+| 3f | case | `python3 pipeline/case.py <title> --dry-run --report caps.md`, then without `--dry-run` | **default for every title.** Modern capitals: lower-cases mid-sentence capitals on common words (house:case), converts words in capitals (house:caps; THE ALL -> the All) and sets capitals used for emphasis in italics (house:emphasis). Names kept for every title: `pipeline/data/case-keep.txt`; this book's own names go in title.toml `[case] keep`. Read the report first and add the book's names (characters, places, spellings like Asclepios) before the real run. Re-run after every sync: it only touches what is left |
 | 4 | review | `python3 pipeline/review.py <title> --chapter N` or `--all` | `review/chNN-review.pdf` |
 | 5 | Jack reads | (Jack, in Acrobat; signs off in Notion) | |
 | 6 | sync | `python3 pipeline/sync.py <title> <marked.pdf> [--dry-run]` | `master.md`, `changes.log`, `review/chNN-sync-report.md` |

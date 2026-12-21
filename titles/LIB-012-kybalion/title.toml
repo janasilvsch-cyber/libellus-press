@@ -35,29 +35,15 @@ chapter_re = '^(CHAP\w{3,4}\s+\S{1,6}|INT\w{3,6}TION)\.?$'
 renumber = true
 
 [case]
-# Modern capitalization (pipeline/case.py, rule house:case). Every Title-case
-# word in mid-sentence is lower-cased except these. Proper names, peoples and
-# languages, named works and characters, and terms that stay capitalized in
-# modern English.
+# Modern capitalization (pipeline/case.py, rules house:case, house:caps,
+# house:emphasis). Names kept for every title are in pipeline/data/case-keep.txt;
+# these are this book's own: its title, characters and people it names, and
+# "All" (the book's name for THE ALL).
 keep = [
-  # the book and its doctrine
-  "Kybalion", "Hermes", "Trismegistus", "Thoth", "Hermetic", "Hermetics", "Hermetist", "Hermetists",
-  "Hermeticism", "Hermeticists",
-  # God and named beings
-  "God", "Gods’", "Satan", "Beelzeub", "Beelzebub", "Lucifer", "Devil", "Isis", "Venus", "Apollo", "Appollo", "Brahm",
-  # places, peoples, languages
-  "Egypt", "Egyptian", "Egyptians", "Greece", "Greek", "Grecian", "Rome", "Roman", "India", "Indian",
-  "Persia", "Chaldea", "Medea", "China", "Japan", "Assyria", "Ganges", "Sphinx", "Pyramids",
-  "Christian", "Christians", "Christianity", "Jewish", "Gnostics", "Brahmans", "Latin", "English",
-  "Church", "Middle", "Ages", "Hindu", "Hindus", "Oriental", "Western", "Eastern",
-  # people and characters
-  "Abraham", "Moses", "Constantine", "Heraclitus", "Herbert", "Spencer", "Shakespeare", "Dickens",
+  "Kybalion", "Hermeticists", "Beelzeub", "Appollo", "Medea", "Herbert", "Spencer", "Dickens",
   "Micawber", "Uriah", "Heep", "Oliver", "Twist", "Othello", "Iago", "Hamlet", "Lear", "Richard",
-  "Bulwer", "Thomson", "Jay", "Hudson", "Dr", "Medici", "Sistine", "Madonna", "Belvidere",
-  "Jesus", "Christ", "Plato", "Pythagoras", "Buddha", "Newton", "Haeckel", "Kelvin", "Crookes",
-  "Ars", "Regia",
-  # THE ALL is also written "the All" in places; leave that word as printed
-  "All",
+  "Bulwer", "Thomson", "Jay", "Hudson", "Medici", "Sistine", "Madonna", "Belvidere", "Haeckel",
+  "Kelvin", "Crookes", "Ars", "Regia", "All",
 ]
 # Regexes for words kept as printed. "The Kybalion" keeps its capital The.
 keep_phrases = ['The Kybalion', 'Principles? of [A-Z][a-z]+(?: and [A-Z][a-z]+)?']

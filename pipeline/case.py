@@ -24,7 +24,8 @@ Never touched:
     or at the start of a quotation or parenthesis
   * words with inner capitals (SuperMan), and roman numerals (VII.)
   * the pronoun I and single letters
-  * words in [case] keep (proper names: Hermes, Egypt, Kybalion, God ...)
+  * proper names: pipeline/data/case-keep.txt (God, Hermes, Egypt ... for every
+    title) plus the title's own names in title.toml [case] keep
   * text matched by a [case] keep_phrases regex ("The Kybalion", "Principle of \\w+")
 
 The --report lists every word lower-cased, with counts and a sample line, so
@@ -92,6 +93,16 @@ def lower_word(w: str) -> str:
     return "-".join(p[:1].lower() + p[1:] for p in w.split("-"))
 
 
+SHARED_KEEP = Path(__file__).parent / "data" / "case-keep.txt"
+
+
+def shared_keep() -> set[str]:
+    """Names kept capitalized for every title (pipeline/data/case-keep.txt)."""
+    if not SHARED_KEEP.exists():
+        return set()
+    return {ln.split("#")[0].strip().lower() for ln in SHARED_KEEP.read_text(encoding="utf-8").splitlines()} - {""}
+
+
 ROMAN_RE = re.compile(r"[IVXLC]+")
 
 
@@ -155,9 +166,12 @@ def main() -> None:
 
     t = load_title(args.title)
     cfg = t.cfg.get("case", {})
-    keep = {w.lower() for w in cfg.get("keep", [])}
+    keep = shared_keep() | {w.lower() for w in cfg.get("keep", [])}
     phrases = cfg.get("keep_phrases", [])
     caps_map = cfg.get("caps_map", {})
+    # A caps_map form with capitals stays as given on later runs.
+    phrases = phrases + [re.escape(v) for v in caps_map.values() if v != v.lower()]
+    phrases.append(r"(?m)^#+ .*$")  # headings of any level (## Part I)
 
     parts = re.split(r"(?m)^(# .*)$", t.master.read_text(encoding="utf-8"))
     log = None if args.dry_run else ChangeLog(t)
