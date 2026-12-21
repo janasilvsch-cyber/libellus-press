@@ -62,4 +62,4 @@ keep = [
 # Regexes for words kept as printed. "The Kybalion" keeps its capital The.
 keep_phrases = ['The Kybalion', 'Principles? of [A-Z][a-z]+(?: and [A-Z][a-z]+)?']
 # Words printed in capitals that need a fixed modern form.
-caps_map = { "THREE INITIATES" = "Three Initiates", "FINIS" = "Finis" }
+caps_map = { "THREE INITIATES" = "Three Initiates", "FINIS" = "Finis", "AND ALL IT CONTAINS" = "and all it contains" }

@@ -14,7 +14,9 @@ Words printed in capitals (THE ALL IS MIND) get the same treatment, logged as
 house:caps: lower-case, except a [case] keep word (THE ALL -> the All), the
 first word of a sentence, and the names of the principles (THE PRINCIPLE OF
 GENDER -> The Principle of Gender). [case] caps_map gives a fixed form for a
-phrase ("THREE INITIATES" = "Three Initiates").
+phrase ("THREE INITIATES" = "Three Initiates"). Capitals used for emphasis
+(PRESSING HIS LIPS TIGHTLY TOGETHER) are set in italics first, logged as
+house:emphasis; set [case] caps_emphasis = "none" to turn that off.
 
 Never touched:
   * headings (lines starting with #), [p. N] markers and [[D0001]] dispute markers
@@ -52,6 +54,8 @@ ENDERS = ".!?:—"
 def starts_sentence(text: str, i: int) -> bool:
     """Does the word at text[i] begin a paragraph, sentence, quotation or parenthesis?"""
     j = i
+    while j > 0 and text[j - 1] == "*":
+        j -= 1  # italics we added around a run of capitals
     while True:
         # Step back over whitespace and markers.
         k = j
@@ -72,7 +76,7 @@ def starts_sentence(text: str, i: int) -> bool:
     if prev in OPENERS:
         return True
     # Closing quotes or brackets after sentence-ending punctuation: “... end.” Next
-    while k > 0 and text[k - 1] in "”’)]":
+    while k > 0 and text[k - 1] in "”’)]*":
         k -= 1
     return k > 0 and text[k - 1] in ENDERS
 
@@ -113,6 +117,33 @@ def from_caps(body: str, m: re.Match, w: str, keep: set, caps_map: dict, title_p
     return "-".join(p[:1].upper() + p[1:] for p in low.split("-")) if cap else low
 
 
+CAPS_RUN = re.compile(r"\b[A-Z][A-Z’'-]*\b(?:(?:[\s,;]|\[p\. [^\]]+\]|\[\[D\d+\]\])+[A-Z][A-Z’'-]*\b)*")
+
+
+def italicize_caps(body: str, caps_map: dict, log, counter: list) -> str:
+    """Words printed in capitals for emphasis are set in italics: PRESSING HIS LIPS -> *PRESSING HIS LIPS*
+    (lower-cased afterwards). Names are not emphasis: THE ALL, the principle headings,
+    roman numerals, single letters and the [case] caps_map phrases are left as they are."""
+    out, last = [], 0
+    for m in CAPS_RUN.finditer(body):
+        run = m.group()
+        words = re.findall(r"[A-Z][A-Z’'-]*", run)
+        if all(len(w) == 1 or ROMAN_RE.fullmatch(w) or w in ("THE", "ALL") for w in words):
+            continue
+        if "PRINCIPLE" in words or any(run.split() == k.split() for k in caps_map):
+            continue
+        if body[m.end():m.end() + 1] == "*" or body[m.start() - 1:m.start()] == "*":
+            continue  # already in italics
+        pg = re.findall(r"\[p\. ([^\]]+)\]", body[:m.start()])
+        if log:
+            log.add("house", pg[-1] if pg else "?", "house:emphasis", run, f"*{run}*", who="case")
+        counter[0] += 1
+        out.append(body[last:m.start()] + f"*{run}*")
+        last = m.end()
+    out.append(body[last:])
+    return "".join(out)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("title")
@@ -134,11 +165,14 @@ def main() -> None:
     sample: dict[str, str] = {}
     skipped_inner: collections.Counter = collections.Counter()
     n = 0
+    emph = [0]
     for k in range(len(parts) // 2):
         if k + 1 < args.from_chapter or k + 1 > args.to_chapter:
             continue
         idx = 2 + 2 * k
         body = parts[idx]
+        if cfg.get("caps_emphasis", "italic") == "italic":
+            body = italicize_caps(body, caps_map, log, emph)
         spans = protected_spans(body, phrases)
         # Words in capitals that keep a capital letter: the names of the principles.
         title_pos = set()
@@ -204,7 +238,7 @@ def main() -> None:
     if not args.dry_run:
         t.master.write_text("".join(parts), encoding="utf-8")
     print(f"{n} words {'would be lower-cased' if args.dry_run else 'lower-cased and logged'} "
-          f"({len(counts)} forms); {sum(skipped_inner.values())} with inner capitals left alone")
+          f"({len(counts)} forms); {emph[0]} runs of capitals set in italics; {sum(skipped_inner.values())} with inner capitals left alone")
 
 
 if __name__ == "__main__":
