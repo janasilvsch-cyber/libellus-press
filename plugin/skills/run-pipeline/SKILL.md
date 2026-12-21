@@ -29,6 +29,7 @@ Run from the root of the `libellus-press` repo. If you are elsewhere, find it
 | 3c | witness | `python3 pipeline/witness.py <title> <other-ocr.txt> [--from-chapter N] [--dry-run] [--report F] [--anchor --drop REGEX --label NAME] [--proposals-only]` | third-witness fixes of non-words, hints into disputes. `--anchor` finds each chapter in a witness laid out differently (an e-text); `--proposals-only` only writes hints |
 | 3e | hand fixes | `python3 pipeline/fix.py <title> --page N --old … --new … --why …` or `--batch fixes.tsv` | logged corrections read from the page image (lost headings, footnotes whose mark OCR missed, catchwords). Never closes a dispute |
 | 3d | quotes | `python3 pipeline/quotes.py <title> [--from-chapter N] [--dry-run]` | curly double quotes, closed em dashes, logged |
+| 3e | case | `python3 pipeline/case.py <title> [--dry-run] [--report caps.md]` | lower-cases mid-sentence capitals on common words; proper names in title.toml `[case] keep`; logged as house:case; safe to re-run after a sync |
 | 4 | review | `python3 pipeline/review.py <title> --chapter N` or `--all` | `review/chNN-review.pdf` |
 | 5 | Jack reads | (Jack, in Acrobat; signs off in Notion) | |
 | 6 | sync | `python3 pipeline/sync.py <title> <marked.pdf> [--dry-run]` | `master.md`, `changes.log`, `review/chNN-sync-report.md` |

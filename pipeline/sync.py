@@ -321,12 +321,17 @@ def main() -> None:
             found = None
             n_hits = 0
             if closing:
-                for l_, r_ in ((left, right), (nofid(left), nofid(right))):
-                    hits = list(re.finditer(f"{flex(l_)}(\\s+){flex(r_)}", region))
+                for l_, r_, cf in ((left, right, 0), (nofid(left), nofid(right), 0),
+                                   (left, right, re.I), (nofid(left), nofid(right), re.I)):
+                    hits = list(re.finditer(f"{flex(l_)}(\\s+){flex(r_)}", region, cf))
                     if len(hits) == 1:
                         found = (hits[0].start(1), hits[0].end(1))
                         break
-            for b_, l_, r_ in ((() if closing else ((before, left, right), (nofid(before), nofid(left), nofid(right))))):
+            # Case-blind second try: a review PDF printed before pipeline/case.py
+            # lower-cased the text still shows the old capitals.
+            tries = [] if closing else [(b, l, r, f) for f in (0, re.I)
+                                        for b, l, r in ((before, left, right), (nofid(before), nofid(left), nofid(right)))]
+            for b_, l_, r_, flags in tries:
                 pats = []
                 if b_:
                     pats.append((f"({flex(b_)})", 1))
@@ -336,12 +341,14 @@ def main() -> None:
                 for pat, g in pats:
                     if not b_ and pat.startswith("()"):
                         continue
-                    hits = list(re.finditer(pat, region))
+                    hits = list(re.finditer(pat, region, flags))
                     n_hits = len(hits)
                     if n_hits == 1:
                         found = (hits[0].start(g), hits[0].end(g))
                         break
                 if found:
+                    if flags:
+                        label += " (matched ignoring capitals)"
                     break
             if not found:
                 skipped.append(f"{where}: {label}: not found exactly once on this page; not applied")
