@@ -129,3 +129,42 @@ sequence = [
   "The Sixty-Seventh Dictum", "The Sixty-Eighth Dictum", "The Sixty-Ninth Dictum", "The Seventieth Dictum",
   "The Seventy-First Dictum", "The Seventy-Second Dictum",
 ]
+
+[case]
+# Modern capitalization (pipeline/case.py). Names kept for every title are in
+# pipeline/data/case-keep.txt; these are this book's own names, spellings and cited titles.
+skip_footnotes = true   # notes cite book titles; left as printed
+keep = [
+  "Turba", "Zosimus", "Democritus", "Tyrian", "Cambar", "Byzantine", "Ixir", "Corsufle",
+  "Olympiodorus", "Rulandus", "Arabian", "Kuhul", "Belus", "Bacsen", "Luna", "Lucas", "Ethel",
+  "Chrysopeia", "Interpretation", "Mary", "Syriac", "Geber", "Arisleus", "Adam", "Dioscorus",
+  "Questions", "Kenckel", "Mundus", "Bonellus", "Crates", "Pandolfus", "Etheli", "Agathodaimon",
+  "Theophilus", "Zimon", "Bonites", "Transmission", "Panopolite", "Chemicum", "Chemica", "Anciens",
+  "Mangetus", "Iximidrus", "Indies", "Democritic", "Leucippus", "Magnum", "Opus", "Sol", "Gadenbe",
+  "Alabastron", "Berthelot", "Zenon", "Lord", "Ethelias", "Efflucidinus", "Detailed", "Diomedes",
+  "Agadaimon", "Effistus", "Rosary", "Dardaris", "Pandolphus", "Ebmich", "Marteck",
+  "Chrysocorallos", "Barcus", "Trevisan", "Halsut", "Antique", "Moyen", "Curiosa", "Artis",
+  "Aurifer", "Tractatus", "Salmon", "Philosophes", "Alchimiques", "Traict", "Philosophie",
+  "Naturelle", "British", "Museum", "Sloane", "Edward", "Waite", "Abladus", "Aristenes",
+  "Exercitationes", "Bibliotheca", "Aristeus", "Antoninus", "El", "Habib", "Kit", "Italian",
+  "Pythagorical", "Synod", "Eximidrius", "Paz", "Piezo", "Armenian", "Babylonians", "Babylonian",
+  "Ptolemy", "Nicotheos", "Amna", "Kerkoros", "Methods", "Asem", "Address", "El-Habib", "Brodium",
+  "Saginatum", "Parmenides", "Sal", "Mardek", "Mardeck", "Mythraic", "Scotia", "Scoria",
+  "Assuberes", "Acsubofen", "Petrus", "Bonus", "Tyrians", "Lana", "Orner", "Ourobobos", "Frictes",
+  "Kohol", "Koheul", "Rosicrucian", "Semita", "Recta", "Albertus", "Magnus", "Peter",
+  "Theoctonicos", "Agathodemon", "Lun", "Selenite", "Lapis", "Arabicus", "Aphroselinum",
+  "Testament", "Measure", "Essay", "Code", "Cappadocian", "Hoc", "Atitos", "Laton", "Iksir",
+  "Bellus", "Lexiconof", "Boratis", "Bocascus", "Zozimus", "Chambar", "Stephanus", "Norton",
+  "Ordinal", "Custos", "Servus", "Fugitivus", "Twelve", "Chapters", "Ostanes", "Speculum", "Majus",
+  "Vincent", "Beauvais", "Sponsus", "Sponsa", "Nuptials", "Rosy", "Cross", "Carsufle", "Cor",
+  "Fuffla", "Syrian", "Nephitus", "Comarius", "Leyden", "Nictimerus", "Zeunon", "Nicarus",
+  "Ascotia", "Victimerus", "Assotes", "Orpheus", "Pliny", "Maria", "Mosheim", "Arnoldus", "Villa",
+  "Nova", "Admion", "Jargus", "Cadmon", "Jargos", "Scala", "Attamus", "Morien", "Boletus",
+  "Alchimistes", "Grecs", "Int", "Zendrio", "Sanderich", "Chuhul", "Morfoleus", "Horfolcus",
+  "Ixumdrus", "Pseudo-Democritus", "Chios", "Pontus", "Chrysocoral", "Nitrum", "Obsemeganus",
+  "Exumenus", "Arras", "Adamic", "Anaxagoras", "Pitheon", "Astratus", "Anastratus", "Acratus",
+  "Balgus", "Tulleas", "Bodillus", "Bernard", "Thomas", "Bononia", "Alociz", "Chelidony",
+  "Karnech", "Rarson", "Agadimon", "Orfulus", "Saturn", "September", "Libra", "Mandinus",
+  "Archelaus", "Philotis", "Sandyx", "Sinopis", "Murtal",
+]
+keep_phrases = ['Turba of the Philosophers', 'Turba Philosophorum', 'Theatrum Chemicum', 'Bibliotheca Chemica Curiosa', 'Artis Auriferae', 'Rosary of the Philosophers', 'Philosopher.s Stone', 'Code of Truth', 'Book of [A-Z][a-z]+', 'Essai sur [^”"]*']

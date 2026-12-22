@@ -16,7 +16,11 @@ first word of a sentence, and the names of the principles (THE PRINCIPLE OF
 GENDER -> The Principle of Gender). [case] caps_map gives a fixed form for a
 phrase ("THREE INITIATES" = "Three Initiates"). Capitals used for emphasis
 (PRESSING HIS LIPS TIGHTLY TOGETHER) are set in italics first, logged as
-house:emphasis; set [case] caps_emphasis = "none" to turn that off.
+house:emphasis; set [case] caps_emphasis = "none" to turn that off. Capitals
+that open a paragraph (small capitals after a drop capital: “HAVING thus
+spoken”) and a line standing alone in capitals are not emphasis; they are
+only given ordinary case. [case] skip_footnotes = true leaves notes as printed
+(they cite book titles).
 
 Never touched:
   * headings (lines starting with #), [p. N] markers and [[D0001]] dispute markers
@@ -128,10 +132,23 @@ def from_caps(body: str, m: re.Match, w: str, keep: set, caps_map: dict, title_p
     return "-".join(p[:1].upper() + p[1:] for p in low.split("-")) if cap else low
 
 
-CAPS_RUN = re.compile(r"\b[A-Z][A-Z’'-]*\b(?:(?:[\s,;]|\[p\. [^\]]+\]|\[\[D\d+\]\])+[A-Z][A-Z’'-]*\b)*")
+# A run of words in capitals. It may cross a line break inside a paragraph, never a blank line or a heading.
+CAPS_RUN = re.compile(r"\b[A-Z][A-Z’'-]*\b(?:(?:[ \t,;]|\n(?![ \t]*\n)(?![ \t]*#)|\[p\. [^\]]+\]|\[\[D\d+\]\])+[A-Z][A-Z’'-]*\b)*")
 
 
-def italicize_caps(body: str, caps_map: dict, log, counter: list) -> str:
+def footnote_spans(text: str) -> list[tuple[int, int]]:
+    """Spans of Markdown footnotes ^[...], brackets inside counted."""
+    spans = []
+    for m in re.finditer(r"\^\[", text):
+        depth, i = 1, m.end()
+        while i < len(text) and depth:
+            depth += {"[": 1, "]": -1}.get(text[i], 0)
+            i += 1
+        spans.append((m.start(), i))
+    return spans
+
+
+def italicize_caps(body: str, caps_map: dict, log, counter: list, skip: list) -> str:
     """Words printed in capitals for emphasis are set in italics: PRESSING HIS LIPS -> *PRESSING HIS LIPS*
     (lower-cased afterwards). Names are not emphasis: THE ALL, the principle headings,
     roman numerals, single letters and the [case] caps_map phrases are left as they are."""
@@ -142,6 +159,18 @@ def italicize_caps(body: str, caps_map: dict, log, counter: list) -> str:
         if all(len(w) == 1 or ROMAN_RE.fullmatch(w) or w in ("THE", "ALL") for w in words):
             continue
         if "PRINCIPLE" in words or any(run.split() == k.split() for k in caps_map):
+            continue
+        line_start = body.rfind("\n", 0, m.start()) + 1
+        if body.startswith("#", line_start) or any(a <= m.start() < b for a, b in skip):
+            continue
+        # Small capitals that open a paragraph or section (“HAVING thus spoken”), or a
+        # line all in capitals standing alone (a subheading): not emphasis.
+        before = MARKER.sub("", body[line_start:m.start()]).strip(" \t*_.:,")
+        prev_blank = body[:line_start].rstrip(" \t").endswith("\n\n") or line_start == 0
+        after = body[m.end():body.find("\n", m.end()) if "\n" in body[m.end():] else len(body)]
+        if not before and prev_blank:
+            continue
+        if not before and not after.strip(" \t.:"):
             continue
         if body[m.end():m.end() + 1] == "*" or body[m.start() - 1:m.start()] == "*":
             continue  # already in italics
@@ -185,9 +214,11 @@ def main() -> None:
             continue
         idx = 2 + 2 * k
         body = parts[idx]
+        notes = footnote_spans(body) if cfg.get("skip_footnotes") else []
         if cfg.get("caps_emphasis", "italic") == "italic":
-            body = italicize_caps(body, caps_map, log, emph)
-        spans = protected_spans(body, phrases)
+            body = italicize_caps(body, caps_map, log, emph, notes)
+            notes = footnote_spans(body) if notes else []
+        spans = protected_spans(body, phrases) + notes
         # Words in capitals that keep a capital letter: the names of the principles.
         title_pos = set()
         for pm in re.finditer(r"\bPRINCIPLES? OF [A-Z]+(?: AND [A-Z]+)?", body):

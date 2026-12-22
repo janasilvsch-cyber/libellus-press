@@ -49,3 +49,7 @@ keep = [
 keep_phrases = ['The Kybalion', 'Principles? of [A-Z][a-z]+(?: and [A-Z][a-z]+)?']
 # Words printed in capitals that need a fixed modern form.
 caps_map = { "THREE INITIATES" = "Three Initiates", "FINIS" = "Finis", "AND ALL IT CONTAINS" = "and all it contains" }
+
+[quotes]
+# Set in italics wherever they appear; after a quotation, as —*The Kybalion*.
+book_titles = ["The Kybalion"]

@@ -155,7 +155,9 @@ def flex(s: str) -> str:
             if re.fullmatch(r"D\d{4,}", pc):
                 out.append(r"\[\[" + pc + r"\]\]")
             elif pc:
-                out.append(re.escape(pc))
+                # master.md may carry Markdown italics (*The Kybalion*) that the
+                # review PDF shows only as a font: let a * sit before or after any letter.
+                out.append(r"\*?" + "".join(re.escape(c) + r"\*?" for c in pc))
     return "".join(out)
 
 
