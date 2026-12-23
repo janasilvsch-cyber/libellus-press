@@ -132,7 +132,7 @@ title = "Various Hermetic Fragments"
 [case]
 # Modern capitalization (pipeline/case.py). Names kept for every title are in
 # pipeline/data/case-keep.txt; these are this book's own names, spellings and cited titles.
-# He, His, Him for God are lower-cased, as in modern translations.
+# Pronouns for God keep their capitals (pipeline/data/case-keep.txt).
 skip_footnotes = true   # notes cite book titles; left as printed
 keep = [
   "Tatios", "Persephone", "Proserpina", "Diana", "Zeus", "Demeter", "Karma", "Kor", "Artemis",

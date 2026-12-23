@@ -1,6 +1,22 @@
 # Words pipeline/case.py never lower-cases, for every title. One per line; # starts a comment.
 # A title adds its own names in title.toml [case] keep. Case doesn't matter here.
 
+# Pronouns for God, capitalized in mid-sentence only when they mean God: kept (Jack, 2026-12-23)
+He
+His
+Him
+Himself
+Thou
+Thee
+Thy
+Thine
+Who
+Whom
+Whose
+It
+Its
+Itself
+
 # God and named divine beings (Hermetic, classical, biblical)
 God
 Lord

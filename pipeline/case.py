@@ -107,6 +107,8 @@ def shared_keep() -> set[str]:
     return {ln.split("#")[0].strip().lower() for ln in SHARED_KEEP.read_text(encoding="utf-8").splitlines()} - {""}
 
 
+PRONOUNS = {"he", "his", "him", "himself", "thou", "thee", "thy", "thine", "who", "whom", "whose",
+            "it", "its", "itself"}
 ROMAN_RE = re.compile(r"[IVXLC]+")
 
 
@@ -126,7 +128,10 @@ def from_caps(body: str, m: re.Match, w: str, keep: set, caps_map: dict, title_p
                 if pre + [w] + post == cw:
                     return nw[k]
     base = re.sub(r"(’S|'S)$", "", w)
-    cap = (base.lower() in keep or base.split("-")[0].lower() in keep or m.start() in title_pos
+    # A pronoun in capitals is emphasis, not reverence (PRESSING HIS LIPS): only
+    # a mid-sentence capital (His) marks God, so the keep list doesn't apply here.
+    named = base.lower() in keep or base.split("-")[0].lower() in keep
+    cap = ((named and base.lower() not in PRONOUNS) or m.start() in title_pos
            or starts_sentence(body, m.start()))
     low = w.lower()
     return "-".join(p[:1].upper() + p[1:] for p in low.split("-")) if cap else low

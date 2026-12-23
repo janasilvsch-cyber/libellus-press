@@ -254,11 +254,11 @@ Let us see! On his own plane of being, how does man create? Well, first, he may 
 Following the Principle of Correspondence, we are justified in considering that the All creates the universe *mentally*, in a manner akin to the process whereby man creates mental images. And, here is where the report of reason tallies precisely with the report of the illumined, as shown by their teachings and writings. Such are the teachings of the wise men. Such was the teaching of Hermes.
 
 The All can create in no other way except mentally, without either using mate- [[D0023]] (and there is none to use), or else
- [p. 70] reproducing itself (which is also impossible). There is no escape from this conclusion of the reason, which, as we have said, agrees with the highest teachings of the illumined. Just as you, student, may create a universe of your own in your mentality, so does the All create universes in its own mentality. But your universe is the mental creation of a finite mind, whereas that of the All is the creation of an infinite. The two are similar in kind, but infinitely different in degree. We shall examine more closely into the process of creation and manifestation, as we proceed. But this is the point to fix in your minds at this stage: *The universe,
+ [p. 70] reproducing itself (which is also impossible). There is no escape from this conclusion of the reason, which, as we have said, agrees with the highest teachings of the illumined. Just as you, student, may create a universe of your own in your mentality, so does the All create universes in its own mentality. But your universe is the mental creation of a finite mind, whereas that of the All is the creation of an infinite. The two are similar in kind, but infinitely different in degree. We shall examine more closely into the process of creation and manifestation, as we proceed. But this is the point to fix in your minds at this stage: *The universe*,
 
 and all it contains, is
 
-A mental creation of the All*.
+A mental creation of the All.
 
 Verily, indeed, *All is mind*!
 
@@ -290,9 +290,9 @@ Do not make the mistake of supposing that the little world you see around you—
 And death is not real, even in the relative sense—it is but birth to a new life—and you shall go on, and on, and on, to higher and still higher planes of life, for aeons upon aeons of time. The universe is your home, and you shall explore its farthest recesses before the end of time. You are dwelling in the infinite mind of the All, and your possibilities and opportunities are infinite, both in time and space. And at the end of the grand cycle of aeons, when the All shall draw back into itself all of its creations—you will go
  [p. 76] gladly, for you will then be able to know the whole truth of being at one with the All. Such is the report of the illumined—those who have advanced well along the path.
 
-And, in the meantime, rest calm and serene—you are safe and protected by the infinite power of the *father-mother
+And, in the meantime, rest calm and serene—you are safe and protected by the infinite power of the *father-mother*
 
-Mind*.
+Mind.
 
 “Within the father-mother mind, mortal children are at home.”—*The Kybalion*. ‘<there is not one who is fatherless, nor motherless
 
@@ -325,7 +325,7 @@ Then again, the ideal of the artist or sculptor, which he is endeavoring to repr
 
 So, we need not dwell upon the feature of illusion. Rather let us, recognizing the real nature of the universe, seek to understand its mental laws, and endeavor to use them to the best effect in our upward progress through life, as we travel from plane to plane of being. The laws of the universe are none the less “Iron laws” because of the mental nature. All, except the All, are bound by them. What is
 
-*In the infinite mind of the All*
+In the infinite mind of the All
  [p. 85] is *real* in a degree second only to that reality itself which is vested in the nature of the All.
 
 So, do not feel insecure or afraid—we are all *held firmly in the infinite mind of the All*, and there is naught to hurt us or for us to fear. There is no power outside of the All to affect us. So we may rest calm and secure. There is a world of comfort and security in this realization when once attained. Then “calm and peaceful do we sleep, rocked in the cradle of the deep”—resting safely on the bosom of the ocean of infinite mind, which is the All. In the All, indeed, do “we live and move and have our being.”
@@ -405,10 +405,10 @@ puerile explanations and ideas, belonging to the childish period of thought.
 Others have sought to explain the mystery by assuming that the All found itself “compelled” to create, [[D0055]]
  [p. 107] reason of its own “internal nature”—its ‘creative instinct.’? This idea is in advance of the others, but its weak point lies in the idea of the All being “compelled” by anything, internal or external. If its “internal nature,” or “creative instinct,” compelled it to do anything, then the “internal nature” or “creative instinct” would be the absolute, instead of the All, and so accordingly that part of the proposition falls. And, yet, the All does create and manifest, and seems to find some kind of satisfaction in so. doing. And it is difficult to escape the conclusion that in some infinite degree it must have what would correspond to an “inner nature,” or “creative instinct,” in man, with correspondingly infinite desire and will. It could not act unless it willed to act; and it would not will to act, unless it desired to act; and it would not desire to act unless it obtained some satisfaction thereby. And all of these things would belong to an “Inner nature,” and might [[D0056]] postulated as existing according to the [p. 108] law of correspondence. But, still, we prefer to think of the All as acting entirely *free* from any influence, internal as well as external. That is the problem which lies at the root of difficulty—and the difficulty that lies at the root of the problem.
 
-Strictly speaking, there cannot be said to be any “Reason” whatsoever for the All to act, for a “reason” implies a “cause,” and the All is above cause and effect, except when it wills to become a cause, at which time the principle is set into motion. So, you see, the matter is unthinkable, just as the All is unknowable. Just as we say the All merely “Is*”—so we are compelled to say that “The All acts because it acts*.”? At the last, the All is All reason in itself; All law in itself; All action in itself—and it may be said, truthfully, that the All is its own reason; its own law; its own act—or still further, that the All; its reason; its act; is law; are *one*, all being names for the
+Strictly speaking, there cannot be said to be any “Reason” whatsoever for the All to act, for a “reason” implies a “cause,” and the All is above cause and effect, except when it wills to become a cause, at which time the principle is set into motion. So, you see, the matter is unthinkable, just as the All is unknowable. Just as we say the All merely “Is*”—so we are compelled to say that “The All acts because it acts*.”? At the last, the All is All reason in Itself; All law in Itself; All action in Itself—and it may be said, truthfully, that the All is Its own reason; its own law; its own act—or still further, that the All; Its reason; Its act; is law; are *one*, all being names for the
  [p. 109] same thing. In the opinion of those who are giving you these present lessons, the answer is locked up in *inner self* of the All, along with its secret of being. The law of correspondence, in our opinion, reaches only to that aspect of the All, which may be spoken of as “The aspect of *becoming*.” Back of that aspect is “The aspect of *being*,” in which all laws are lost in *law*;; all principles merge into principle—and the All; principle; and *being*; are
 
-*Identical, one and the same*.
+Identical, one and the same.
 
 Therefore, metaphysical speculation on this point is futile. We go into the matter here, merely to show that we recognize the question, and also the absurdity of the ordinary answers of metaphysics and theology.
 
