@@ -11,6 +11,11 @@ An em dash that ended a line in the scan comes out with a space after it
 ("vibration— and"); the 1908 setting closes em dashes up, so the space is
 removed (rule house:dash).
 
+Book titles listed in title.toml [quotes] book_titles are set in italics
+(rule house:title-italic), and a source line after a quotation becomes an
+em dash and the italic title, closed up: “...wide.”—*The Kybalion*
+(rule house:attribution).
+
 Single quotes and apostrophes are never touched.
 """
 from __future__ import annotations
@@ -31,6 +36,50 @@ CLOSE_RE = re.compile(r"(?<=[\w.,;:!?’)\]—-])(?:’’|”’’|’”’|�
 def fix(word: str) -> str:
     w = OPEN_RE.sub("“", word)
     return CLOSE_RE.sub("”", w)
+
+
+def book_titles(text: str, titles: list[str], log) -> tuple[str, int]:
+    """Titles of books in italics (house:title-italic), and the source line after a
+    quotation set as an em dash and the title, closed up: “...wide.”—*The Kybalion*
+    (house:attribution). The full stop the 1908 setting put after the source is
+    dropped at the end of a paragraph and kept when the paragraph goes on."""
+    n = 0
+
+    def page(i: int) -> str:
+        pg = re.findall(r"\[p\. ([^\]]+)\]", text[:i])
+        return pg[-1] if pg else "?"
+
+    for title in titles:
+        tw = r"\s+".join(map(re.escape, title.split()))
+        # Source lines: closing quote (or italics), any dash, the title, an optional full stop.
+        attr = re.compile(rf"(?<=[”’*])[ \t]*[—–-][ \t]*\*?({tw})\*?(\.?)(?=([^\n]?))")
+        out, last = [], 0
+        for m in attr.finditer(text):
+            rest = text[m.end():m.end() + 3]
+            ends_para = not rest.strip(" \t") or rest.lstrip(" \t").startswith("\n")
+            new = f"—*{title}*" + ("" if ends_para else m.group(2))
+            if new != m.group():
+                n += 1
+                if log:
+                    log.add("house", page(m.start()), "house:attribution", m.group(), new, who="quotes")
+            out.append(text[last:m.start()] + new)
+            last = m.end()
+        out.append(text[last:])
+        text = "".join(out)
+        # Every other mention of the title, in italics. Headings are left alone.
+        out, last = [], 0
+        for m in re.finditer(rf"(?<![*\w]){tw}(?![*\w])", text):
+            line_start = text.rfind("\n", 0, m.start()) + 1
+            if text.startswith("#", line_start):
+                continue
+            n += 1
+            if log:
+                log.add("house", page(m.start()), "house:title-italic", m.group(), f"*{title}*", who="quotes")
+            out.append(text[last:m.start()] + f"*{title}*")
+            last = m.end()
+        out.append(text[last:])
+        text = "".join(out)
+    return text, n
 
 
 def main() -> None:
@@ -90,6 +139,11 @@ def main() -> None:
             left += len(re.findall(r"‘‘|’’", new))
             out.append(new)
         parts[2 + 2 * k] = "".join(out)
+    titles = t.cfg.get("quotes", {}).get("book_titles", [])
+    if titles:
+        text, k = book_titles("".join(parts), titles, log)
+        parts = [text]
+        n += k
     if not args.dry_run:
         t.master.write_text("".join(parts), encoding="utf-8")
     print(f"{n} words {'would change' if args.dry_run else 'changed and logged'}; {left} doubled single quotes left for review")

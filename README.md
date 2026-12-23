@@ -33,6 +33,7 @@ python3 pipeline/clean.py     titles/LIB-012-kybalion   # 3 silent fixes from th
 python3 pipeline/structure.py titles/LIB-012-kybalion   #   -> master.md with [p. N] markers, chapters.toml
 python3 pipeline/witness.py   titles/LIB-012-kybalion ia-ocr.txt   #   third OCR (another engine) fixes non-words, hints at disputes
 python3 pipeline/quotes.py    titles/LIB-012-kybalion   #   house style: “ ” quotes, closed-up em dashes, all logged
+python3 pipeline/case.py      titles/LIB-012-kybalion   #   house style, every title: modern capitals, caps -> italics; names in pipeline/data/case-keep.txt + [case] keep
 # Books with footnotes, roman prelims and drop capitals (e.g. LIB-001) also use:
 #   [ocr] layout = "text-layer" in title.toml (body and notes OCR'd apart, scan text layer as pass C),
 #   [[structure.heading]] entries for titles and Parts, pipeline/dropcaps.py <title> <witness.txt>,

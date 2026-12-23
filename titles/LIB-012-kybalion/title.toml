@@ -33,3 +33,23 @@ first_scan_page = 11
 # OCR garbles chapter numbers ("CHAPTER L", "CHAPTEE n."), so match loosely and renumber.
 chapter_re = '^(CHAP\w{3,4}\s+\S{1,6}|INT\w{3,6}TION)\.?$'
 renumber = true
+
+[case]
+# Modern capitalization (pipeline/case.py, rules house:case, house:caps,
+# house:emphasis). Names kept for every title are in pipeline/data/case-keep.txt;
+# these are this book's own: its title, characters and people it names, and
+# "All" (the book's name for THE ALL).
+keep = [
+  "Kybalion", "Hermeticists", "Beelzeub", "Appollo", "Medea", "Herbert", "Spencer", "Dickens",
+  "Micawber", "Uriah", "Heep", "Oliver", "Twist", "Othello", "Iago", "Hamlet", "Lear", "Richard",
+  "Bulwer", "Thomson", "Jay", "Hudson", "Medici", "Sistine", "Madonna", "Belvidere", "Haeckel",
+  "Kelvin", "Crookes", "Ars", "Regia", "All",
+]
+# Regexes for words kept as printed. "The Kybalion" keeps its capital The.
+keep_phrases = ['The Kybalion', 'Principles? of [A-Z][a-z]+(?: and [A-Z][a-z]+)?']
+# Words printed in capitals that need a fixed modern form.
+caps_map = { "THREE INITIATES" = "Three Initiates", "FINIS" = "Finis", "AND ALL IT CONTAINS" = "and all it contains" }
+
+[quotes]
+# Set in italics wherever they appear; after a quotation, as —*The Kybalion*.
+book_titles = ["The Kybalion"]

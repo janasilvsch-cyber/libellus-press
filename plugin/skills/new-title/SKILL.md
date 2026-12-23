@@ -26,6 +26,10 @@ Arguments: `$ARGUMENTS`. Apply the `press-rules` skill first.
    the text proper), `running_heads` regexes, `chapter_re`, and `extra_words` for
    the terms of art in this book. Note any hard pages (Greek, Hebrew, diagrams,
    clipped gutters).
+   Add a `[case]` section for modern capitalization (pipeline/case.py runs on
+   every title): `keep` lists this book's own names not already in
+   `pipeline/data/case-keep.txt`; `keep_phrases` and `caps_map` only if needed.
+   Fill `keep` from `case.py --dry-run --report` once master.md exists.
 5. **Notion.** Set the Titles row's repo folder / Stage if those fields exist.
    Chapters rows get created after `structure.py` produces `chapters.toml`.
 6. Commit on a branch and open a PR named `<code>: set up <short title>`.

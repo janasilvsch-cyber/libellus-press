@@ -128,3 +128,38 @@ page = 149
 match = '^VARIOUS$'
 absorb = 1
 title = "Various Hermetic Fragments"
+
+[case]
+# Modern capitalization (pipeline/case.py). Names kept for every title are in
+# pipeline/data/case-keep.txt; these are this book's own names, spellings and cited titles.
+# Pronouns for God keep their capitals (pipeline/data/case-keep.txt).
+skip_footnotes = true   # notes cite book titles; left as printed
+keep = [
+  "Tatios", "Persephone", "Proserpina", "Diana", "Zeus", "Demeter", "Karma", "Kor", "Artemis",
+  "Kabbalistic", "Hekate", "Orphic", "Hellenic", "Mary", "Dionysos", "Pluto", "Kabbala",
+  "Aphrodite", "Lactantius", "Scriptures", "Eleusinian", "Taylor", "Eve", "Minerva", "Imouth",
+  "Hephaistos", "Momos", "Bath", "Kronos", "Ares", "Vedas", "Hindostan", "Alexander", "Shepherd",
+  "Homer", "Mr", "Hesiod", "Christendom", "Kabbalists", "Nemesis", "Swedenborg", "Persephoneia",
+  "Proclos", "Hades", "Kosmou", "Thomas", "Ceres", "Paradise", "Saviour", "Malchuth", "Ephesian",
+  "Latins", "Demiurgus", "Apuleius", "Pan", "Zodiac", "Titans", "Kamephes", "Lybian", "Eros",
+  "Buddhist", "Olympos", "Phidias", "Valens", "Eclogues", "Jennings", "Mercurius", "Fludd",
+  "Behmem", "Vaughan", "Mrs", "Menes", "Puranas", "Yadavas", "Emperor", "Severus", "Diocletian",
+  "Herm", "Gash", "Ed", "Paris", "Cicero", "Massilius", "Ficinus", "Patricius", "Jew",
+  "Alexandrian", "Philo", "Hermas", "Homeric", "Nicene", "Hellenism", "Judea", "Pythagorean",
+  "Hindoo", "Hindoos", "Psammetichus", "Mediterranean", "Bacchus", "Buddhism", "Pope", "Leo",
+  "Aquinas", "Paul", "Jaw", "Adrast", "Hecate", "Emmanuel", "Bible", "Nicodemus", "Hermetically",
+  "Ghost", "Platonist", "Dissertation", "Sanscrit", "Parasu-pani", "Gor", "Dionysos-Zagreus",
+  "Upanishads", "Altman", "Apocalypse", "Eva", "Jupiter", "Pallas", "Matris", "Consilia",
+  "Veneris", "Dissertations", "Cocker", "Iesous", "Vulcan", "Jove", "Free-Thinkers", "Republicans",
+  "Argos", "Panoptes", "Triformis", "Adam", "Ephesus", "Apostles", "Actzon", "Juno", "Lucius",
+  "Ethiopians", "Aryans", "Tartarus", "Bacchic", "Philae", "Medinet-Abou", "Canter",
+  "Hephaistobulus", "Imuthes", "Spanos", "Hephaistoboul", "Fabricius", "Syn", "Imouthes",
+  "Pandora", "Macrobius", "Rabbis", "Apollonius", "Adrastia", "Enoch", "Michael", "Gabriel",
+  "Souryan", "Ouryan", "Ovid", "Norse", "Av", "Italy", "Arnebaskenis", "Nabuchodonosor", "Daniel",
+  "Muses", "Hyl", "Hell", "Scythian", "Sarapis", "Plutonius", "Lybia", "Empedocles", "Plutarch",
+  "Kama", "Loka", "Fryar", "Catholics", "Tatius", "Edenic", "Vedic", "Regained", "Hargrave",
+  "Essay", "Annotated", "Almighty", "Eunomios", "Locris", "Valentinian", "Demiourgos",
+  "Neo-Platonists", "Rost", "Metamorphosis", "Stob", "Cyril", "Suidas", "Paphian", "Phoebus",
+  "Heeren",
+]
+keep_phrases = ['Mysteries', 'Virgin of the World', 'Divine Pymander', 'Golden Treatise', 'Holy Spirit', 'Holy Ghost', 'Perfect Sermon', 'Sacred Books?']
